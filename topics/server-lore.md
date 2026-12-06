@@ -10,8 +10,9 @@
 4. **Dramatic Build / Save (`19`–`22`)**: Brief silence (`mood: "none"`) right before danger hits -> animate structure rising fast via `raw.waves`!
 5. **Comeback Finale (`23`–`end`)**: Switch back to `assets/music/up_happy.m4a`. Owner (`wide/server_owner`) welcomes Hero back; teammates crouch hello in a neat row (`crouch`, `thumbsUp`, `chatHud` `"welcome home <3"`).
 
-## Hard Technical Specs
+## Hard Technical Specs & Visual Value
 
+- **Expand SMP Storytelling with Built-In Minecraft UI (`CHEATSHEET.md` §4):** Pair `chatHud`, `crouch`, and `badge` (`"!"`, `"heart"`) with contextual `raw.actionBar` warnings (*"Spawn is protected."*), `raw.hud` counters (`BLOCKS LEFT`, `3:00 AM`), or `raw.chickHud` (`hearts` draining / empty `inventory` / `timer`) **whenever the scene calls for it**! Never cut blindly between idle talking heads — every cut must show UI proof, action, or IRL clue.
 - **Length & Voice**: `65–110s` (`~220–320` words). Simple `So / But / And / Because` pacing + story-tied CTA. Use `thumbnail.py --layout split` for 2-panel thumbnail.
 - Shader: `"server-shaders"`, `maxCuts: 6`, `smp-pixel` yellow-accent captions (`#ffd84d`).
 - Gold starter template: [templates/server_lore_template.py](../templates/server_lore_template.py).

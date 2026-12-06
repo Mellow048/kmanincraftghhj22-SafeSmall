@@ -46,4 +46,4 @@ Read ONLY: `AGENTS.md` + `CAMERA-MAP.md` + `CHEATSHEET.md` + one `topics/<topic>
 3. **Never pass `"box"` to `raw.cracks`**. `Crack.tsx` only draws vertical wall cracks (`face` + `from`). Use `ShotBuilder.floor_crack(x0, z0, x1, z1)` for ground cracks!
 4. **Only use exact `"@word"` cues** that actually appear in that shot's line inside `narration.md`.
 5. **Use `"loop": false`** whenever scheduling `assets/music/in_this_town_sad.m4a` (39.2s non-looping emotional bridge).
-6. **Keep words clean & visual**: what the narrator says MUST match what appears in 3D on screen in that exact shot.
+6. **Keep words clean, visual & high-value**: What the narrator says MUST match visible proof/action on screen — never just bounce the camera between idle talking guys! Expand **`explainer`** & **`server-lore`** using built-in Minecraft UI (`hud`, `tradeGui`, `craftGrid`, `actionBar`, `chickHud`, `chatHud` in [CHEATSHEET.md](CHEATSHEET.md)) when the scene needs clear proof or survival tension.

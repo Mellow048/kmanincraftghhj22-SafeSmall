@@ -10,9 +10,12 @@
 4. **Side-by-Side Test (`09`–`14`)**: Contrast working vs failing case with props (`items`, `redstone_lamp`, `signs`).
 5. **Loop Punchline (`15`)**: Return seamlessly to the opening location (`01`) so the final line loops into Frame 0.
 
-## Critical Quality Rule
+## Critical Quality Rules (Zero Talking-Head Documentaries)
 
-- **Narrate ONLY what the viewer literally sees on screen.** Never read technical anatomy or muscle/brain-region jargon over unrelated redstone or plain oak blocks! If you explain biology/triggers, use `brains`, `muscleGates`, `pouches`, `signs`, `doors`, or `items` right on stage.
+- **Show Value on Screen — Never Just Move Between Talking Heads:** Never just swing the camera from Felint to Sterling while the voice lectures! Pass the **Mute Test**: every beat must show concrete proof, cause -> effect, or readable Minecraft UI.
+- **Expand Storytelling with Built-In Minecraft UI (`CHEATSHEET.md` §4):** Use `raw.tradeGui` (live emerald price spikes/discounts), `raw.craftGrid` (3x3 ingredients -> result), `raw.hud` (climbing/dropping counters like `PRICE` / `SUPPLY` / `%`), `raw.actionBar`, and `raw.chickHud` (`hearts`, `timer`, `inventory`) alongside physical 3D props (`brains`, `muscleGates`, `pouches`, `signs`, `doors`, `items`, `waves`). Hold UI panels `~1.2–2.0s` cleanly above captions!
+- **Narrate ONLY what the viewer literally sees on screen.** Never read technical anatomy or muscle/brain-region jargon over unrelated redstone or plain oak blocks!
+- **9:16 Eyelines ("It Depends on the Scene"):** When solo-focusing Felint or Sterling, keep `"look": "cam"` so eyes connect; only look across at each other when BOTH sit clearly in frame (`two_shot`, depth `over_shoulder`).
 - **Length & Cast**: `55–95s` (`~180–300` words). Leads: **Felint** (`wide/felint`) + **Sterling** (`wide/sterling`). Bright sets (`sky="day"`, `lamp_on`), `maxCuts: 7`.
 - Gold starter template: [templates/explainer_template.py](../templates/explainer_template.py).
 - Full reference project: `projects/why-your-brain-forgets-when-you-enter-a-room`.

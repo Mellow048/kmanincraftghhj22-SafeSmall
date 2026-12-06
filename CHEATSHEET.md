@@ -42,10 +42,20 @@ Keep scenery `z <= 3`, walk corridor `z = 4..7`, camera free `z >= 8`, and two-s
 ## 3. Valid `acts`, FX, Skins, and Audio
 
 - **Acting `kind`**: `talk`, `wave`, `point`, `crouch`, `sit`, `kneel`, `fallBack`, `shrug`, `nod`, `headShake`, `headDrop`, `doubleTake`, `reach`, `punch`, `place`, `thumbsUp`, `armsUp`, `present`, `badge` (`badge: "?"|"!"`), `expr` (`expr: "neutral"|"shock"|"happy"|"sad"|"angry"|"worried"|"excited"`).
-- **FX inside `raw`**: `doors`, `signs`, `items`, `waves`, `blockfx`, `outlines`, `cracks` (vertical walls only: `face` + `from`), `soulFlames`, `tethers`, `wallClocks`, `chatHud`, `fallingBlocks`, `bursts`, `tags`.
+- **FX inside `raw`**: `doors`, `signs`, `items`, `waves`, `blockfx`, `outlines`, `cracks` (vertical walls only: `face` + `from`), `soulFlames`, `tethers`, `wallClocks`, `chatHud`, `hud`, `actionBar`, `craftGrid`, `tradeGui`, `difficulty`, `chickHud`, `fallingBlocks`, `bursts`, `tags`.
 - **Wide skins (`wide/<name>`)**: `itt_red`, **`itt_girl`** (female lead w/ long hair + rose ribbon), `itt_kid`, `felint`, `sterling`, `explainer_builder`, `explainer_maya`, `explainer_sam`, `mv_hero`, `server_hero`, `server_owner`, `server_bully`, `server_griefer`, `server_mom`, `server_friend_a`, `server_friend_b`, `server_friend_c`.
 - **Music (`assets/music/`)**: `InThisTownMusic.aac`, `in_this_town_sad.m4a` (`"loop": false`!), `explainer_bgm_loop.wav`, `up_happy.m4a`, `up_sad.m4a`.
 - **Checks**:
   - `npm run preflight -- <slug>` (<0.1s schema, `@word`, SFX, & sad-loop check)
   - `npm run smoke -- <CompId>` (6-8 frame visual contact sheet `out/smoke/<slug>/sheet.png`)
   - `npm run ship -- <CompId>` (pre-render final checklist)
+
+## 4. Built-In Minecraft UI Overlays (Inside `raw={...}`)
+
+Use selectively (**it depends on the scene**) to show real proof/stakes in `explainer` and `server-lore` instead of static talking-head cuts (textures live in `public/mc-preview/_fx/` via `stage_composition.py`):
+- **`hud`** (live animated counter, clear of captions): `[{"label": "PRICE", "keys": [[0, 1], [40, 500]], "unit": "$", "x": 8, "y": 12}]`
+- **`actionBar`** (centered vanilla alert line): `{"text": "Spawn is protected.", "f0": 4, "f1": 54, "color": "red"}`
+- **`chatHud`** (SMP bottom-left chat): `{"lines": [{"f": 6, "sender": "Kai", "text": "STOP TROLLING", "color": "#ff5555"}]}`
+- **`craftGrid`** (3x3 crafting UI, slot `0..8` + `"out"`): `{"f0": 4, "f1": 58, "fills": [{"slot": 4, "item": "item/iron_ingot", "f": 8}, {"slot": "out", "item": "block/iron_block", "f": 28}], "flash": 26}`
+- **`tradeGui`** (Villager Trade GUI w/ price drop): `{"f0": 4, "f1": 68, "portrait": {"face": "villager"}, "rows": [{"give": [{"item": "item/emerald", "n": 38}], "get": {"item": "item/enchanted_book"}, "price": {"n": 38, "strike": 22, "to": 1}}]}`
+- **`chickHud`** (survival HUD): `{"hearts": {"keys": [[0, 20], [28, 2]]}, "timer": {"table": [[0, 10.0], [60, 0.0]], "warn": 3}}` (also supports `inventory`, `labels`, `itemIcons`, `bigHeart`)

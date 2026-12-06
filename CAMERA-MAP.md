@@ -33,3 +33,10 @@
 ## 3. Mandatory Shot Card & Self-Grade (Before Code)
 
 Add `card="..."` on each `sb.add_shot(...)` answering: `Purpose | Size+Preset | Continuity`, and grade yourself on **Variety 25% · Storytelling 25% · Execution 20% · Continuity 15% · Composition 15%** (`ShotBuilder` rejects 3 identical presets in a row!).
+
+## 4. Viewer-First Director Rules (Zero Documentary Talking Heads)
+
+1. **Every Shot Must Pay Rent ("Pass the Mute Test"):** Never just move the camera from Guy 1 -> Guy 2 while the narrator lectures like a documentary! If you mute the video, every beat must still show visible proof, transformation, emotional action, or readable Minecraft UI.
+2. **Expand `explainer` & `server-lore` with Minecraft UI (`raw` in `CHEATSHEET.md`):** Use `hud` live counters (`PRICE`, `$`, `%`), `tradeGui` emerald price changes/discounts, `craftGrid` 3x3 cause-and-effect recipes, `actionBar` alerts, `chickHud` (`hearts`, `timer`, `inventory`), and `chatHud` whenever the scene needs clear proof or survival tension — **always depending on the scene** (don't plaster UI over every shot!).
+3. **Hold UI & Contrast Pacing:** Contrast quiet holds (`hold`, ticking timer) with punchy reveals (`waves`, counter spike), and hold important UI/signs `~1.2–2.0s` so phone viewers can read them cleanly.
+4. **Build Depth Along `Z`:** Stack foreground shoulder/prop -> midground lens-facing subject -> background witnesses/set along `Z` so `9:16` shots have depth without forcing off-screen side-looks.
