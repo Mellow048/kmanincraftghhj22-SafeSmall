@@ -1,20 +1,18 @@
 # Topic Guide: `in-this-town`
 
-**Channel identity:** Fantasy / uncanny folklore Shorts built around **one weird town rule**, real human hurt/rivalry, a suspenseful deadline, and a deeply emotional payoff.
+**Channel identity:** Fast-paced fantasy folklore Shorts built around **one original weird rule + immediate emotional stakes (`0–8s`)**, deep human hurt/betrayal, and an unforgettable twist. **NEVER copy plot beats from reference films**, **NEVER stall for 30s on documentary lore**, and **BAN repetitive side-profile two-shots!**
 
-## Proven 6-Beat Structure (`in-this-town-nobody-can-let-their-flame-die`)
+## Fast 5-Beat Structure
 
-1. **Cold Rule Hook (`01`, Frame 0)**: State the rule in 1 punchy sentence: *"In this town, nobody was allowed to..."* Start immediately with the visual phenomenon on Frame 0 (`soulFlames`, `wallClocks`, `doors`, etc.).
-2. **Rule Proof (`02`–`04`)**: Contrast what happens when people follow the rule vs break it (glowing warm love vs cold gray spark & crack/trap consequence).
-3. **Childhood Wound & Rivalry (`05`–`15`)**: Show *who* made the hero doubt or hurt — real personal emotions (rejection, jealousy, locking a friend/sibling out), NOT random trivia.
-4. **Escalating Countdown (`16`–`27`)**: Clock ticking (`wallClocks`), sprinting, midnight chimes (`sfx: "bell"`), ground cracking (`ShotBuilder.floor_crack`).
-5. **Emotional Confession Bridge (`28`–`39`, CUT 1)**: Plunge (`cut=True`) into `add_void_chamber()`. Switch BGM in `sound.json` to **`assets/music/in_this_town_sad.m4a` with `"loop": false`** (~39s max — NEVER loop!). Keep quiet cave ambience + soft tether/`reach` reveal.
-6. **Loop Twist Return (`40`–end)**: Warm return to Frame 0 street framing (`InThisTownMusic.aac`), closing the rule loop emotionally.
+1. **Rule + Conflict Hook (`01–02`, `0–8s`)**: Frame 0 hits immediately on a tight `face_closeup` / `over_shoulder` stating the supernatural rule + personal stake right away (*"In this town, breaking a promise turns someone who loves you to glass..."*).
+2. **Isolated Scenes + Wood-Pillar Wipes (`03–08`, `scene-a -> scene-b`)**: Build each location in its own isolated kebab-case set (`scene-a`, `scene-b`, `scene-c`), wipe cleanly across a foreground oak pillar (`wipe_out=True` -> `cut=True, wipe_in=True`), keep cast persistent inside each scene, and alternate `low_angle` / `dutch` / `over_shoulder` / `reaction_closeup`!
+3. **Spreading Consequence (`09–14`)**: Real danger hits visually (`high_angle`, `dolly_zoom`, `floor_crack`, `storm`) before sunset/deadline.
+4. **Emotional Truth (`15–22`, `in_this_town_sad.m4a`, `"loop": false`!)**: Switch BGM to **one non-looped `<= 39s` play of `assets/music/in_this_town_sad.m4a`**. Intimate `over_shoulder` / `dolly_zoom` confession breaking the curse.
+5. **Loop Finale (`23–end`)**: Warm return (`InThisTownMusic.aac`) closing straight back into Frame 0.
 
 ## Hard Technical Specs
 
-- **Length & Voice**: `70–160s` (`~320–450` words; **never < 60s, never > 176s** — `178s` Shorts cap). First-person, plain 9-year-old sentences.
-- `maxCuts: 1` (continuous camera glide across open `+Z` town; 1 cut only for deep abyss/flashback).
-- Shader: `"default"` (cool starlit night + warm lanterns).
-- Gold starter template: [templates/in_this_town_template.py](../templates/in_this_town_template.py).
-- Full reference project: `projects/in-this-town-nobody-can-let-their-flame-die`.
+- **Length & Voice**: `70–160s` (`~320–430` words; never `<60s` or `>176s`). First-person, plain sentences (avoid hyphenated words).
+- **Female Cast**: Use **`wide/itt_girl`** for girl characters (long chestnut hair + rose ribbon); place stairs backrests behind sitting pads (`add_porch`).
+- `maxCuts: 3` (isolated 3D sets via foreground wood-wipe cuts; plan Shot Cards via [../CAMERA-MAP.md](../CAMERA-MAP.md)).
+- Shader: `"default"`. Gold starter template: [templates/in_this_town_template.py](../templates/in_this_town_template.py).

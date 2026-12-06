@@ -21,27 +21,28 @@ Keep scenery `z <= 3`, walk corridor `z = 4..7`, camera free `z >= 8`, and two-s
 - `st.add_void_chamber(cx=94, w=24, with_bench=True)` -> `{"center", "left_seat", "right_seat"}`
 - `st.add_trees(xs, z=-9, h=5)`, `st.add_lamp(x, z=2, lit=True, use_lamp=False)`
 - `st.set(x, y, z, blk)`, `st.fill(x0,y0,z0,x1,y1,z1, blk)`, `st.pop(x,y,z)`
-- `Stage.write_variant(sets_dir, "main", st.build_voxel("main"))`
-- `Stage.write_anchors(sets_dir, "main", shot_ids, spots_dict, shot_sets={...})`
+- `st.add_wipe_pillar(x, z, h=5, block="oak_log")` -> foreground beam for invisible whip-wipe cuts (`wipe_out=True` / `wipe_in=True`).
+- `Stage.write_variant(sets_dir, "scene-a", st.build_voxel("scene-a"))` (`set_id` MUST be kebab-case like `scene-a` — never underscores!).
+- `Stage.write_anchors(sets_dir, "scene-a", shot_ids, spots_dict, shot_sets={...})`
 
 ## 2. `ShotBuilder` API (`anim/build_autokey.py`)
 
 - `sb = ShotBuilder(topic="in-this-town"|"explainer"|"server-lore")`
-- `sb.add_shot(sid, *, set_name="main", subject="hero"|"two:a,b"|"face:hero", shot="wide"|"two_shot"|"medium"|"face_closeup", figs={...}, acts={...}, raw={...}, shake=[[f, amp]], cut=False)`
+- `sb.add_shot(sid, *, set_name="scene-a", subject="hero"|"girl", shot="three_quarter"|"over_shoulder"|"ots_right"|"face_closeup"|"reaction_closeup"|"low_angle"|"high_angle"|"dutch"|"follow_rear"|"lead_front"|"dolly_zoom"|"ground_level"|"ecu_eye"|"static_lock", wipe_out=False, wipe_in=False, card="Purpose|Size|Continuity", figs={...}, acts={...}, raw={...}, shake=[[f, amp]], cut=False)`
 - `ShotBuilder.floor_crack(x0, z0, x1, z1, f=12, color="#ff4040")` -> returns `(blockfx, outlines)` tuple.
-- `sb.write(proj_dir)` -> writes `anim/autokey.json`, syncs `anim/project.json` `sections`, updates `anim/shots.json`.
+- `sb.write(proj_dir)` -> enforces anti-repetition (rejects `>=3` consecutive identical `shot` presets!), writes `anim/autokey.json`, syncs `anim/project.json` & `shots.json`.
 
 **What `ShotBuilder` auto-fixes for you:**
-1. Locks camera `facing: 0` when actors face north (`abs(facing) > 82`).
-2. Adds `exit:<id>@0-12` when panning `>= 2.5m` between shots.
-3. Adds `airborne:<id>@0-end` when a walk changes Y `> 0.4m`.
-4. Lowers `soulFlames` (`offset: [0, 0.68, 0.24]`) and `tethers` (`yOffset: 0.68`) when an actor performs `sit` / `fallBack`.
+1. Preserves 3D OTS / High / Low / Dutch / Follow angles (`cam_director.py` presets) while protecting frontal `wide`/`two_shot` shots.
+2. Adds `exit:<id>@0-12` on every blended arrival and `block_ecu` on intentional wood-pillar wipes (`wipe_out`/`wipe_in`).
+3. Warns if a character disappears mid-scene (`Scene persistence`).
+4. Lower `soulFlames`/`tethers` Y offset when sitting; auto-translates `walk["frames"]`.
 
 ## 3. Valid `acts`, FX, Skins, and Audio
 
-- **Acting `kind`**: `talk`, `wave`, `point`, `crouch`, `sit`, `fallBack`, `shrug`, `nod`, `headShake`, `headDrop`, `doubleTake`, `reach`, `punch`, `place`, `thumbsUp`, `armsUp`, `present`, `badge` (`badge: "?"|"!"`), `expr` (`expr: "grin"|"joy"|"laugh"|"sad"|"cry"|"shock"|"nervous"|"confused"|"angry"|"relief"|"aha"`).
+- **Acting `kind`**: `talk`, `wave`, `point`, `crouch`, `sit`, `kneel`, `fallBack`, `shrug`, `nod`, `headShake`, `headDrop`, `doubleTake`, `reach`, `punch`, `place`, `thumbsUp`, `armsUp`, `present`, `badge` (`badge: "?"|"!"`), `expr` (`expr: "neutral"|"shock"|"happy"|"sad"|"angry"|"worried"|"excited"`).
 - **FX inside `raw`**: `doors`, `signs`, `items`, `waves`, `blockfx`, `outlines`, `cracks` (vertical walls only: `face` + `from`), `soulFlames`, `tethers`, `wallClocks`, `chatHud`, `fallingBlocks`, `bursts`, `tags`.
-- **Wide skins (`wide/<name>`)**: `itt_red`, `itt_kid`, `felint`, `sterling`, `explainer_builder`, `explainer_maya`, `explainer_sam`, `mv_hero`, `server_hero`, `server_owner`, `server_bully`, `server_griefer`, `server_mom`, `server_friend_a`, `server_friend_b`, `server_friend_c`.
+- **Wide skins (`wide/<name>`)**: `itt_red`, **`itt_girl`** (female lead w/ long hair + rose ribbon), `itt_kid`, `felint`, `sterling`, `explainer_builder`, `explainer_maya`, `explainer_sam`, `mv_hero`, `server_hero`, `server_owner`, `server_bully`, `server_griefer`, `server_mom`, `server_friend_a`, `server_friend_b`, `server_friend_c`.
 - **Music (`assets/music/`)**: `InThisTownMusic.aac`, `in_this_town_sad.m4a` (`"loop": false`!), `explainer_bgm_loop.wav`, `up_happy.m4a`, `up_sad.m4a`.
 - **Checks**:
   - `npm run preflight -- <slug>` (<0.1s schema, `@word`, SFX, & sad-loop check)

@@ -1,16 +1,17 @@
 # Agent Guide — Kmanincraft SafeSmall
 
-Read ONLY: `AGENTS.md` + `CHEATSHEET.md` + one `topics/<topic>.md`.
-**NEVER write raw `.voxel.json` or `autokey.json` by hand.** Always edit `sets/build_sets.py` (`Stage`) and `anim/build_autokey.py` (`ShotBuilder`). They enforce camera corridors, block palettes, actor facing, and FX safety automatically.
+Read ONLY: `AGENTS.md` + `CAMERA-MAP.md` + `CHEATSHEET.md` + one `topics/<topic>.md`. (Never read `CAMERA-TECHNIQUES.md` in full — use line links in `CAMERA-MAP.md`!)
+**NEVER write raw `.voxel.json` or `autokey.json` by hand.** Always edit `sets/build_sets.py` (`Stage`) and `anim/build_autokey.py` (`ShotBuilder`).
 
-## 7-Step Workflow
+## 8-Step Workflow
 
 1. **Scaffold** (generates `sets/build_sets.py`, `anim/build_autokey.py`, `narration.md`, `sound.json`, registers `src/Root.tsx`):
    ```bash
    npm run new -- "Your Title" --topic in-this-town   # or explainer | server-lore
    ```
-2. **Copy/adapt template**: Check `topics/<topic>.md` and `templates/<topic>_template.py`. Edit `projects/<slug>/narration.md`, `sound.json`, `sets/build_sets.py`, and `anim/build_autokey.py`.
-3. **Voice + Word Alignment**:
+2. **Cinematography Pass BEFORE Animating**: Open [CAMERA-MAP.md](CAMERA-MAP.md), pick varied 3D presets (`over_shoulder`, `ots_right`, `three_quarter`, `face_closeup`, `reaction_closeup`, `low_angle`, `high_angle`, `dutch`, `dolly_zoom`) + wood-pillar wipe cuts (`wipe_out` -> `cut, wipe_in`) across **isolated** `scene-a`/`scene-b` sets. Self-grade **Variety 25% · Storytelling 25% · Execution 20% · Continuity 15% · Composition 15%**.
+3. **Write Script & Builders**: Check `topics/<topic>.md` and `templates/<topic>_template.py`. Edit `narration.md` (hit conflict inside 8s, NO 30s documentary stall, NO copying plots!), `sound.json`, `sets/build_sets.py`, and `anim/build_autokey.py` (with `card="..."` per shot).
+4. **Voice + Word Alignment**:
    ```bash
    python3 scripts/tts.py <slug>
    python3 scripts/narration.py build <slug> --require-alignment
