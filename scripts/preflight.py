@@ -86,6 +86,9 @@ def check_project(proj: Path) -> tuple[list[str], list[str]]:
     cues = _parse_narration(nar_p)
     if not cues:
         fail("narration.md missing or contains no `[01] ...` cues")
+    for cid, txt in cues.items():
+        for hw in re.findall(r"\b[a-zA-Z]+-[a-zA-Z]+\b", txt):
+            warn(f"narration [{cid}]: hyphenated '{hw}' may fail PocketSphinx --require-alignment (write as separate words)")
 
     # 1. Check audio timing / Shorts 178s duration limit
     timing_p = proj / "audio" / "timing.json"

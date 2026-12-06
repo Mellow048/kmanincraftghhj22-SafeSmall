@@ -12,7 +12,7 @@
 
 ## Critical Quality Rule
 
-- **Narrate ONLY what the viewer literally sees on screen.** Never read technical anatomy or muscle/brain-region jargon over unrelated redstone or plain oak blocks! If you explain a trigger, switch, doorway, or memory slot, put physical blocks/signs/doors right there representing that exact concept.
-- Keep scenes bright (`sky="day"`, `lamp_on`), uncluttered, `maxCuts: 7`.
+- **Narrate ONLY what the viewer literally sees on screen.** Never read technical anatomy or muscle/brain-region jargon over unrelated redstone or plain oak blocks! If you explain biology/triggers, use `brains`, `muscleGates`, `pouches`, `signs`, `doors`, or `items` right on stage.
+- **Length & Cast**: `55–95s` (`~180–300` words). Leads: **Felint** (`wide/felint`) + **Sterling** (`wide/sterling`). Bright sets (`sky="day"`, `lamp_on`), `maxCuts: 7`.
 - Gold starter template: [templates/explainer_template.py](../templates/explainer_template.py).
 - Full reference project: `projects/why-your-brain-forgets-when-you-enter-a-room`.
