@@ -1,0 +1,3360 @@
+{
+ "continuous": true,
+ "maxCuts": 6,
+ "shader": "server-shaders",
+ "cameraStyle": "server-lore",
+ "captions": {
+  "style": "smp-pixel",
+  "y": 0.575,
+  "size": 0.88,
+  "letterCase": "upper",
+  "accentColor": "#ffd84d",
+  "motion": "on-beat"
+ },
+ "cast": {
+  "hero": {
+   "mob": "player",
+   "skin": "wide/server_hero",
+   "h": 1.8
+  },
+  "owner": {
+   "mob": "player",
+   "skin": "wide/server_owner",
+   "h": 1.8
+  },
+  "friend": {
+   "mob": "player",
+   "skin": "wide/server_friend_a",
+   "h": 1.8
+  },
+  "griefer": {
+   "mob": "player",
+   "skin": "wide/server_griefer",
+   "h": 1.8
+  },
+  "mom": {
+   "mob": "player",
+   "skin": "wide/server_mom",
+   "h": 1.8
+  }
+ },
+ "shots": {
+  "01": {
+   "set": "main",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "hero",
+    "headroom": 0.19
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "place",
+      "f": 10
+     },
+     {
+      "kind": "expr",
+      "f": 16,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south"
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "TAKE WHAT\nYOU NEED",
+      "w": 2.1,
+      "h": 1.0,
+      "post": 1.55,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero"
+     }
+    ]
+   }
+  },
+  "02": {
+   "set": "main",
+   "cam": {
+    "shot": "low_angle",
+    "subject": "griefer",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "griefer": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "excited"
+     },
+     {
+      "kind": "point",
+      "f": 18,
+      "len": 22
+     }
+    ],
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 20,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south"
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "FREE LOOT?\nLOL",
+      "w": 1.9,
+      "h": 0.9,
+      "post": 1.5,
+      "appear": 8,
+      "lit": [
+       [
+        8,
+        0.95
+       ]
+      ]
+     }
+    ],
+    "chatHud": {
+     "lines": [
+      {
+       "f": 8,
+       "sender": "Griefer",
+       "senderColor": "#ff5555",
+       "text": "begging for scraps lol"
+      }
+     ]
+    },
+    "tags": [
+     "exit:hero@0-end",
+     "exit:owner@0-end",
+     "exit:friend@0-end",
+     "exit:griefer@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "griefer",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "03": {
+   "set": "main",
+   "cam": {
+    "shot": "over_shoulder",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "headShake",
+      "f": 8
+     }
+    ],
+    "owner": [
+     {
+      "kind": "shrug",
+      "f": 16
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south"
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "TAKE WHAT\nYOU NEED",
+      "w": 2.1,
+      "h": 1.0,
+      "post": 1.55,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "04": {
+   "set": "main",
+   "cam": {
+    "shot": "dutch",
+    "subject": "two:hero,griefer",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "griefer": [
+     {
+      "kind": "punch",
+      "f": 10,
+      "len": 20
+     }
+    ],
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 12,
+      "expr": "sad"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south",
+      "open": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        1
+       ],
+       [
+        44,
+        1
+       ],
+       [
+        58,
+        0
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "item": "iron_ingot",
+      "from": [
+       0.2,
+       1.3,
+       4.2
+      ],
+      "land": [
+       0.8,
+       0.2,
+       4.6
+      ],
+      "f": 18,
+      "dur": 9
+     }
+    ],
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "griefer",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "05": {
+   "set": "main",
+   "cam": {
+    "shot": "follow_rear",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "place",
+      "f": 12
+     },
+     {
+      "kind": "crouch",
+      "f": 20,
+      "len": 20
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south"
+     }
+    ],
+    "items": [
+     {
+      "item": "bread",
+      "from": [
+       -1.4,
+       1.0,
+       5.4
+      ],
+      "land": [
+       0.5,
+       0.45,
+       4.0
+      ],
+      "f": 16,
+      "dur": 10
+     },
+     {
+      "item": "wooden_pickaxe",
+      "from": [
+       -1.4,
+       1.2,
+       5.4
+      ],
+      "land": [
+       0.8,
+       0.45,
+       4.0
+      ],
+      "f": 24,
+      "dur": 10
+     }
+    ],
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "06": {
+   "set": "main",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "owner",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "owner": [
+     {
+      "kind": "talk",
+      "f": 4,
+      "len": 34
+     },
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "angry"
+     }
+    ],
+    "hero": [
+     {
+      "kind": "headDrop",
+      "f": 16
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south"
+     }
+    ],
+    "tags": [
+     "exit:hero@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:owner@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "owner",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "07": {
+   "set": "main",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "place",
+      "f": 8
+     },
+     {
+      "kind": "expr",
+      "f": 16,
+      "expr": "neutral"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south"
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "TAKE WHAT\nYOU NEED",
+      "w": 2.1,
+      "h": 1.0,
+      "post": 1.55,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "item": "torch",
+      "from": [
+       -1.4,
+       1.0,
+       5.4
+      ],
+      "land": [
+       -1.4,
+       0.7,
+       4.2
+      ],
+      "f": 20,
+      "dur": 8
+     }
+    ],
+    "tags": [
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "08": {
+   "set": "main",
+   "cam": {
+    "shot": "dolly_zoom",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "lookUp",
+      "f": 14
+     },
+     {
+      "kind": "expr",
+      "f": 18,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south"
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "TAKE WHAT\nYOU NEED",
+      "w": 2.1,
+      "h": 1.0,
+      "post": 1.55,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "09": {
+   "set": "main",
+   "cam": {
+    "shot": "lead_front",
+    "subject": "friend",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "friend": [
+     {
+      "kind": "spawn",
+      "f": 0
+     },
+     {
+      "kind": "doubleTake",
+      "f": 10
+     }
+    ],
+    "hero": [
+     {
+      "kind": "wave",
+      "f": 16,
+      "len": 20
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south"
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "TAKE WHAT\nYOU NEED",
+      "w": 2.1,
+      "h": 1.0,
+      "post": 1.55,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "chatHud": {
+     "lines": [
+      {
+       "f": 4,
+       "text": "Aster joined the game",
+       "color": "#55ffff"
+      }
+     ]
+    },
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "friend",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "10": {
+   "set": "main",
+   "cam": {
+    "shot": "over_shoulder",
+    "subject": "two:hero,friend",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "present",
+      "f": 8,
+      "len": 26
+     }
+    ],
+    "friend": [
+     {
+      "kind": "expr",
+      "f": 12,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south",
+      "open": [
+       [
+        0,
+        0
+       ],
+       [
+        16,
+        1
+       ],
+       [
+        52,
+        1
+       ],
+       [
+        66,
+        0
+       ]
+      ]
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "TAKE WHAT\nYOU NEED",
+      "w": 2.1,
+      "h": 1.0,
+      "post": 1.55,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "friend",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "11": {
+   "set": "main",
+   "cam": {
+    "shot": "high_angle",
+    "subject": "friend",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -12,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 10,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "friend": [
+     {
+      "kind": "headDrop",
+      "f": 12
+     },
+     {
+      "kind": "expr",
+      "f": 18,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south",
+      "open": [
+       [
+        0,
+        0
+       ],
+       [
+        16,
+        1
+       ],
+       [
+        52,
+        1
+       ],
+       [
+        66,
+        0
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "item": "bread",
+      "from": [
+       0.1,
+       1.2,
+       4.0
+      ],
+      "land": [
+       0.1,
+       0.55,
+       4.0
+      ],
+      "f": 8,
+      "dur": 7
+     },
+     {
+      "item": "wooden_pickaxe",
+      "from": [
+       0.5,
+       1.3,
+       4.0
+      ],
+      "land": [
+       0.5,
+       0.55,
+       4.0
+      ],
+      "f": 16,
+      "dur": 7
+     },
+     {
+      "item": "map",
+      "from": [
+       0.9,
+       1.2,
+       4.0
+      ],
+      "land": [
+       0.9,
+       0.55,
+       4.0
+      ],
+      "f": 24,
+      "dur": 7
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "SAFE PATH\nNORTH",
+      "w": 1.9,
+      "h": 0.9,
+      "post": 1.5,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:hero@0-end",
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "friend",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "12": {
+   "set": "main",
+   "cam": {
+    "shot": "follow_rear",
+    "subject": "friend",
+    "headroom": 0.19
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      12.2,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "friend"
+    },
+    "owner": {
+     "at": [
+      13.8,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      14.2,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "friend"
+    },
+    "friend": {
+     "at": [
+      18.5,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "hero"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "friend": [
+     {
+      "kind": "crouchRun",
+      "f": 4,
+      "len": 40
+     }
+    ],
+    "hero": [
+     {
+      "kind": "point",
+      "f": 14,
+      "len": 20
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "friend"
+     }
+    ]
+   }
+  },
+  "13": {
+   "set": "trap",
+   "cam": {
+    "shot": "high_angle",
+    "subject": "friend",
+    "headroom": 0.19
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      12.2,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "friend"
+    },
+    "owner": {
+     "at": [
+      13.8,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      14.2,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "friend"
+    },
+    "friend": {
+     "at": [
+      18.5,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "hero"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "friend": [
+     {
+      "kind": "doubleTake",
+      "f": 8
+     },
+     {
+      "kind": "expr",
+      "f": 12,
+      "expr": "shock"
+     }
+    ],
+    "griefer": [
+     {
+      "kind": "place",
+      "f": 10
+     }
+    ]
+   },
+   "raw": {
+    "waves": [
+     {
+      "cells": [
+       [
+        16,
+        0,
+        4,
+        8
+       ],
+       [
+        16,
+        1,
+        4,
+        12
+       ],
+       [
+        16,
+        2,
+        4,
+        16
+       ],
+       [
+        16,
+        0,
+        5,
+        20
+       ],
+       [
+        16,
+        1,
+        5,
+        24
+       ],
+       [
+        16,
+        2,
+        5,
+        28
+       ],
+       [
+        16,
+        0,
+        6,
+        32
+       ],
+       [
+        16,
+        1,
+        6,
+        36
+       ],
+       [
+        16,
+        2,
+        6,
+        40
+       ]
+      ],
+      "from": "air",
+      "to": "trap"
+     }
+    ],
+    "tags": [
+     "exit:hero@0-end",
+     "exit:owner@0-end",
+     "exit:griefer@0-end"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "friend"
+     }
+    ]
+   }
+  },
+  "14": {
+   "set": "trap",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      12.2,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "friend"
+    },
+    "owner": {
+     "at": [
+      13.8,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      14.2,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "friend"
+    },
+    "friend": {
+     "at": [
+      18.5,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "talk",
+      "f": 4,
+      "len": 34
+     },
+     {
+      "kind": "expr",
+      "f": 9,
+      "expr": "angry"
+     }
+    ]
+   },
+   "raw": {
+    "chatHud": {
+     "lines": [
+      {
+       "f": 8,
+       "sender": "Rowan",
+       "senderColor": "#55ff55",
+       "text": "I know that path."
+      }
+     ]
+    },
+    "tags": [
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "15": {
+   "set": "trap",
+   "cam": {
+    "shot": "lead_front",
+    "subject": "two:hero,owner",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      12.2,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "friend"
+    },
+    "owner": {
+     "at": [
+      13.8,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      14.2,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "friend"
+    },
+    "friend": {
+     "at": [
+      18.5,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "swing",
+      "f": 8
+     },
+     {
+      "kind": "expr",
+      "f": 14,
+      "expr": "angry"
+     }
+    ],
+    "owner": [
+     {
+      "kind": "crouchRun",
+      "f": 12,
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "items": [
+     {
+      "item": "iron_sword",
+      "from": [
+       12.2,
+       1.0,
+       5.4
+      ],
+      "land": [
+       15.0,
+       0.9,
+       5.4
+      ],
+      "f": 20,
+      "dur": 10
+     }
+    ],
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "owner",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "16": {
+   "set": "trap",
+   "cam": {
+    "shot": "over_shoulder",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      12.2,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "friend"
+    },
+    "owner": {
+     "at": [
+      13.8,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      14.2,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "friend"
+    },
+    "friend": {
+     "at": [
+      18.5,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "present",
+      "f": 10,
+      "len": 24
+     }
+    ],
+    "friend": [
+     {
+      "kind": "expr",
+      "f": 16,
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "items": [
+     {
+      "item": "compass",
+      "from": [
+       12.3,
+       1.2,
+       5.4
+      ],
+      "land": [
+       18.5,
+       0.9,
+       5.4
+      ],
+      "f": 18,
+      "dur": 10
+     }
+    ],
+    "tags": [
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "17": {
+   "set": "trap",
+   "cam": {
+    "shot": "dutch",
+    "subject": "two:hero,friend",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      12.2,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "friend"
+    },
+    "owner": {
+     "at": [
+      13.8,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      14.2,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "friend"
+    },
+    "friend": {
+     "at": [
+      18.5,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "attack",
+      "f": 10
+     },
+     {
+      "kind": "expr",
+      "f": 14,
+      "expr": "worried"
+     }
+    ],
+    "friend": [
+     {
+      "kind": "crouch",
+      "f": 12,
+      "len": 24
+     }
+    ],
+    "griefer": [
+     {
+      "kind": "expr",
+      "f": 16,
+      "expr": "angry"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "friend",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "18": {
+   "set": "trap",
+   "cam": {
+    "shot": "low_angle",
+    "subject": "two:hero,owner",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      12.2,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "friend"
+    },
+    "owner": {
+     "at": [
+      13.8,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      14.2,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "friend"
+    },
+    "friend": {
+     "at": [
+      18.5,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "owner": [
+     {
+      "kind": "place",
+      "f": 10,
+      "len": 22
+     }
+    ],
+    "hero": [
+     {
+      "kind": "present",
+      "f": 18,
+      "len": 20
+     }
+    ]
+   },
+   "raw": {
+    "waves": [
+     {
+      "cells": [
+       [
+        16,
+        0,
+        4,
+        4
+       ],
+       [
+        16,
+        1,
+        4,
+        8
+       ],
+       [
+        16,
+        2,
+        4,
+        12
+       ],
+       [
+        16,
+        0,
+        5,
+        16
+       ],
+       [
+        16,
+        1,
+        5,
+        20
+       ],
+       [
+        16,
+        2,
+        5,
+        24
+       ],
+       [
+        16,
+        0,
+        6,
+        28
+       ],
+       [
+        16,
+        1,
+        6,
+        32
+       ],
+       [
+        16,
+        2,
+        6,
+        36
+       ],
+       [
+        14,
+        -1,
+        4,
+        42
+       ],
+       [
+        15,
+        -1,
+        4,
+        46
+       ],
+       [
+        16,
+        -1,
+        4,
+        50
+       ],
+       [
+        17,
+        -1,
+        4,
+        54
+       ],
+       [
+        14,
+        -1,
+        5,
+        58
+       ],
+       [
+        15,
+        -1,
+        5,
+        62
+       ],
+       [
+        16,
+        -1,
+        5,
+        66
+       ],
+       [
+        17,
+        -1,
+        5,
+        70
+       ],
+       [
+        14,
+        -1,
+        6,
+        74
+       ],
+       [
+        15,
+        -1,
+        6,
+        78
+       ],
+       [
+        16,
+        -1,
+        6,
+        82
+       ],
+       [
+        17,
+        -1,
+        6,
+        86
+       ]
+      ],
+      "from": "trap",
+      "to": "fort"
+     }
+    ],
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "owner",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "19": {
+   "set": "trap",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "griefer",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      12.2,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "friend"
+    },
+    "owner": {
+     "at": [
+      13.8,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      14.2,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "friend"
+    },
+    "friend": {
+     "at": [
+      18.5,
+      0.0,
+      5.4
+     ],
+     "facing": 8,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "griefer": [
+     {
+      "kind": "headDrop",
+      "f": 8
+     },
+     {
+      "kind": "crouchRun",
+      "f": 16,
+      "len": 28
+     }
+    ],
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 18,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-end",
+     "exit:owner@0-end",
+     "exit:friend@0-end",
+     "exit:griefer@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "griefer",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "20": {
+   "set": "trap",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 4,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": 0,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "talk",
+      "f": 4,
+      "len": 36
+     }
+    ],
+    "owner": [
+     {
+      "kind": "expr",
+      "f": 18,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south",
+      "open": [
+       [
+        0,
+        0
+       ],
+       [
+        16,
+        1
+       ],
+       [
+        52,
+        1
+       ],
+       [
+        66,
+        0
+       ]
+      ]
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "TAKE WHAT\nYOU NEED",
+      "w": 2.1,
+      "h": 1.0,
+      "post": 1.55,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "21": {
+   "set": "trap",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "owner",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 4,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": 0,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "owner": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "sad"
+     }
+    ],
+    "hero": [
+     {
+      "kind": "headDrop",
+      "f": 16
+     }
+    ]
+   },
+   "raw": {
+    "chatHud": {
+     "lines": [
+      {
+       "f": 6,
+       "text": "A stranger left bread and a map."
+      }
+     ]
+    },
+    "tags": [
+     "exit:hero@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:owner@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "owner",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "22": {
+   "set": "trap",
+   "cam": {
+    "shot": "dolly_zoom",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 4,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": 0,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "doubleTake",
+      "f": 8
+     },
+     {
+      "kind": "expr",
+      "f": 16,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south",
+      "open": [
+       [
+        0,
+        0
+       ],
+       [
+        16,
+        1
+       ],
+       [
+        52,
+        1
+       ],
+       [
+        66,
+        0
+       ]
+      ]
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       0.4,
+       0.0,
+       2.1
+      ],
+      "facing": 0,
+      "text": "TAKE WHAT\nYOU NEED",
+      "w": 2.1,
+      "h": 1.0,
+      "post": 1.55,
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:owner@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "23": {
+   "set": "fort",
+   "cam": {
+    "shot": "macro_spectacle",
+    "subject": "two:hero,owner",
+    "headroom": 0.19
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 4,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": 0,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "hero": [
+     {
+      "kind": "place",
+      "f": 12
+     }
+    ],
+    "owner": [
+     {
+      "kind": "place",
+      "f": 20
+     }
+    ],
+    "friend": [
+     {
+      "kind": "wave",
+      "f": 26,
+      "len": 18
+     }
+    ]
+   },
+   "raw": {
+    "waves": [
+     {
+      "cells": [
+       [
+        -2,
+        1,
+        -3,
+        8
+       ],
+       [
+        4,
+        1,
+        -3,
+        12
+       ],
+       [
+        -2,
+        2,
+        -3,
+        16
+       ],
+       [
+        4,
+        2,
+        -3,
+        20
+       ],
+       [
+        -1,
+        3,
+        -3,
+        24
+       ],
+       [
+        0,
+        3,
+        -3,
+        28
+       ],
+       [
+        1,
+        3,
+        -3,
+        32
+       ],
+       [
+        2,
+        3,
+        -3,
+        36
+       ],
+       [
+        14,
+        -1,
+        4,
+        42
+       ],
+       [
+        15,
+        -1,
+        4,
+        46
+       ],
+       [
+        16,
+        -1,
+        4,
+        50
+       ],
+       [
+        17,
+        -1,
+        4,
+        54
+       ],
+       [
+        14,
+        -1,
+        5,
+        58
+       ],
+       [
+        15,
+        -1,
+        5,
+        62
+       ],
+       [
+        16,
+        -1,
+        5,
+        66
+       ],
+       [
+        17,
+        -1,
+        5,
+        70
+       ],
+       [
+        14,
+        -1,
+        6,
+        74
+       ],
+       [
+        15,
+        -1,
+        6,
+        78
+       ],
+       [
+        16,
+        -1,
+        6,
+        82
+       ],
+       [
+        17,
+        -1,
+        6,
+        86
+       ]
+      ],
+      "from": "air",
+      "to": "fort"
+     }
+    ],
+    "signs": [
+     {
+      "at": [
+       1.0,
+       0.0,
+       2.8
+      ],
+      "facing": 0,
+      "text": "FREE START\nTAKE ONE",
+      "w": 1.9,
+      "h": 0.9,
+      "post": 1.7,
+      "lit": [
+       [
+        0,
+        0.65
+       ],
+       [
+        24,
+        1.0
+       ]
+      ]
+     }
+    ],
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south",
+      "open": [
+       [
+        0,
+        0
+       ],
+       [
+        16,
+        1
+       ],
+       [
+        52,
+        1
+       ],
+       [
+        66,
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero"
+     },
+     {
+      "id": "owner"
+     }
+    ]
+   }
+  },
+  "24": {
+   "set": "fort",
+   "cam": {
+    "shot": "over_shoulder",
+    "subject": "two:hero,friend",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 4,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": 0,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "friend": [
+     {
+      "kind": "talk",
+      "f": 8,
+      "len": 30
+     },
+     {
+      "kind": "expr",
+      "f": 14,
+      "expr": "worried"
+     }
+    ],
+    "hero": [
+     {
+      "kind": "nod",
+      "f": 20
+     }
+    ]
+   },
+   "raw": {
+    "signs": [
+     {
+      "at": [
+       1.0,
+       0.0,
+       2.8
+      ],
+      "facing": 0,
+      "text": "FREE START\nTAKE ONE",
+      "w": 1.9,
+      "h": 0.9,
+      "post": 1.7,
+      "lit": [
+       [
+        0,
+        0.65
+       ],
+       [
+        24,
+        1.0
+       ]
+      ]
+     }
+    ],
+    "chatHud": {
+     "lines": [
+      {
+       "f": 10,
+       "sender": "Aster",
+       "senderColor": "#55ffff",
+       "text": "I thought nobody wanted me here."
+      }
+     ]
+    },
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "friend",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "25": {
+   "set": "fort",
+   "cam": {
+    "shot": "low_angle",
+    "subject": "owner",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 4,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": 0,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "owner": [
+     {
+      "kind": "talk",
+      "f": 6,
+      "len": 30
+     },
+     {
+      "kind": "thumbsUp",
+      "f": 20,
+      "len": 22
+     }
+    ],
+    "friend": [
+     {
+      "kind": "expr",
+      "f": 16,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "signs": [
+     {
+      "at": [
+       1.0,
+       0.0,
+       2.8
+      ],
+      "facing": 0,
+      "text": "FREE START\nTAKE ONE",
+      "w": 1.9,
+      "h": 0.9,
+      "post": 1.7,
+      "lit": [
+       [
+        0,
+        0.65
+       ],
+       [
+        24,
+        1.0
+       ]
+      ]
+     }
+    ],
+    "chatHud": {
+     "lines": [
+      {
+       "f": 8,
+       "sender": "Owner",
+       "senderColor": "#ffd84d",
+       "text": "You belong here. Stay."
+      }
+     ]
+    },
+    "tags": [
+     "exit:hero@0-end",
+     "exit:griefer@0-end",
+     "exit:friend@0-end",
+     "exit:owner@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "owner",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "26": {
+   "set": "fort",
+   "cam": {
+    "shot": "wide",
+    "subject": "two:hero,friend",
+    "headroom": 0.28,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -1.4,
+      0.0,
+      5.4
+     ],
+     "facing": 4,
+     "look": "cam"
+    },
+    "owner": {
+     "at": [
+      1.4,
+      0.0,
+      5.4
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "griefer": {
+     "at": [
+      3.4,
+      0.0,
+      5.4
+     ],
+     "facing": 0,
+     "look": "hero"
+    },
+    "friend": {
+     "at": [
+      -3.2,
+      0.0,
+      5.3
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "crouch",
+      "f": 10,
+      "len": 26,
+      "n": 2
+     }
+    ],
+    "friend": [
+     {
+      "kind": "crouch",
+      "f": 12,
+      "len": 26,
+      "n": 2
+     }
+    ],
+    "owner": [
+     {
+      "kind": "crouch",
+      "f": 14,
+      "len": 24,
+      "n": 2
+     }
+    ]
+   },
+   "raw": {
+    "signs": [
+     {
+      "at": [
+       1.0,
+       0.0,
+       2.8
+      ],
+      "facing": 0,
+      "text": "FREE START\nTAKE ONE",
+      "w": 1.9,
+      "h": 0.9,
+      "post": 1.7,
+      "lit": [
+       [
+        0,
+        0.65
+       ],
+       [
+        24,
+        1.0
+       ]
+      ]
+     }
+    ],
+    "chests": [
+     {
+      "at": [
+       0.5,
+       0.0,
+       4.0
+      ],
+      "facing": "south",
+      "open": [
+       [
+        0,
+        0
+       ],
+       [
+        16,
+        1
+       ],
+       [
+        52,
+        1
+       ],
+       [
+        66,
+        0
+       ]
+      ]
+     }
+    ],
+    "chatHud": {
+     "lines": [
+      {
+       "f": 12,
+       "text": "Take what you need. Stay."
+      }
+     ]
+    },
+    "tags": [
+     "exit:hero@0-18",
+     "exit:owner@0-18",
+     "exit:griefer@0-18",
+     "exit:friend@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "friend",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  }
+ }
+}

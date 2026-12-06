@@ -1,0 +1,2298 @@
+{
+ "continuous": true,
+ "maxCuts": 3,
+ "shader": "default",
+ "cameraStyle": "in-this-town",
+ "captions": {
+  "style": "mc-pixel",
+  "y": 0.715,
+  "size": 1.05,
+  "letterCase": "upper",
+  "motion": "on-beat"
+ },
+ "cast": {
+  "hero": {
+   "mob": "player",
+   "skin": "wide/itt_red",
+   "h": 1.8
+  },
+  "girl": {
+   "mob": "player",
+   "skin": "wide/itt_girl",
+   "h": 1.8
+  },
+  "rival": {
+   "mob": "player",
+   "skin": "wide/server_bully",
+   "h": 1.8
+  },
+  "friend": {
+   "mob": "player",
+   "skin": "wide/server_friend_c",
+   "h": 1.8
+  },
+  "mom": {
+   "mob": "player",
+   "skin": "wide/server_mom",
+   "h": 1.8
+  },
+  "dad": {
+   "mob": "player",
+   "skin": "wide/mv_hero",
+   "h": 1.8
+  },
+  "eld1": {
+   "mob": "villager",
+   "type": "plains",
+   "prof": "librarian"
+  },
+  "eld2": {
+   "mob": "villager",
+   "type": "plains",
+   "prof": "farmer"
+  },
+  "npc1": {
+   "mob": "villager",
+   "type": "plains",
+   "prof": "butcher"
+  },
+  "npc2": {
+   "mob": "villager",
+   "type": "plains",
+   "prof": "cleric"
+  }
+ },
+ "shots": {
+  "01": {
+   "set": "scene-a",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "hero",
+    "headroom": 0.19
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -2.4,
+      0.0,
+      5.6
+     ],
+     "facing": 18,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      1.0,
+      0.0,
+      5.0
+     ],
+     "facing": -20,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -0.1,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "talk",
+      "f": 2,
+      "len": 44
+     },
+     {
+      "kind": "expr",
+      "f": 3,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero"
+     }
+    ]
+   }
+  },
+  "02": {
+   "set": "scene-a",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "girl",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -2.4,
+      0.0,
+      5.6
+     ],
+     "facing": 18,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      1.0,
+      0.0,
+      5.0
+     ],
+     "facing": -20,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -0.1,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "girl": [
+     {
+      "kind": "expr",
+      "f": 4,
+      "expr": "sad"
+     }
+    ],
+    "mom": [
+     {
+      "kind": "headDrop",
+      "f": 16
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:hero@0-end",
+     "exit:mom@0-end",
+     "exit:girl@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "girl",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "03": {
+   "set": "scene-a",
+   "cam": {
+    "shot": "over_shoulder",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -2.4,
+      0.0,
+      5.6
+     ],
+     "facing": 18,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      1.0,
+      0.0,
+      5.0
+     ],
+     "facing": -20,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -0.1,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "talk",
+      "f": 4,
+      "len": 38
+     }
+    ],
+    "girl": [
+     {
+      "kind": "present",
+      "f": 12,
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "item": "bread",
+      "from": [
+       0.4,
+       1.0,
+       4.8
+      ],
+      "land": [
+       0.4,
+       0.5,
+       4.8
+      ],
+      "f": 16,
+      "dur": 8
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "04": {
+   "set": "scene-a",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "two:hero,girl",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -2.4,
+      0.0,
+      5.6
+     ],
+     "facing": 18,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      1.0,
+      0.0,
+      5.0
+     ],
+     "facing": -20,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -0.1,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "girl": [
+     {
+      "kind": "point",
+      "f": 12,
+      "len": 20
+     }
+    ],
+    "hero": [
+     {
+      "kind": "headShake",
+      "f": 20
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:hero@0-18",
+     "exit:girl@0-18",
+     "exit:mom@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "girl",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "05": {
+   "set": "scene-a",
+   "cam": {
+    "shot": "low_angle",
+    "subject": "mom",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -2.4,
+      0.0,
+      5.6
+     ],
+     "facing": 18,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      1.0,
+      0.0,
+      5.0
+     ],
+     "facing": -20,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -0.1,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "mom": [
+     {
+      "kind": "talk",
+      "f": 4,
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": 5,
+      "expr": "worried"
+     }
+    ],
+    "hero": [
+     {
+      "kind": "lookCam",
+      "f": 22
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:hero@0-end",
+     "exit:girl@0-end",
+     "exit:mom@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mom",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "06": {
+   "set": "scene-a",
+   "cam": {
+    "shots": [
+     {
+      "shot": "dolly_zoom",
+      "subject": "hero",
+      "headroom": 0.19,
+      "start": 0,
+      "end": "end-7"
+     },
+     {
+      "move": "whip",
+      "size": "wide",
+      "sizeTo": "wide",
+      "subject": "hero",
+      "azimuth": 18.0,
+      "azimuthTo": -92.0,
+      "blur": true,
+      "wipe": true,
+      "start": "end-7",
+      "end": "end",
+      "ease": "expoIn"
+     }
+    ],
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -2.4,
+      0.0,
+      5.6
+     ],
+     "facing": 18,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      1.0,
+      0.0,
+      5.0
+     ],
+     "facing": -20,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -0.1,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 4,
+      "expr": "sad"
+     },
+     {
+      "kind": "wave",
+      "f": 18,
+      "len": 18
+     }
+    ],
+    "girl": [
+     {
+      "kind": "wave",
+      "f": 20,
+      "len": 18
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "exit:hero@0-18",
+     "block_ecu",
+     "occluded:hero@0-end",
+     "exit:hero@end-9-end"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "07": {
+   "set": "scene-b",
+   "cam": {
+    "shots": [
+     {
+      "move": "whip",
+      "size": "wide",
+      "sizeTo": "wide",
+      "subject": "hero",
+      "azimuth": 92.0,
+      "azimuthTo": 18.0,
+      "blur": true,
+      "wipe": true,
+      "start": 0,
+      "end": 7,
+      "ease": "expoOut"
+     },
+     {
+      "shot": "low_angle",
+      "subject": "hero",
+      "headroom": 0.19,
+      "start": 7
+     }
+    ]
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -3.0,
+      0.0,
+      5.5
+     ],
+     "facing": 8,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      -5.0,
+      0.0,
+      5.3
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -1.0,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "hero": [
+     {
+      "kind": "doubleTake",
+      "f": 6
+     },
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "blockfx": [
+     {
+      "from": [
+       -6,
+       -1,
+       4
+      ],
+      "to": [
+       -2,
+       -1,
+       6
+      ],
+      "taps": [
+       8
+      ],
+      "glassy": 16,
+      "stagger": 2
+     }
+    ],
+    "outlines": [
+     {
+      "from": [
+       -6,
+       -1,
+       4
+      ],
+      "to": [
+       -2,
+       -1,
+       6
+      ],
+      "color": "#83d9ff",
+      "f": 8,
+      "width": 0.04
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "block_ecu",
+     "occluded:hero@0-end",
+     "exit:hero@0-10"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero"
+     }
+    ]
+   }
+  },
+  "08": {
+   "set": "scene-b",
+   "cam": {
+    "shot": "lead_front",
+    "subject": "girl",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -3.0,
+      0.0,
+      5.5
+     ],
+     "facing": 8,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      -5.0,
+      0.0,
+      5.3
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -1.0,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "girl": [
+     {
+      "kind": "crouch",
+      "f": 8,
+      "len": 24
+     },
+     {
+      "kind": "expr",
+      "f": 10,
+      "expr": "sad"
+     }
+    ],
+    "hero": [
+     {
+      "kind": "headDrop",
+      "f": 18
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-18",
+     "exit:girl@0-18",
+     "exit:mom@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "girl",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "09": {
+   "set": "scene-b",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -3.0,
+      0.0,
+      5.5
+     ],
+     "facing": 8,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      -5.0,
+      0.0,
+      5.3
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -1.0,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 4,
+      "expr": "worried"
+     }
+    ],
+    "girl": [
+     {
+      "kind": "punch",
+      "f": 12,
+      "target": [
+       -1.5,
+       1.0,
+       5.3
+      ],
+      "len": 12
+     }
+    ]
+   },
+   "raw": {
+    "outlines": [
+     {
+      "from": [
+       -2,
+       -1,
+       4
+      ],
+      "to": [
+       0,
+       -1,
+       5
+      ],
+      "color": "#a6dfff",
+      "f": 10,
+      "width": 0.035
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "10": {
+   "set": "scene-b",
+   "cam": {
+    "shot": "over_shoulder",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -3.0,
+      0.0,
+      5.5
+     ],
+     "facing": 8,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      -5.0,
+      0.0,
+      5.3
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -1.0,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "lookUp",
+      "f": 12
+     },
+     {
+      "kind": "expr",
+      "f": 18,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "signs": [
+     {
+      "at": [
+       4.5,
+       0.0,
+       1.8
+      ],
+      "facing": 0,
+      "text": "HEALER\nRIDGE",
+      "w": 1.6,
+      "h": 0.8,
+      "post": 1.8,
+      "planks": "block/oak_planks",
+      "lit": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "11": {
+   "set": "scene-b",
+   "cam": {
+    "shot": "high_angle",
+    "subject": "two:hero,girl",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      10.5,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      8.3,
+      0.0,
+      5.3
+     ],
+     "facing": -5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      12.6,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "shrug",
+      "f": 12,
+      "len": 20
+     }
+    ],
+    "girl": [
+     {
+      "kind": "point",
+      "f": 18,
+      "target": [
+       10.5,
+       1.0,
+       5.5
+      ],
+      "len": 16
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-18",
+     "exit:girl@0-18",
+     "exit:mom@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "girl",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "12": {
+   "set": "scene-b",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "girl",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      10.5,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      8.3,
+      0.0,
+      5.3
+     ],
+     "facing": -5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      12.6,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "girl": [
+     {
+      "kind": "present",
+      "f": 8,
+      "len": 22
+     },
+     {
+      "kind": "expr",
+      "f": 10,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "items": [
+     {
+      "item": "glass_bottle",
+      "from": [
+       8.2,
+       1.4,
+       5.0
+      ],
+      "land": [
+       8.2,
+       0.9,
+       5.0
+      ],
+      "f": 10,
+      "dur": 8
+     }
+    ],
+    "tags": [
+     "exit:hero@0-end",
+     "exit:mom@0-end",
+     "exit:girl@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "girl",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "13": {
+   "set": "scene-b",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "mom",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      10.5,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      8.3,
+      0.0,
+      5.3
+     ],
+     "facing": -5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      12.6,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "mom": [
+     {
+      "kind": "wave",
+      "f": 12,
+      "len": 22
+     },
+     {
+      "kind": "expr",
+      "f": 14,
+      "expr": "sad"
+     }
+    ],
+    "hero": [
+     {
+      "kind": "doubleTake",
+      "f": 20
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-end",
+     "exit:girl@0-end",
+     "exit:mom@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mom",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "14": {
+   "set": "scene-b",
+   "cam": {
+    "shot": "dutch",
+    "subject": "two:hero,mom",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      10.5,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      8.3,
+      0.0,
+      5.3
+     ],
+     "facing": -5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      12.6,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 6,
+      "expr": "sad"
+     }
+    ],
+    "mom": [
+     {
+      "kind": "nod",
+      "f": 18,
+      "n": 1
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-18",
+     "exit:girl@0-18",
+     "exit:mom@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "mom",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "15": {
+   "set": "scene-b",
+   "cam": {
+    "shots": [
+     {
+      "shot": "three_quarter",
+      "subject": "hero",
+      "headroom": 0.19,
+      "start": 0,
+      "end": "end-7"
+     },
+     {
+      "move": "whip",
+      "size": "wide",
+      "sizeTo": "wide",
+      "subject": "hero",
+      "azimuth": 18.0,
+      "azimuthTo": -92.0,
+      "blur": true,
+      "wipe": true,
+      "start": "end-7",
+      "end": "end",
+      "ease": "expoIn"
+     }
+    ],
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      10.5,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      8.3,
+      0.0,
+      5.3
+     ],
+     "facing": -5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      12.6,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "acts": {
+    "girl": [
+     {
+      "kind": "reach",
+      "f": 10,
+      "target": [
+       10.5,
+       0.9,
+       5.5
+      ],
+      "len": 16
+     }
+    ],
+    "hero": [
+     {
+      "kind": "reach",
+      "f": 14,
+      "target": [
+       8.3,
+       0.8,
+       5.3
+      ],
+      "len": 16
+     }
+    ]
+   },
+   "raw": {
+    "items": [
+     {
+      "item": "tripwire_hook",
+      "from": [
+       9.2,
+       1.2,
+       5.3
+      ],
+      "land": [
+       9.2,
+       0.8,
+       5.3
+      ],
+      "f": 14,
+      "dur": 8
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "exit:hero@0-18",
+     "block_ecu",
+     "occluded:hero@0-end",
+     "exit:hero@end-9-end"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "16": {
+   "set": "scene-c",
+   "cam": {
+    "shots": [
+     {
+      "move": "whip",
+      "size": "wide",
+      "sizeTo": "wide",
+      "subject": "girl",
+      "azimuth": 92.0,
+      "azimuthTo": 18.0,
+      "blur": true,
+      "wipe": true,
+      "start": 0,
+      "end": 7,
+      "ease": "expoOut"
+     },
+     {
+      "shot": "over_shoulder",
+      "subject": "girl",
+      "headroom": 0.19,
+      "start": 7
+     }
+    ]
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -3.0,
+      0.0,
+      5.4
+     ],
+     "facing": 5,
+     "look": "cam"
+    },
+    "girl": {
+     "at": [
+      6.3,
+      0.0,
+      5.2
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      7.8,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "girl"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "girl": [
+     {
+      "kind": "talk",
+      "f": 4,
+      "len": 34
+     }
+    ],
+    "hero": [
+     {
+      "kind": "nod",
+      "f": 18,
+      "n": 1
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-end",
+     "exit:mom@0-end",
+     "block_ecu",
+     "occluded:girl@0-end",
+     "exit:girl@0-10"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "girl"
+     }
+    ]
+   }
+  },
+  "17": {
+   "set": "scene-c",
+   "cam": {
+    "shot": "follow_rear",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "walk": {
+      "via": [
+       [
+        -3.0,
+        0.0,
+        5.4
+       ],
+       [
+        -5.0,
+        0.0,
+        4.8
+       ]
+      ],
+      "start": 8,
+      "speed": 0.07
+     },
+     "facing": 5,
+     "look": "cam"
+    },
+    "girl": {
+     "at": [
+      6.3,
+      0.0,
+      5.2
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      7.8,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "girl"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 12,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-18",
+     "exit:girl@0-18",
+     "exit:mom@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "18": {
+   "set": "scene-c",
+   "cam": {
+    "shot": "dutch",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -3.0,
+      0.0,
+      5.4
+     ],
+     "facing": 5,
+     "look": "cam"
+    },
+    "girl": {
+     "at": [
+      6.3,
+      0.0,
+      5.2
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      7.8,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "girl"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "knock",
+      "f": 12,
+      "len": 18
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -6,
+       0,
+       -1
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        0
+       ],
+       [
+        28,
+        1
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "19": {
+   "set": "scene-c",
+   "cam": {
+    "shot": "low_angle",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -3.0,
+      0.0,
+      5.4
+     ],
+     "facing": 5,
+     "look": "cam"
+    },
+    "girl": {
+     "at": [
+      6.3,
+      0.0,
+      5.2
+     ],
+     "facing": -8,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      7.8,
+      0.0,
+      5.0
+     ],
+     "facing": 0,
+     "look": "girl"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "present",
+      "f": 12,
+      "len": 24
+     },
+     {
+      "kind": "expr",
+      "f": 16,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "items": [
+     {
+      "item": "potion",
+      "from": [
+       -2.8,
+       1.4,
+       5.1
+      ],
+      "land": [
+       -2.8,
+       0.9,
+       5.1
+      ],
+      "f": 18,
+      "dur": 9
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "20": {
+   "set": "scene-c",
+   "cam": {
+    "shot": "high_angle",
+    "subject": "hero",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      4.6,
+      0.0,
+      5.5
+     ],
+     "facing": -12,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      6.7,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      5.7,
+      0.0,
+      3.6
+     ],
+     "facing": 0,
+     "look": "girl"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "sad"
+     }
+    ],
+    "girl": [
+     {
+      "kind": "headDrop",
+      "f": 16
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "exit:hero@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "21": {
+   "set": "scene-c",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "girl",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      4.6,
+      0.0,
+      5.5
+     ],
+     "facing": -12,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      6.7,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      5.7,
+      0.0,
+      3.6
+     ],
+     "facing": 0,
+     "look": "girl"
+    }
+   },
+   "acts": {
+    "girl": [
+     {
+      "kind": "present",
+      "f": 8,
+      "len": 20
+     },
+     {
+      "kind": "expr",
+      "f": 18,
+      "expr": "angry"
+     }
+    ]
+   },
+   "raw": {
+    "items": [
+     {
+      "item": "stone_pickaxe",
+      "from": [
+       6.2,
+       1.0,
+       5.2
+      ],
+      "land": [
+       6.2,
+       0.7,
+       5.2
+      ],
+      "f": 16,
+      "dur": 8
+     }
+    ],
+    "tags": [
+     "exit:hero@0-end",
+     "exit:mom@0-end",
+     "exit:girl@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "girl",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "22": {
+   "set": "scene-c",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "mom",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      4.6,
+      0.0,
+      5.5
+     ],
+     "facing": -12,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      6.7,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      5.7,
+      0.0,
+      3.6
+     ],
+     "facing": 0,
+     "look": "girl"
+    }
+   },
+   "acts": {
+    "mom": [
+     {
+      "kind": "wave",
+      "f": 10,
+      "len": 22
+     },
+     {
+      "kind": "expr",
+      "f": 12,
+      "expr": "happy"
+     }
+    ],
+    "hero": [
+     {
+      "kind": "lookUp",
+      "f": 20
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:hero@0-end",
+     "exit:girl@0-end",
+     "exit:mom@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mom",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "23": {
+   "set": "scene-c",
+   "cam": {
+    "shots": [
+     {
+      "shot": "dolly_zoom",
+      "subject": "two:hero,girl",
+      "headroom": 0.19,
+      "start": 0,
+      "end": "end-7"
+     },
+     {
+      "move": "whip",
+      "size": "wide",
+      "sizeTo": "wide",
+      "subject": "two:hero,girl",
+      "azimuth": 18.0,
+      "azimuthTo": -92.0,
+      "blur": true,
+      "wipe": true,
+      "start": "end-7",
+      "end": "end",
+      "ease": "expoIn"
+     }
+    ],
+    "blend": 0.22
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      4.6,
+      0.0,
+      5.5
+     ],
+     "facing": -12,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      6.7,
+      0.0,
+      5.5
+     ],
+     "facing": 5,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      5.7,
+      0.0,
+      3.6
+     ],
+     "facing": 0,
+     "look": "girl"
+    }
+   },
+   "acts": {
+    "hero": [
+     {
+      "kind": "expr",
+      "f": 4,
+      "expr": "happy"
+     }
+    ],
+    "girl": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "signs": [
+     {
+      "at": [
+       5.5,
+       0.0,
+       2.4
+      ],
+      "facing": 0,
+      "text": "HOME",
+      "w": 1.4,
+      "h": 0.65,
+      "post": 1.4,
+      "planks": "block/oak_planks",
+      "lit": [
+       [
+        0,
+        0.95
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:hero@0-18",
+     "exit:girl@0-18",
+     "exit:mom@0-18",
+     "block_ecu",
+     "occluded",
+     "exit:hero@end-9-end",
+     "exit:girl@end-9-end",
+     "exit:mom@end-9-end"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero",
+      "f": [
+       8,
+       "end"
+      ]
+     },
+     {
+      "id": "girl",
+      "f": [
+       8,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "24": {
+   "set": "scene-a",
+   "cam": {
+    "shots": [
+     {
+      "move": "whip",
+      "size": "wide",
+      "sizeTo": "wide",
+      "subject": "hero",
+      "azimuth": 92.0,
+      "azimuthTo": 18.0,
+      "blur": true,
+      "wipe": true,
+      "start": 0,
+      "end": 7,
+      "ease": "expoOut"
+     },
+     {
+      "shot": "face_closeup",
+      "subject": "hero",
+      "headroom": 0.19,
+      "start": 7
+     }
+    ]
+   },
+   "figs": {
+    "hero": {
+     "at": [
+      -2.4,
+      0.0,
+      5.6
+     ],
+     "facing": 18,
+     "look": "girl"
+    },
+    "girl": {
+     "at": [
+      1.0,
+      0.0,
+      5.0
+     ],
+     "facing": -20,
+     "look": "hero"
+    },
+    "mom": {
+     "at": [
+      -0.1,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "hero"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "hero": [
+     {
+      "kind": "lookCam",
+      "f": 4
+     },
+     {
+      "kind": "talk",
+      "f": 10,
+      "len": 28
+     }
+    ],
+    "girl": [
+     {
+      "kind": "wave",
+      "f": 12,
+      "len": 18
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "tags": [
+     "exit:girl@0-end",
+     "exit:mom@0-end",
+     "block_ecu",
+     "occluded:hero@0-end",
+     "exit:hero@0-10"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "hero"
+     }
+    ]
+   }
+  }
+ }
+}

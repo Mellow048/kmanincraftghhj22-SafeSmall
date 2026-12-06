@@ -1,0 +1,69 @@
+{
+  "defaultSet": "scene-a",
+  "defaultCamera": "wide",
+  "shotSets": {
+    "01": "scene-a",
+    "02": "scene-a",
+    "03": "scene-a",
+    "04": "scene-a",
+    "05": "scene-a",
+    "06": "scene-b",
+    "07": "scene-b",
+    "08": "scene-b",
+    "09": "scene-b",
+    "10": "scene-b",
+    "11": "scene-c",
+    "12": "scene-a",
+    "13": "scene-a",
+    "14": "scene-a",
+    "15": "scene-a",
+    "16": "scene-a"
+  },
+  "spots": {
+    "left_cup": [
+      -3.5,
+      0.0,
+      0.5
+    ],
+    "right_cup": [
+      3.5,
+      0.0,
+      0.5
+    ],
+    "hero": [
+      -1.5,
+      0.0,
+      5.4
+    ],
+    "colead": [
+      1.4,
+      0.0,
+      5.4
+    ],
+    "ice_cluster": [
+      -4.0,
+      1.0,
+      0.0
+    ],
+    "water_cluster": [
+      4.0,
+      1.0,
+      0.0
+    ]
+  },
+  "cameras": {
+    "wide": {
+      "pos": [
+        0.0,
+        2.0,
+        11.5
+      ],
+      "look": [
+        0.0,
+        1.0,
+        3.5
+      ],
+      "fov": 48
+    }
+  }
+}

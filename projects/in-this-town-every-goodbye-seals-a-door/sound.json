@@ -1,0 +1,38 @@
+{
+  "film": "in-this-town-every-goodbye-seals-a-door",
+  "music": {
+    "track": "assets/music/InThisTownMusic.aac",
+    "gain": -16,
+    "sections": [
+      { "from": "01", "mood": "town", "track": "assets/music/InThisTownMusic.aac", "gain": 0 },
+      { "from": "07", "mood": "tense", "track": "assets/music/InThisTownMusic.aac", "gain": -1 },
+      { "from": "16", "mood": "sad", "track": "assets/music/in_this_town_sad.m4a", "loop": false, "gain": -2 },
+      { "from": "22", "mood": "town", "track": "assets/music/InThisTownMusic.aac", "gain": 0 }
+    ]
+  },
+  "beds": [
+    { "from": "01", "to": "06", "bed": "village", "gain": -27 },
+    { "from": "07", "to": "15", "bed": "wind", "gain": -26 },
+    { "from": "16", "to": "21", "bed": "night", "gain": -28 },
+    { "from": "22", "to": "24", "bed": "village", "gain": -26 }
+  ],
+  "sfx": [
+    { "cue": "01", "sfx": "chime", "trim": 2 },
+    { "cue": "03", "sfx": "rustle", "trim": 2 },
+    { "cue": "05", "sfx": "fire_whoosh", "trim": 3 },
+    { "cue": "07", "sfx": "thud", "trim": 2 },
+    { "cue": "07", "word": "stone.", "sfx": "crack", "trim": 2 },
+    { "cue": "09", "word": "pounded", "sfx": "hit", "repeat": 2, "every": 0.35, "trim": 2 },
+    { "cue": "10", "sfx": "heartbeat", "trim": 2 },
+    { "cue": "12", "sfx": "plink", "trim": 2 },
+    { "cue": "14", "word": "go.", "sfx": "whoosh_low", "trim": 2 },
+    { "cue": "15", "word": "key", "sfx": "coin", "trim": 2 },
+    { "cue": "17", "sfx": "step_grass", "repeat": 3, "every": 0.24, "trim": 3 },
+    { "cue": "18", "word": "knocked", "sfx": "thud", "trim": 2 },
+    { "cue": "19", "word": "medicine.", "sfx": "power_up", "trim": 2 },
+    { "cue": "21", "word": "window", "sfx": "scrape", "trim": 2 },
+    { "cue": "22", "word": "awake", "sfx": "chime", "trim": 2 },
+    { "cue": "24", "sfx": "whoosh", "trim": 2 },
+    { "cue": "24", "word": "goodbye?", "sfx": "ding", "trim": 2 }
+  ]
+}

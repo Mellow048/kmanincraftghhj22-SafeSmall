@@ -1,0 +1,33 @@
+{
+  "slug": "why-ice-cools-your-drink",
+  "topic": "explainer",
+  "stage": "public/mc-preview/why-ice-cools-your-drink",
+  "voice": "audio/vo.wav",
+  "comp": "WhyIceCoolsYourDrink",
+  "comp60": "WhyIceCoolsYourDrink-60",
+  "sections": {
+    "1": [
+      "01",
+      "16"
+    ]
+  },
+  "skins": {
+    "hero": "wide/felint",
+    "colead": "wide/sterling"
+  },
+  "motion": "vanilla",
+  "gaitSync": true,
+  "direction": {
+    "continuous": true,
+    "maxCuts": 7,
+    "shader": "explainer-clean",
+    "cameraStyle": "explainer",
+    "captions": {
+      "style": "clean-sans",
+      "y": 0.59,
+      "size": 1.0,
+      "letterCase": "keep",
+      "motion": "on-beat"
+    }
+  }
+}

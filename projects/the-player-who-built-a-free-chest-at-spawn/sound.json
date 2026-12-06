@@ -1,0 +1,41 @@
+{
+  "film": "the-player-who-built-a-free-chest-at-spawn",
+  "music": {
+    "track": "assets/music/up_happy.m4a",
+    "trackFrom": 1.2,
+    "gain": -15,
+    "sections": [
+      { "from": "01", "mood": "hope", "track": "assets/music/up_happy.m4a", "gain": 0 },
+      { "from": "09", "mood": "sad", "track": "assets/music/up_sad.m4a", "gain": 0.5 },
+      { "from": "13", "mood": "none" },
+      { "from": "15", "mood": "tense", "track": "assets/music/up_sad.m4a", "gain": 0 },
+      { "from": "20", "mood": "hope", "track": "assets/music/up_happy.m4a", "gain": 0.8 }
+    ]
+  },
+  "beds": [
+    { "from": "01", "to": "08", "bed": "village", "gain": -26 },
+    { "from": "09", "to": "12", "bed": "wind", "gain": -27 },
+    { "from": "13", "to": "19", "bed": "wind", "gain": -27 },
+    { "from": "20", "to": "26", "bed": "village", "gain": -25 }
+  ],
+  "sfx": [
+    { "cue": "01", "word": "chest", "sfx": "creak", "trim": 2 },
+    { "cue": "01", "word": "NEED.", "sfx": "plink", "trim": 2 },
+    { "cue": "02", "word": "laughed.", "sfx": "blip", "trim": 2 },
+    { "cue": "04", "word": "gravel.", "sfx": "clank", "trim": 2 },
+    { "cue": "05", "word": "gear.", "sfx": "place", "repeat": 3, "every": 0.18, "trim": 2 },
+    { "cue": "08", "word": "waiting", "sfx": "tick", "repeat": 2, "every": 0.35, "trim": 2 },
+    { "cue": "09", "sfx": "whoosh", "trim": 2 },
+    { "cue": "11", "word": "map", "sfx": "paper", "trim": 2 },
+    { "cue": "13", "word": "stone.", "sfx": "clank", "trim": 2 },
+    { "cue": "14", "word": "spoke", "sfx": "blip", "trim": 2 },
+    { "cue": "15", "word": "sword", "sfx": "clank", "trim": 2 },
+    { "cue": "16", "word": "compass", "sfx": "coin", "trim": 2 },
+    { "cue": "18", "word": "gap.", "sfx": "place", "repeat": 3, "every": 0.16, "trim": 2 },
+    { "cue": "19", "word": "trees.", "sfx": "step_grass", "repeat": 2, "every": 0.2, "trim": 2 },
+    { "cue": "21", "word": "stranger", "sfx": "whoosh_low", "trim": 2 },
+    { "cue": "23", "word": "together.", "sfx": "place", "repeat": 4, "every": 0.14, "trim": 2 },
+    { "cue": "25", "word": "belong", "sfx": "chime", "trim": 2 },
+    { "cue": "26", "word": "gear", "sfx": "pop", "trim": 2 }
+  ]
+}

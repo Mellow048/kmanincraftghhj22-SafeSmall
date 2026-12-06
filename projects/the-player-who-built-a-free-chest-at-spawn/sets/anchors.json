@@ -1,0 +1,94 @@
+{
+  "defaultSet": "main",
+  "defaultCamera": "wide",
+  "shotSets": {
+    "01": "main",
+    "02": "main",
+    "03": "main",
+    "04": "main",
+    "05": "main",
+    "06": "main",
+    "07": "main",
+    "08": "main",
+    "09": "main",
+    "10": "main",
+    "11": "main",
+    "12": "main",
+    "13": "trap",
+    "14": "trap",
+    "15": "trap",
+    "16": "trap",
+    "17": "trap",
+    "18": "trap",
+    "19": "trap",
+    "20": "trap",
+    "21": "trap",
+    "22": "trap",
+    "23": "fort",
+    "24": "fort",
+    "25": "fort",
+    "26": "fort"
+  },
+  "spots": {
+    "chest": [
+      0.5,
+      0.0,
+      4.0
+    ],
+    "hero_spawn": [
+      -1.4,
+      0.0,
+      5.4
+    ],
+    "owner_spawn": [
+      1.4,
+      0.0,
+      5.4
+    ],
+    "griefer_spawn": [
+      3.4,
+      0.0,
+      5.4
+    ],
+    "friend_spawn": [
+      -3.2,
+      0.0,
+      5.3
+    ],
+    "forest_start": [
+      12.2,
+      0.0,
+      5.4
+    ],
+    "gap_near": [
+      14.1,
+      0.0,
+      5.4
+    ],
+    "gap_far": [
+      18.2,
+      0.0,
+      5.4
+    ],
+    "shelter_sign": [
+      1.0,
+      0.0,
+      3.0
+    ]
+  },
+  "cameras": {
+    "wide": {
+      "pos": [
+        0.0,
+        2.0,
+        11.5
+      ],
+      "look": [
+        0.0,
+        1.0,
+        3.5
+      ],
+      "fov": 48
+    }
+  }
+}

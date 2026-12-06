@@ -1,0 +1,32 @@
+{
+  "film": "why-ice-cools-your-drink",
+  "README": "Clean, light explainer mix: make the heat-transfer reveal audible without competing with narration.",
+  "music": {
+    "track": "assets/music/explainer_bgm_loop.wav",
+    "gain": -13,
+    "sections": [
+      { "from": "01", "mood": "curious", "gain": 0 },
+      { "from": "06", "mood": "explain", "gain": -1 },
+      { "from": "11", "mood": "wonder", "gain": 0 },
+      { "from": "16", "mood": "explain", "gain": 0 }
+    ]
+  },
+  "beds": [
+    { "from": "01", "to": "05", "bed": "room", "gain": -30 },
+    { "from": "06", "to": "10", "bed": "cave", "gain": -32 },
+    { "from": "11", "to": "16", "bed": "room", "gain": -30 }
+  ],
+  "sfx": [
+    { "cue": "01", "sfx": "pop", "trim": 2 },
+    { "cue": "02", "word": "temperature.", "sfx": "blip", "trim": 2 },
+    { "cue": "03", "word": "ice.", "sfx": "drop", "trim": 2 },
+    { "cue": "04", "word": "flows", "sfx": "whoosh", "trim": 2 },
+    { "cue": "06", "word": "melt.", "sfx": "crack", "trim": 2 },
+    { "cue": "08", "word": "break", "sfx": "plink", "trim": 2 },
+    { "cue": "09", "word": "heat.", "sfx": "power_down", "trim": 2 },
+    { "cue": "11", "word": "shrink", "sfx": "drop", "trim": 2 },
+    { "cue": "13", "word": "fusion.", "sfx": "stamp", "trim": 2 },
+    { "cue": "15", "word": "spills", "sfx": "splash", "trim": 2 },
+    { "cue": "16", "word": "next?", "sfx": "ding", "trim": 2 }
+  ]
+}

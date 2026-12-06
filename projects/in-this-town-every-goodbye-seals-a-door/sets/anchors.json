@@ -1,0 +1,102 @@
+{
+  "defaultSet": "scene-a",
+  "defaultCamera": "wide",
+  "shotSets": {
+    "01": "scene-a",
+    "02": "scene-a",
+    "03": "scene-a",
+    "04": "scene-a",
+    "05": "scene-a",
+    "06": "scene-a",
+    "07": "scene-b",
+    "08": "scene-b",
+    "09": "scene-b",
+    "10": "scene-b",
+    "11": "scene-b",
+    "12": "scene-b",
+    "13": "scene-b",
+    "14": "scene-b",
+    "15": "scene-b",
+    "16": "scene-c",
+    "17": "scene-c",
+    "18": "scene-c",
+    "19": "scene-c",
+    "20": "scene-c",
+    "21": "scene-c",
+    "22": "scene-c",
+    "23": "scene-c",
+    "24": "scene-a"
+  },
+  "spots": {
+    "home_door": [
+      -4,
+      0,
+      0
+    ],
+    "home_front": [
+      -3.5,
+      0.0,
+      1.6
+    ],
+    "home_inside": [
+      -3.5,
+      0.0,
+      -3.4
+    ],
+    "bakery_seat": [
+      3.5,
+      0.0,
+      1.6
+    ],
+    "gate_center": [
+      0.0,
+      0.0,
+      5.0
+    ],
+    "healer_door": [
+      -6,
+      0,
+      -1
+    ],
+    "healer_front": [
+      -5.5,
+      0.0,
+      0.6000000000000001
+    ],
+    "home_window": [
+      5.5,
+      1.2,
+      2.5
+    ],
+    "ridge_hero": [
+      -3.0,
+      0.0,
+      5.0
+    ],
+    "ridge_girl": [
+      6.3,
+      0.0,
+      5.0
+    ],
+    "ridge_mom": [
+      7.7,
+      0.0,
+      5.0
+    ]
+  },
+  "cameras": {
+    "wide": {
+      "pos": [
+        0.0,
+        2.0,
+        11.5
+      ],
+      "look": [
+        0.0,
+        1.0,
+        3.5
+      ],
+      "fov": 48
+    }
+  }
+}
