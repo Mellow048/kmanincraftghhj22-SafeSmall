@@ -32,7 +32,8 @@ Keep scenery `z <= 3`, walk corridor `z = 4..7`, camera free `z >= 8`, and two-s
 - `ShotBuilder.floor_crack(x0, z0, x1, z1, f=12, color="#ff4040")` -> returns `(blockfx, outlines)` tuple.
 - `sb.write(proj_dir)` -> enforces anti-repetition (rejects `>=3` consecutive identical `shot` presets!), writes `anim/autokey.json`, syncs `anim/project.json` & `shots.json`.
 
-**What `ShotBuilder` auto-fixes for you:**
+- **Eyeline (`look`) in `figs` ("It depends on the scene"):** For tight solo shots (`face_closeup`, `reaction_closeup`, solo `low_angle`/`three_quarter`), set `"look": "cam"` so the lead doesn't stare sideways off-screen. Only set `"look": "partner"` when BOTH characters/objects stay inside the `9:16` frame (`two_shot`, depth `over_shoulder`) or a brief action beat motivates looking aside — do NOT solve side-looks by unzooming everything!
+- **What `ShotBuilder` auto-fixes for you:**
 1. Preserves 3D OTS / High / Low / Dutch / Follow angles (`cam_director.py` presets) while protecting frontal `wide`/`two_shot` shots.
 2. Adds `exit:<id>@0-12` on every blended arrival and `block_ecu` on intentional wood-pillar wipes (`wipe_out`/`wipe_in`).
 3. Warns if a character disappears mid-scene (`Scene persistence`).

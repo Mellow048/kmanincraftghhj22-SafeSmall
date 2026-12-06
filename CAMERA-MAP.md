@@ -6,7 +6,7 @@
 
 | Story Beat / Emotion | Pass This `shot=` | Read Lines (Only If Needed) |
 |---|---|---|
-| Conversing / confronting | `over_shoulder`, `ots_right`, `three_quarter` (**BAN flat side-view spam!**) | [4.1–4.2, 10](CAMERA-TECHNIQUES.md#L704-L756) |
+| Conversing / confronting | `two_shot` (within `1.6–2.2m`), depth-stacked `over_shoulder`, `three_quarter` (**keep both actors or target visible in 9:16!**) | [4.1–4.2, 10](CAMERA-TECHNIQUES.md#L704-L756) |
 | Speaking intensely / crying / smiling | `face_closeup`, `reaction_closeup` | [2.9–2.10, 4.14](CAMERA-TECHNIQUES.md#L324-L366) |
 | Villain / dominance / scary power | `low_angle`, `hero` | [3.3](CAMERA-TECHNIQUES.md#L461-L480) |
 | Helpless / trapped / shrinking | `high_angle` | [3.2](CAMERA-TECHNIQUES.md#L441-L460) |
@@ -15,11 +15,20 @@
 | Running / sneaking / chasing | `lead_front`, `follow_rear`, `ground_level` | [6.10–6.11, 3.8](CAMERA-TECHNIQUES.md#L1688-L1730) |
 | Switching to a brand-new location | `wipe_out=True` -> next shot `cut=True, wipe_in=True, set_name="scene-b"` | [6.20, 6.25](CAMERA-TECHNIQUES.md#L1896-L2033) |
 
-## 2. Clean 3D Staging Rules (Prevent Old Mistakes)
+## 2. Where Characters Look & Framing (**"It Always Depends on the Scene"**)
 
-1. **Isolated 3D Sets + Wood-Pillar Wipe Cuts:** Never put 5 scenes in a long side-by-side row! Build separate kebab-case `.voxel.json` sets (`scene-a`, `scene-b`, `scene-c`), place a foreground pillar (`st.add_wipe_pillar(x, z)`), and sweep across it cleanly with `wipe_out=True` -> `cut=True, wipe_in=True`.
-2. **Never Disappear Cast Mid-Scene:** Keep every actor inside that active set until they walk away or the scene cuts.
-3. **Zero Clipping Bench Seats & Real Girl Skins:** `add_porch` / `add_classroom` puts backrest stairs 1m behind seat coords automatically — never put `oak_stairs` on top of an actor's feet. Use `"wide/itt_girl"` for girl characters.
+> **NO rigid `"always do this / never do that"` formulas!** Every zoom, angle, and `"look"` choice **depends on the scene**.
+
+1. **NEVER Force Solo Tight Shots to Look Sideways Off-Screen:**
+   - In `9:16` vertical Shorts, zooming tight on ONE actor (`face_closeup`, `reaction_closeup`, tight `three_quarter` / `low_angle`) crops out people standing left or right.
+   - If you put `"look": "other_actor"` when that actor is off-screen, the ONLY person in frame turns sideways staring into blank screen edge! There is nothing else on screen to look at except their face.
+   - **Rule for tight solo focus:** Set `"look": "cam"` (and keep `|azimuth| <= 22°` around their facing) so we see their eyes and emotion clearly.
+   - **Do NOT fix side-looks by unzooming every shot wide!** Match zoom + eyeline to the scene:
+     - **Talking/reacting to someone else (`"look": "partner"`):** Put **BOTH** the looker and partner/object inside the `9:16` frame (`two_shot`, or foreground shoulder + midground face in depth `over_shoulder`).
+     - **Brief look-aside when needed:** Looking away is fine *only* if the scene clearly needs it (tracking an on-screen prop/danger, looking right before a reveal cut, or hiding expression) — **it depends on the scene.**
+2. **Easy `over_shoulder` Rule (`cam_director.py`):** `over_shoulder` / `ots_left` / `ots_right` aim from **behind `subject`** (`±134°`). To shoot Speaker B past Person A's shoulder, set `subject="personA"` (camera behind A looking at front-facing B beyond A) — NOT `subject="personB"`!
+3. **Isolated 3D Sets & Optional Wood-Pillar Wipes:** Put distinct locations in separate kebab-case sets (`scene-a`, `scene-b`, `scene-c`). Only add an off-path `add_wipe_pillar` + `wipe_out=True` -> `cut=True, wipe_in=True` when changing rooms/locations cleanly — don't spam pillars inside walking paths!
+4. **Never Disappear Cast & Safe Seating / Skins:** Keep every actor inside that active set until they walk away or the scene cuts. Use `"wide/itt_girl"` for girl leads, keep `oak_stairs` backrest 1m behind sitting pads.
 
 ## 3. Mandatory Shot Card & Self-Grade (Before Code)
 

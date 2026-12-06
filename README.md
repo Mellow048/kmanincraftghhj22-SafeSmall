@@ -12,7 +12,8 @@ Weak-model-safe (`200k` context / low-token) fork of Kmanincraft for automated v
 
 ## Core Docs
 
-- [AGENTS.md](AGENTS.md) — 7-step build workflow + unbreakable rules.
+- [AGENTS.md](AGENTS.md) — workflow + unbreakable rules.
+- [CAMERA-MAP.md](CAMERA-MAP.md) — **Read before camera picking:** `9:16` eyeline rules (*"It depends on the scene"*) + preset lookup into [CAMERA-TECHNIQUES.md](CAMERA-TECHNIQUES.md).
 - [CHEATSHEET.md](CHEATSHEET.md) — Complete `Stage`, `ShotBuilder`, FX, skin, and SFX reference.
 - [scripts/mccheck/check/README.md](scripts/mccheck/check/README.md) — `gate.py` failure codes & tags.
 
