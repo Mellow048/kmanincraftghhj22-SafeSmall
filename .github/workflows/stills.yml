@@ -1,0 +1,68 @@
+name: Render stills
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Remotion composition id"
+        required: true
+        default: "McDemo"
+      frames:
+        description: "Comma separated frame numbers to render as PNG"
+        required: false
+        default: "0,60,150,240"
+      scale:
+        description: "Still scale"
+        required: false
+        default: "0.5"
+
+permissions:
+  contents: write
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: npm ci && pip install --no-cache-dir pillow numpy scipy
+
+      - uses: actions/cache@v4
+        with:
+          path: mc-assets
+          key: mc-assets-1.21.10-${{ hashFiles('tools/mc_extract.py', 'assets/skins/**') }}
+
+      - name: Setup assets and stage composition
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+        run: python3 scripts/setup_assets.py --stage "$COMPOSITION"
+
+      - name: Verify contract
+        run: npm run typecheck && npm run check
+
+      - name: Render stills
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+          FRAMES: ${{ inputs.frames }}
+          SCALE: ${{ inputs.scale }}
+        run: |
+          mkdir -p out/stills
+          for f in ${FRAMES//,/ }; do
+            npx remotion still src/index.ts "$COMPOSITION" "out/stills/${COMPOSITION}_${f}.png" --frame="$f" --scale="$SCALE" --gl=swangle
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: "stills-${{ inputs.composition }}"
+          path: out/stills
+          retention-days: 30

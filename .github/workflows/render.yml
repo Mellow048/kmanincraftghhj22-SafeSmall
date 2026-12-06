@@ -1,0 +1,290 @@
+name: Render short
+
+# Renders one Remotion composition on GitHub Actions using chunked parallel runners
+# planned by scripts/render-plan.mjs, then concatenates PCM .mov chunks into MP4.
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Remotion composition id (e.g. McDemo or PascalCase project id)"
+        required: true
+        default: "McDemo"
+      scale:
+        description: "Size. 1 = 1080x1920, 0.75 = 810x1440, 0.5 = 540x960"
+        required: false
+        type: choice
+        default: "1"
+        options: ["1", "0.75", "0.5", "0.25"]
+      frames:
+        description: "Optional patch range(s) e.g. 0-1694 or 0-1694,2102-2317 (renders ONLY edited scenes; glue with scripts/patch_glue.py)"
+        required: false
+        type: string
+        default: ""
+      commit_to:
+        description: "Optional renders/<name>.mp4 to commit to this non-main branch"
+        required: false
+        type: string
+        default: ""
+      commit_max_mb:
+        description: "Size limit of the committed copy in MB (5-95)"
+        required: false
+        type: string
+        default: "45"
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  plan:
+    name: Check and plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      chunks: ${{ steps.plan.outputs.chunks }}
+      frames: ${{ steps.plan.outputs.frames }}
+      size: ${{ steps.plan.outputs.size }}
+
+    steps:
+      - name: Check inputs
+        env:
+          DESTINATION: ${{ inputs.commit_to }}
+          MAX_MB: ${{ inputs.commit_max_mb }}
+        run: |
+          case "$DESTINATION" in
+            ""|renders/*.mp4) ;;
+            *) echo "commit_to must be renders/<name>.mp4, got '$DESTINATION'" >&2; exit 1 ;;
+          esac
+          case "$MAX_MB" in
+            [5-9]|[1-8][0-9]|9[0-5]) ;;
+            *) echo "commit_max_mb must be 5..95, got '$MAX_MB'" >&2; exit 1 ;;
+          esac
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: npm ci && pip install --no-cache-dir pillow numpy scipy
+
+      - name: Cache Minecraft extracted assets
+        uses: actions/cache@v4
+        with:
+          path: mc-assets
+          key: mc-assets-1.21.10-${{ hashFiles('tools/mc_extract.py', 'assets/skins/**') }}
+
+      - name: Setup assets and stage composition
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+        run: python3 scripts/setup_assets.py --stage "$COMPOSITION"
+
+      - name: Verify contract
+        run: python3 scripts/preflight.py && npm run typecheck && npm run check
+
+      - name: Split into chunks
+        id: plan
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+          SCALE: ${{ inputs.scale }}
+          FRAMES: ${{ inputs.frames }}
+        run: |
+          if [ -n "$FRAMES" ]; then
+            node scripts/render-plan.mjs "$COMPOSITION" --scale "$SCALE" --frames "$FRAMES"
+          else
+            node scripts/render-plan.mjs "$COMPOSITION" --scale "$SCALE"
+          fi
+
+  render:
+    name: Frames ${{ matrix.from }}-${{ matrix.to }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: npm ci && pip install --no-cache-dir pillow numpy scipy
+
+      - name: Cache Minecraft extracted assets
+        uses: actions/cache@v4
+        with:
+          path: mc-assets
+          key: mc-assets-1.21.10-${{ hashFiles('tools/mc_extract.py', 'assets/skins/**') }}
+
+      - name: Setup assets and stage composition
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+        run: python3 scripts/setup_assets.py --stage "$COMPOSITION"
+
+      - name: Render frames ${{ matrix.from }}-${{ matrix.to }}
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+          SCALE: ${{ inputs.scale }}
+          INDEX: ${{ matrix.index }}
+          FROM: ${{ matrix.from }}
+          TO: ${{ matrix.to }}
+        run: |
+          set -o pipefail
+          if ! npx remotion render src/index.ts "$COMPOSITION" "out/chunk-$INDEX.mov" \
+            --frames="$FROM-$TO" --scale="$SCALE" \
+            --codec=h264 --crf=20 --audio-codec=pcm-16 --enforce-audio-track \
+            --concurrency=4 --gl=swangle --timeout=240000 2>&1 | tee render.log; then
+            MSG=$(grep -v "Rendered\|Encoded\|Stitching" render.log | tail -c 2500 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')
+            echo "::error title=Chunk $INDEX (frames $FROM-$TO) failed::$MSG"
+            exit 1
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.index }}
+          path: out/chunk-${{ matrix.index }}.mov
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  deliver:
+    name: Join and deliver
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+
+      - name: Join chunks
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+          CHUNKS: ${{ needs.plan.outputs.chunks }}
+          FRAMES: ${{ needs.plan.outputs.frames }}
+          PATCH_RANGES: ${{ inputs.frames }}
+          MATRIX_JSON: ${{ needs.plan.outputs.matrix }}
+        run: |
+          mkdir -p out
+          found=$(ls chunks/chunk-*.mov | wc -l)
+          if [ "$found" -ne "$CHUNKS" ]; then
+            echo "Expected $CHUNKS chunks, found $found" >&2; exit 1
+          fi
+          if [ -z "$PATCH_RANGES" ]; then
+            for file in $(ls chunks/chunk-*.mov | sort); do
+              echo "file '$PWD/$file'"
+            done > chunks/list.txt
+            npx remotion ffmpeg -hide_banner -loglevel error -y -f concat -safe 0 -i chunks/list.txt \
+              -c:v copy -c:a aac -b:a 192k -movflags +faststart "out/$COMPOSITION.mp4"
+            joined=$(npx remotion ffprobe -v error -select_streams v:0 -count_packets \
+              -show_entries stream=nb_read_packets -of csv=p=0 "out/$COMPOSITION.mp4" | tr -dc '0-9')
+            if [ "$joined" -ne "$FRAMES" ]; then
+              echo "The joined film has $joined frames, the composition has $FRAMES" >&2; exit 1
+            fi
+            ls -la "out/$COMPOSITION.mp4"
+          else
+            python3 - << 'PYEOF'
+          import json, os, subprocess
+          comp = os.environ["COMPOSITION"]
+          inc = json.loads(os.environ["MATRIX_JSON"])["include"]
+          by_rng = {}
+          for item in inc:
+              by_rng.setdefault(item["range"], []).append(item["index"])
+          for rng, idxs in by_rng.items():
+              lst = f"chunks/list_{rng}.txt"
+              with open(lst, "w") as f:
+                  for i in sorted(idxs):
+                      f.write(f"file '{os.path.abspath(f'chunks/chunk-{i}.mov')}'\n")
+              out_p = f"out/{comp}_patch_{rng}.mp4"
+              subprocess.run([
+                  "npx", "remotion", "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                  "-f", "concat", "-safe", "0", "-i", lst,
+                  "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out_p,
+              ], check=True)
+              print("Built patch clip:", out_p)
+          PYEOF
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.frames == '' }}
+        with:
+          name: "${{ inputs.composition }}-mp4"
+          path: "out/${{ inputs.composition }}.mp4"
+          retention-days: 30
+          compression-level: 0
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.frames != '' }}
+        with:
+          name: "${{ inputs.composition }}-patch"
+          path: "out/*_patch_*.mp4"
+          retention-days: 14
+          compression-level: 0
+
+      - name: Commit copy to branch
+        if: ${{ inputs.commit_to != '' && github.ref_name != 'main' }}
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+          DESTINATION: ${{ inputs.commit_to }}
+          MAX_MB: ${{ inputs.commit_max_mb }}
+          REF_NAME: ${{ github.ref_name }}
+          SIZE: ${{ needs.plan.outputs.size }}
+        run: |
+          master="out/$COMPOSITION.mp4"
+          copy="out/copy-to-commit.mp4"
+          if [ "$(stat -c %s "$master")" -le $((MAX_MB * 1024 * 1024)) ]; then
+            cp "$master" "$copy"
+          else
+            seconds=$(npx remotion ffprobe -v error -show_entries format=duration -of csv=p=0 "$master" | tr -dc '0-9.')
+            video_k=$(awk -v mb="$MAX_MB" -v s="$seconds" 'BEGIN { printf "%d", mb * 8192 * 0.94 / s - 128 }')
+            if [ "$video_k" -ge 3000 ]; then wide=1080; else wide=720; fi
+            npx remotion ffmpeg -hide_banner -loglevel error -y -i "$master" \
+              -vf "scale='min($wide,iw)':-2" -c:v libx264 -preset slow \
+              -b:v "${video_k}k" -maxrate "$((video_k * 3 / 2))k" -bufsize "$((video_k * 3))k" \
+              -c:a aac -b:a 128k -movflags +faststart "$copy"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --quiet --depth=1 origin "$REF_NAME"
+          git checkout --quiet --detach FETCH_HEAD
+          mkdir -p "$(dirname "$DESTINATION")"
+          cp "$copy" "$DESTINATION"
+          git add -f -- "$DESTINATION"
+          git diff --cached --quiet || (git commit --quiet -m "Deliver ${COMPOSITION} render (${SIZE})" && git push origin "HEAD:refs/heads/${REF_NAME}")
+
+      - name: Publish release asset
+        if: ${{ inputs.frames == '' }}
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: "render-${{ github.run_number }}"
+          target_commitish: ${{ github.sha }}
+          name: "${{ inputs.composition }} — render ${{ github.run_number }} (${{ needs.plan.outputs.size }})"
+          files: "out/${{ inputs.composition }}.mp4"
+          token: ${{ secrets.GITHUB_TOKEN }}

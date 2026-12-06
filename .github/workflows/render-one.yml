@@ -1,0 +1,71 @@
+name: Render one film (single job)
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Remotion composition id"
+        required: true
+        default: "McDemo"
+      frames:
+        description: "Optional frame range e.g. 0-140"
+        required: false
+        default: ""
+      concurrency:
+        description: "Remotion concurrency"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: npm ci && pip install --no-cache-dir pillow numpy scipy
+
+      - uses: actions/cache@v4
+        with:
+          path: mc-assets
+          key: mc-assets-1.21.10-${{ hashFiles('tools/mc_extract.py', 'assets/skins/**') }}
+
+      - name: Setup assets and stage
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+        run: python3 scripts/setup_assets.py --stage "$COMPOSITION"
+
+      - name: Verify
+        run: npm run typecheck && npm run check
+
+      - name: Render
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+          CONCURRENCY: ${{ inputs.concurrency }}
+          FRAMES: ${{ inputs.frames }}
+        run: |
+          set -o pipefail
+          mkdir -p out
+          FRAME_FLAG=""
+          if [ -n "$FRAMES" ]; then FRAME_FLAG="--frames=$FRAMES"; fi
+          npx remotion render src/index.ts "$COMPOSITION" out/film.mp4 \
+            --codec=h264 --crf=20 --concurrency="$CONCURRENCY" --gl=swangle --timeout=240000 $FRAME_FLAG \
+            2>&1 | tail -40
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.composition }}-clip
+          path: out/film.mp4
+          retention-days: 3

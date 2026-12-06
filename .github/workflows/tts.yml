@@ -1,0 +1,56 @@
+name: Generate TTS narration and audio mix
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Project slug under projects/<composition>"
+        required: true
+      voice:
+        description: "Edge TTS voice"
+        required: false
+        default: "en-US-GuyNeural"
+      rate:
+        description: "Edge TTS speaking rate"
+        required: false
+        default: "+0%"
+      gap:
+        description: "Air gap between narration clips in seconds"
+        required: false
+        default: "0.10"
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python audio tools
+        run: pip install --no-cache-dir edge-tts numpy pocketsphinx pillow imageio-ffmpeg
+
+      - name: Synthesize Edge TTS clips
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+          VOICE: ${{ inputs.voice }}
+          RATE: ${{ inputs.rate }}
+        run: python3 scripts/tts.py "$COMPOSITION" --voice "$VOICE" --rate="$RATE"
+
+      - name: Align narration words and build timing
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+          GAP: ${{ inputs.gap }}
+        run: python3 scripts/narration.py build "$COMPOSITION" --require-alignment --gap "$GAP"
+
+      - name: Upload generated audio and timing
+        uses: actions/upload-artifact@v4
+        with:
+          name: tts-${{ inputs.composition }}
+          path: |
+            projects/${{ inputs.composition }}/audio/
+            projects/${{ inputs.composition }}/anim/shots.json
+          if-no-files-found: warn
