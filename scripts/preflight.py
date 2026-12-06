@@ -303,7 +303,10 @@ def _validate_fx_dict(sid: str, raw: dict, actors: set[str] | None, set_ids: set
 def resolve_targets(arg: str | None) -> list[Path]:
     projs = ROOT / "projects"
     if not arg:
-        return sorted(p for p in projs.iterdir() if p.is_dir())
+        return sorted(
+            p for p in projs.iterdir()
+            if p.is_dir() and ((p / "narration.md").is_file() or (p / "sets").is_dir() or (p / "anim" / "project.json").is_file())
+        )
     if (projs / arg).is_dir():
         return [projs / arg]
     for pjson in sorted(projs.glob("*/anim/project.json")):
