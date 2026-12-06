@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pippa the Pelican — Animated SVG Bike Ride</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px 14px 36px;
+    background: linear-gradient(160deg, #075985 0%, #0f766e 55%, #134e4a 100%);
+    font-family: ui-rounded, "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: #fff;
+  }
+  .wrap { width: min(1040px, 96vw); }
+  header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  h1 { margin: 0; font-size: clamp(26px, 4.5vw, 42px); letter-spacing: .2px; }
+  header p { margin: 6px 0 0; opacity: .85; font-size: clamp(14px, 2vw, 17px); }
+  .badge {
+    background: rgba(255,255,255,.14);
+    border: 1px solid rgba(255,255,255,.35);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .4px;
+    white-space: nowrap;
+  }
+  .card {
+    border-radius: 24px;
+    overflow: hidden;
+    border: 4px solid rgba(255,255,255,.28);
+    box-shadow: 0 30px 80px rgba(0,0,0,.4);
+    background: #bae6fd;
+  }
+  svg { display: block; width: 100%; height: auto; }
+  .controls {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 18px;
+    padding: 14px 18px;
+    backdrop-filter: blur(6px);
+  }
+  .btn {
+    font: inherit;
+    font-weight: 700;
+    border: 0;
+    border-radius: 999px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background: #fff;
+    color: #0f766e;
+    box-shadow: 0 4px 0 rgba(0,0,0,.18);
+    transition: transform .08s ease, box-shadow .08s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(0,0,0,.18); }
+  .btn.primary { background: #fb923c; color: #431407; }
+  .speedWrap { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; }
+  .speedWrap input[type="range"] { width: min(220px, 42vw); accent-color: #fb923c; cursor: pointer; }
+  #speedLabel { font-variant-numeric: tabular-nums; min-width: 74px; }
+  .hint { text-align: center; opacity: .8; font-size: 14px; margin: 12px 0 0; }
+
+  /* --- SVG animations --- */
+  .eyeBlink { transform-box: fill-box; transform-origin: center; animation: blink 4.4s infinite; }
+  @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.08); } }
+
+  #fishTail { transform-box: fill-box; transform-origin: 50% 88%; animation: flop 1.5s ease-in-out infinite; }
+  @keyframes flop { 0%,100% { transform: rotate(-8deg); } 50% { transform: rotate(11deg); } }
+
+  .windLine { stroke: #fff; stroke-width: 4; stroke-linecap: round; opacity: 0; animation: windMove 1.4s linear infinite; }
+  @keyframes windMove {
+    0% { transform: translateX(26px); opacity: 0; }
+    25% { opacity: .55; }
+    75% { opacity: .4; }
+    100% { transform: translateX(-46px); opacity: 0; }
+  }
+
+  .sparkle { animation: sparklePulse 2.2s ease-in-out infinite; }
+  @keyframes sparklePulse { 0%,100% { opacity: .25; } 50% { opacity: .9; } }
+
+  #bellGroup { cursor: pointer; }
+  #bellGroup.ringing { transform-box: fill-box; transform-origin: 50% 100%; animation: bellShake .45s ease-in-out; }
+  @keyframes bellShake {
+    0%,100% { transform: rotate(0deg); }
+    20% { transform: rotate(-14deg); }
+    40% { transform: rotate(12deg); }
+    60% { transform: rotate(-8deg); }
+    80% { transform: rotate(5deg); }
+  }
+  #dingText { opacity: 0; transition: opacity .25s ease, transform .25s ease; transform-box: fill-box; }
+  #dingText.show { opacity: 1; transform: translateY(-6px); }
+
+  .footNearFill { fill: #f97316; stroke: #c2410c; stroke-width: 1.6; stroke-linejoin: round; }
+  .footFarFill  { fill: #ea580c; stroke: #9a3412; stroke-width: 1.6; stroke-linejoin: round; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .windLine, .eyeBlink, #fishTail, .sparkle { animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>🚲 Pippa the Pelican</h1>
+      <p>A seaside cruise, pedalled at full waddle.</p>
+    </div>
+    <div class="badge">PURE SVG · ANIMATED</div>
+  </header>
+
+  <div class="card">
+  <svg viewBox="0 0 960 600" role="img" aria-labelledby="svgTitle svgDesc" xmlns="http://www.w3.org/2000/svg">
+    <title id="svgTitle">Pippa the pelican riding a bicycle along the beach</title>
+    <desc id="svgDesc">An animated white pelican wearing a helmet and scarf pedals a teal bicycle past palm trees, the ocean and a basket with a fish.</desc>
+
+    <defs>
+      <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#7dd3fc"/>
+        <stop offset="0.5" stop-color="#bae6fd"/>
+        <stop offset="1" stop-color="#fef9c3"/>
+      </linearGradient>
+      <linearGradient id="oceanGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#38bdf8"/>
+        <stop offset="1" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="sandGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fde68a"/>
+        <stop offset="1" stop-color="#fbbf24"/>
+      </linearGradient>
+      <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#64748b"/>
+        <stop offset="1" stop-color="#475569"/>
+      </linearGradient>
+      <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffffff"/>
+        <stop offset="1" stop-color="#e8eef6"/>
+      </linearGradient>
+      <linearGradient id="wingGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f8fafc"/>
+        <stop offset="1" stop-color="#dbe6f2"/>
+      </linearGradient>
+      <linearGradient id="beakGrad" x1="0" y1="0" x2="1" y2="0.4">
+        <stop offset="0" stop-color="#fdba74"/>
+        <stop offset="1" stop-color="#f97316"/>
+      </linearGradient>
+      <linearGradient id="pouchGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fecdd3"/>
+        <stop offset="1" stop-color="#fb923c"/>
+      </linearGradient>
+
+      <!-- webbed foot, ankle at origin, toes pointing right -->
+      <path id="footShape" d="M-7,-3 L10,-6 L30,-4 L38,1 L28,5 L36,10 L18,12 L22,17 L4,12 L-8,7 Z"/>
+
+      <!-- one puffy cloud -->
+      <g id="cloudShape">
+        <ellipse cx="0" cy="0" rx="44" ry="22"/>
+        <ellipse cx="34" cy="-8" rx="32" ry="18"/>
+        <ellipse cx="-34" cy="-4" rx="30" ry="16"/>
+        <ellipse cx="6" cy="8" rx="48" ry="16"/>
+      </g>
+
+      <!-- one 960-wide strip of sky dressing (clouds + birds) -->
+      <g id="cloudTile">
+        <g fill="#ffffff" opacity="0.92">
+          <use href="#cloudShape" transform="translate(130 88)"/>
+          <use href="#cloudShape" transform="translate(390 58) scale(0.72)"/>
+          <use href="#cloudShape" transform="translate(660 112) scale(0.88)"/>
+          <use href="#cloudShape" transform="translate(862 66) scale(0.55)"/>
+        </g>
+        <g stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round">
+          <path d="M250,150 q9,-8 18,0 q9,-8 18,0"/>
+          <path d="M520,135 q7,-6 14,0 q7,-6 14,0"/>
+          <path d="M755,168 q8,-7 16,0 q8,-7 16,0"/>
+        </g>
+      </g>
+
+      <!-- one 960-wide strip of ocean wavelets -->
+      <g id="waveTile" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7">
+        <path d="M60,392 q12,-7 24,0 q12,7 24,0"/>
+        <path d="M300,415 q12,-7 24,0 q12,7 24,0"/>
+        <path d="M540,388 q12,-7 24,0 q12,7 24,0"/>
+        <path d="M770,418 q12,-7 24,0 q12,7 24,0"/>
+        <path d="M180,430 q10,-6 20,0 q10,6 20,0"/>
+        <path d="M650,432 q10,-6 20,0 q10,6 20,0"/>
+      </g>
+
+      <!-- one palm tree, base at origin -->
+      <g id="palmTree">
+        <path d="M0,0 C8,-60 -6,-120 14,-175" stroke="#92400e" stroke-width="13" fill="none" stroke-linecap="round"/>
+        <path d="M2,-45 C8,-47 13,-47 18,-44 M-2,-95 C5,-98 12,-98 19,-95 M4,-140 C10,-143 16,-143 22,-140" stroke="#78350f" stroke-width="3" fill="none" opacity="0.6"/>
+        <g stroke="#16a34a" stroke-width="7" fill="none" stroke-linecap="round">
+          <path d="M14,-175 C-30,-200 -60,-195 -78,-170"/>
+          <path d="M14,-175 C-20,-210 10,-225 35,-215"/>
+          <path d="M14,-175 C30,-205 65,-210 85,-190"/>
+          <path d="M14,-175 C45,-195 75,-180 82,-155"/>
+          <path d="M14,-175 C-35,-185 -55,-160 -58,-138"/>
+        </g>
+        <circle cx="8" cy="-166" r="6" fill="#92400e"/>
+        <circle cx="24" cy="-164" r="6" fill="#92400e"/>
+      </g>
+
+      <!-- one 960-wide strip of palms -->
+      <g id="palmTile">
+        <use href="#palmTree" transform="translate(95 480)"/>
+        <use href="#palmTree" transform="translate(520 480) scale(0.78)"/>
+        <use href="#palmTree" transform="translate(815 480) scale(1.08)"/>
+      </g>
+    </defs>
+
+    <!-- ======= SKY ======= -->
+    <rect x="0" y="0" width="960" height="600" fill="url(#skyGrad)"/>
+
+    <!-- sun -->
+    <g id="sunRays"></g>
+    <circle cx="818" cy="88" r="36" fill="#fde047" stroke="#facc15" stroke-width="4"/>
+    <circle cx="818" cy="88" r="26" fill="#fef08a"/>
+
+    <!-- drifting clouds (parallax layer) -->
+    <g id="cloudsMove">
+      <use href="#cloudTile"/>
+      <use href="#cloudTile" transform="translate(960 0)"/>
+    </g>
+
+    <!-- ======= OCEAN ======= -->
+    <rect x="0" y="358" width="960" height="90" fill="url(#oceanGrad)"/>
+    <g stroke="#fef08a" stroke-width="4" stroke-linecap="round">
+      <line class="sparkle" x1="800" y1="376" x2="838" y2="376"/>
+      <line class="sparkle" style="animation-delay:.6s" x1="812" y1="396" x2="858" y2="396"/>
+      <line class="sparkle" style="animation-delay:1.1s" x1="796" y1="415" x2="832" y2="415"/>
+      <line class="sparkle" style="animation-delay:.3s" x1="820" y1="432" x2="854" y2="432"/>
+    </g>
+    <g id="wavesMove">
+      <use href="#waveTile"/>
+      <use href="#waveTile" transform="translate(960 0)"/>
+    </g>
+
+    <!-- ======= SAND, PALMS, ROAD ======= -->
+    <rect x="0" y="448" width="960" height="152" fill="url(#sandGrad)"/>
+
+    <g id="palmsMove">
+      <use href="#palmTile"/>
+      <use href="#palmTile" transform="translate(960 0)"/>
+    </g>
+
+    <rect x="0" y="478" width="960" height="100" fill="url(#roadGrad)"/>
+    <line x1="0" y1="479" x2="960" y2="479" stroke="#f8fafc" stroke-width="4" opacity="0.7"/>
+    <line x1="0" y1="577" x2="960" y2="577" stroke="#f8fafc" stroke-width="3" opacity="0.35"/>
+
+    <!-- dashes / grass / pebbles are generated by JS into this group -->
+    <g id="groundMove"></g>
+
+    <!-- ground shadow under the bike -->
+    <ellipse id="bikeShadow" cx="470" cy="560" rx="270" ry="13" fill="#0f172a" opacity="0.18"/>
+
+    <!-- wind streaks -->
+    <line class="windLine" x1="205" y1="205" x2="255" y2="205"/>
+    <line class="windLine" style="animation-delay:.45s" x1="175" y1="262" x2="235" y2="262"/>
+    <line class="windLine" style="animation-delay:.9s" x1="195" y1="328" x2="250" y2="328"/>
+
+    <!-- ======= FAR LEG (behind the bike) ======= -->
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path id="thighFarSh" stroke="#b9cadd" stroke-width="25" fill="none"/>
+      <path id="thighFar"   stroke="#dbe6f2" stroke-width="19" fill="none"/>
+      <path id="shinFar"    stroke="#ea580c" stroke-width="10" fill="none"/>
+      <g id="footFar"><use href="#footShape" class="footFarFill"/></g>
+    </g>
+
+    <!-- ======= BICYCLE ======= -->
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <!-- rear wheel -->
+      <circle cx="300" cy="475" r="80" fill="rgba(255,255,255,0.08)" stroke="#1e293b" stroke-width="11"/>
+      <circle cx="300" cy="475" r="69" fill="none" stroke="#94a3b8" stroke-width="4"/>
+      <g id="spokesRear" class="spokes" data-cx="300" data-cy="475"></g>
+      <circle cx="300" cy="475" r="9" fill="#475569" stroke="#e2e8f0" stroke-width="3"/>
+      <!-- front wheel -->
+      <circle cx="640" cy="475" r="80" fill="rgba(255,255,255,0.08)" stroke="#1e293b" stroke-width="11"/>
+      <circle cx="640" cy="475" r="69" fill="none" stroke="#94a3b8" stroke-width="4"/>
+      <g id="spokesFront" class="spokes" data-cx="640" data-cy="475"></g>
+      <circle cx="640" cy="475" r="9" fill="#475569" stroke="#e2e8f0" stroke-width="3"/>
+
+      <!-- fenders -->
+      <path d="M215,430 A96,96 0 0 1 385,430" fill="none" stroke="#0e7490" stroke-width="7"/>
+      <path d="M555,430 A96,96 0 0 1 725,430" fill="none" stroke="#0e7490" stroke-width="7"/>
+
+      <!-- chain -->
+      <line x1="455" y1="449" x2="300" y2="468" stroke="#64748b" stroke-width="3" stroke-dasharray="5 3"/>
+      <line x1="455" y1="491" x2="300" y2="482" stroke="#64748b" stroke-width="3" stroke-dasharray="5 3"/>
+
+      <!-- frame -->
+      <line x1="390" y1="385" x2="300" y2="475" stroke="#0e7490" stroke-width="6"/>
+      <line x1="455" y1="470" x2="300" y2="475" stroke="#0e7490" stroke-width="6"/>
+      <line x1="390" y1="385" x2="455" y2="470" stroke="#0891b2" stroke-width="9"/>
+      <line x1="605" y1="425" x2="455" y2="470" stroke="#0891b2" stroke-width="10"/>
+      <line x1="390" y1="385" x2="585" y2="390" stroke="#0891b2" stroke-width="9"/>
+      <line x1="585" y1="390" x2="605" y2="425" stroke="#155e75" stroke-width="10"/>
+      <line x1="605" y1="425" x2="640" y2="475" stroke="#0e7490" stroke-width="8"/>
+
+      <!-- seat post + saddle -->
+      <line x1="390" y1="385" x2="388" y2="374" stroke="#475569" stroke-width="6"/>
+      <path d="M355,378 C370,362 405,362 418,374 C420,384 405,388 385,387 C365,386 350,388 355,378 Z" fill="#92400e" stroke="#78350f" stroke-width="2"/>
+
+      <!-- stem + swept-back handlebar -->
+      <line x1="585" y1="390" x2="578" y2="359" stroke="#334155" stroke-width="7"/>
+      <path d="M579,358 C568,349 552,350 546,360" fill="none" stroke="#1e293b" stroke-width="7"/>
+      <circle cx="546" cy="360" r="5" fill="#1e293b"/>
+
+      <!-- the golden bell -->
+      <g id="bellGroup" transform="translate(572 351)">
+        <circle cx="0" cy="0" r="17" fill="#ffffff" opacity="0"/>
+        <rect x="-7" y="2" width="14" height="6" rx="2" fill="#92400e"/>
+        <path d="M-10,3 A10,10 0 0 1 10,3 Z" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
+        <circle cx="0" cy="-11" r="3" fill="#b45309"/>
+        <ellipse cx="-4" cy="-4" rx="3" ry="2" fill="#ffffff" opacity="0.7" transform="rotate(-20 -4 -4)"/>
+      </g>
+
+      <!-- far crank + pedal (behind chainring) -->
+      <line id="crankFar" x1="455" y1="470" x2="455" y2="470" stroke="#475569" stroke-width="7"/>
+      <g id="pedalFar">
+        <rect x="-17" y="-3.5" width="34" height="7" rx="3.5" fill="#334155"/>
+        <rect x="-17" y="-3.5" width="34" height="3" rx="1.5" fill="#64748b"/>
+      </g>
+
+      <!-- chainring -->
+      <circle cx="455" cy="470" r="23" fill="#cbd5e1" stroke="#475569" stroke-width="5"/>
+      <circle cx="455" cy="470" r="10" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+      <g id="chainringBolts" fill="#64748b">
+        <circle cx="470" cy="470" r="3.5"/>
+        <circle cx="460" cy="484" r="3.5"/>
+        <circle cx="443" cy="479" r="3.5"/>
+        <circle cx="443" cy="461" r="3.5"/>
+        <circle cx="460" cy="456" r="3.5"/>
+      </g>
+      <circle cx="455" cy="470" r="4" fill="#334155"/>
+
+      <!-- front basket with a fish -->
+      <g>
+        <line x1="605" y1="410" x2="628" y2="420" stroke="#475569" stroke-width="4"/>
+        <line x1="600" y1="428" x2="626" y2="438" stroke="#475569" stroke-width="4"/>
+        <!-- fish (tail up, flopping) -->
+        <g id="fishTail">
+          <path d="M646,352 L632,332 L648,340 L656,330 L660,352 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>
+        </g>
+        <path d="M642,398 C630,380 632,362 646,350 C660,362 662,382 654,400 Z" fill="#7dd3fc" stroke="#0284c7" stroke-width="2"/>
+        <circle cx="652" cy="372" r="2.5" fill="#0c4a6e"/>
+        <circle cx="668" cy="390" r="10" fill="#4ade80" stroke="#16a34a" stroke-width="2"/>
+        <circle cx="625" cy="392" r="9" fill="#fb923c" stroke="#ea580c" stroke-width="2"/>
+        <!-- basket body -->
+        <path d="M612,392 L690,392 L678,452 L624,452 Z" fill="#d97706" stroke="#92400e" stroke-width="2.5"/>
+        <path d="M618,408 L684,408 M622,424 L680,424 M626,440 L676,440" stroke="#92400e" stroke-width="3" opacity="0.6" fill="none"/>
+        <path d="M638,396 L642,450 M651,396 L651,450 M664,396 L660,450" stroke="#92400e" stroke-width="2.5" opacity="0.35" fill="none"/>
+        <rect x="608" y="386" width="86" height="13" rx="6" fill="#b45309" stroke="#92400e" stroke-width="2"/>
+      </g>
+
+      <!-- near crank + pedal -->
+      <line id="crankNear" x1="455" y1="470" x2="455" y2="470" stroke="#1e293b" stroke-width="8"/>
+      <g id="pedalNear">
+        <rect x="-17" y="-3.5" width="34" height="7" rx="3.5" fill="#1e293b"/>
+        <rect x="-17" y="-3.5" width="34" height="3" rx="1.5" fill="#64748b"/>
+      </g>
+    </g>
+
+    <!-- ======= NEAR LEG (in front of the frame) ======= -->
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path id="thighNearSh" stroke="#b9cadd" stroke-width="26" fill="none"/>
+      <path id="thighNear"   stroke="#ffffff" stroke-width="20" fill="none"/>
+      <path id="shinNear"    stroke="#f97316" stroke-width="11" fill="none"/>
+      <g id="footNear"><use href="#footShape" class="footNearFill"/></g>
+    </g>
+
+    <!-- ======= PELICAN ======= -->
+    <g id="pelican" stroke-linecap="round" stroke-linejoin="round">
+      <!-- tail feathers -->
+      <g fill="#e2e8f0" stroke="#b6c4d6" stroke-width="2">
+        <path d="M325,265 C295,240 265,230 240,232 C265,255 295,272 322,280 Z"/>
+        <path d="M318,285 C285,260 255,250 232,252 C255,272 285,292 315,300 Z"/>
+        <path d="M310,305 C275,295 245,295 225,305 C250,320 285,325 312,322 Z"/>
+      </g>
+
+      <!-- scarf tails (fluttering, JS-driven) -->
+      <path id="scarfTail1" d="M532,238 C498,230 462,250 428,232" fill="none" stroke="#ef4444" stroke-width="17"/>
+      <path id="scarfTail2" d="M528,254 C500,250 472,266 442,254" fill="none" stroke="#dc2626" stroke-width="13"/>
+
+      <!-- body -->
+      <ellipse cx="410" cy="295" rx="118" ry="74" transform="rotate(-13 410 295)" fill="url(#bodyGrad)" stroke="#b6c4d6" stroke-width="2.5"/>
+      <path d="M440,340 q14,10 30,4 M415,352 q14,10 30,4" stroke="#cbd5e1" stroke-width="2.5" fill="none"/>
+
+      <!-- folded wing on the body, with black flight-feather tip -->
+      <path d="M360,250 C420,240 470,270 465,315 C430,355 360,355 325,325 C315,295 330,262 360,250 Z" fill="url(#wingGrad)" stroke="#b6c4d6" stroke-width="2"/>
+      <path d="M345,275 C390,262 435,280 445,308 M340,300 C380,288 425,302 440,325" stroke="#cbd5e1" stroke-width="2.5" fill="none"/>
+      <path d="M325,320 C340,345 370,355 395,350 C370,335 345,322 325,320 Z" fill="#1f2937" opacity="0.9"/>
+
+      <!-- neck -->
+      <path d="M472,318 C532,308 512,242 542,207 C557,190 573,183 590,181" fill="none" stroke="#dbe6f2" stroke-width="46"/>
+      <path d="M475,315 C535,305 515,240 545,205 C560,188 575,182 592,180" fill="none" stroke="#ffffff" stroke-width="38"/>
+
+      <!-- scarf band + knot -->
+      <line x1="502" y1="252" x2="548" y2="228" stroke="#dc2626" stroke-width="19"/>
+      <line x1="508" y1="246" x2="540" y2="230" stroke="#f87171" stroke-width="6" opacity="0.8"/>
+      <circle cx="540" cy="240" r="10" fill="#b91c1c"/>
+
+      <!-- wing stretched forward to the handlebar, black primaries at the wrist -->
+      <g fill="#1f2937">
+        <path d="M550,358 C525,365 505,378 495,395 C515,392 538,380 552,368 Z"/>
+        <path d="M552,352 C530,350 512,355 500,365 C520,366 540,362 552,360 Z"/>
+      </g>
+      <path d="M468,278 C505,300 535,330 552,360" fill="none" stroke="#b6c4d6" stroke-width="27"/>
+      <path d="M468,278 C505,300 535,330 552,360" fill="none" stroke="#ffffff" stroke-width="21"/>
+      <!-- hand gripping the bar -->
+      <circle cx="552" cy="361" r="11" fill="#ffffff" stroke="#b6c4d6" stroke-width="2"/>
+      <path d="M545,355 C550,360 550,366 546,370 M553,353 C558,359 558,365 554,370" stroke="#334155" stroke-width="2.5" fill="none"/>
+
+      <!-- head group (bobs against the body, JS-driven) -->
+      <g id="headGroup">
+        <!-- pouch -->
+        <g id="pouchGroup">
+          <path d="M636,184 C690,196 730,204 758,208 C748,234 720,254 688,256 C655,258 634,230 636,184 Z" fill="url(#pouchGrad)" stroke="#fb923c" stroke-width="2"/>
+          <path d="M640,190 C685,202 725,208 752,210" stroke="#ea580c" stroke-width="3" fill="none" opacity="0.7"/>
+        </g>
+
+        <!-- head -->
+        <ellipse cx="605" cy="170" rx="40" ry="32" transform="rotate(-8 605 170)" fill="#ffffff" stroke="#b6c4d6" stroke-width="2.5"/>
+        <ellipse cx="608" cy="194" rx="11" ry="6" fill="#f9a8d4" opacity="0.5" transform="rotate(-10 608 194)"/>
+
+        <!-- upper beak -->
+        <path d="M630,156 C680,168 730,186 768,200 C774,203 774,210 766,212 C720,206 675,196 636,186 C628,178 626,164 630,156 Z" fill="url(#beakGrad)" stroke="#ea580c" stroke-width="2"/>
+        <path d="M754,195 C766,199 773,204 771,210 C764,214 754,212 749,206 Z" fill="#dc2626"/>
+        <path d="M648,168 C685,178 720,190 748,200" stroke="#c2410c" stroke-width="3" fill="none" opacity="0.55"/>
+
+        <!-- eye -->
+        <g class="eyeBlink">
+          <circle cx="620" cy="178" r="5.5" fill="#1e293b"/>
+          <circle cx="622" cy="176" r="1.8" fill="#ffffff"/>
+        </g>
+
+        <!-- cycling helmet -->
+        <g>
+          <path d="M568,166 C572,132 592,116 612,118 C635,120 648,140 646,164 C622,154 594,154 568,166 Z" fill="#0284c7" stroke="#075985" stroke-width="2.5"/>
+          <path d="M640,158 L666,164 L664,174 L642,170 Z" fill="#0369a1"/>
+          <path d="M590,120 C605,114 625,120 638,138" stroke="#ffffff" stroke-width="6" fill="none" opacity="0.8"/>
+          <ellipse cx="595" cy="134" rx="9" ry="4" fill="#075985" opacity="0.55" transform="rotate(-15 595 134)"/>
+          <ellipse cx="618" cy="130" rx="9" ry="4" fill="#075985" opacity="0.55" transform="rotate(-5 618 130)"/>
+          <ellipse cx="592" cy="142" rx="12" ry="6" fill="#ffffff" opacity="0.3" transform="rotate(-20 592 142)"/>
+          <path d="M638,166 C646,184 642,202 630,212" stroke="#334155" stroke-width="4" fill="none"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- bell "Ding!" -->
+    <text id="dingText" x="572" y="322" text-anchor="middle" font-size="24" font-weight="bold" fill="#b45309" stroke="#ffffff" stroke-width="4" paint-order="stroke">Ding!</text>
+  </svg>
+  </div>
+
+  <div class="controls">
+    <button id="playBtn" class="btn primary" type="button">❚❚ Pause</button>
+    <label class="speedWrap">Speed
+      <input id="speedRange" type="range" min="0" max="100" value="62" aria-label="Pedalling speed">
+      <span id="speedLabel">22 km/h</span>
+    </label>
+    <button id="bellBtn" class="btn" type="button">🔔 Ring the bell</button>
+  </div>
+  <p class="hint">Tip: tap the golden bell on the handlebars — Pippa loves a good ding.</p>
+</div>
+
+<script>
+(function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(name, attrs, parent) {
+    var e = document.createElementNS(NS, name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function $(id) { return document.getElementById(id); }
+
+  /* ---- generate wheel spokes (+ tread dashes + reflector) ---- */
+  document.querySelectorAll('.spokes').forEach(function (g) {
+    var cx = +g.dataset.cx, cy = +g.dataset.cy, i, line;
+    el('circle', { cx: cx, cy: cy, r: 80, fill: 'none', stroke: '#0f172a', 'stroke-width': 11, 'stroke-dasharray': '5 13', opacity: 0.45 }, g);
+    for (i = 0; i < 12; i++) {
+      line = el('line', { x1: cx, y1: cy, x2: cx + 68, y2: cy, stroke: '#e2e8f0', 'stroke-width': 3.5, opacity: 0.95 }, g);
+      line.setAttribute('transform', 'rotate(' + (i * 30) + ' ' + cx + ' ' + cy + ')');
+    }
+    el('circle', { cx: cx + 54, cy: cy, r: 6, fill: '#fb923c', stroke: '#ffffff', 'stroke-width': 2 }, g);
+  });
+
+  /* ---- generate sun rays ---- */
+  (function () {
+    var g = $('sunRays'), cx = 818, cy = 88, i, line;
+    for (i = 0; i < 12; i++) {
+      line = el('line', { x1: cx + 47, y1: cy, x2: cx + 65, y2: cy, stroke: '#facc15', 'stroke-width': 6, 'stroke-linecap': 'round', opacity: 0.8 }, g);
+      line.setAttribute('transform', 'rotate(' + (i * 30) + ' ' + cx + ' ' + cy + ')');
+    }
+  })();
+
+  /* ---- generate road dashes, grass tufts and pebbles (two tiles wide) ---- */
+  (function () {
+    var g = $('groundMove'), x, i;
+    for (x = 20; x < 1920; x += 120) {
+      el('rect', { x: x, y: 522, width: 48, height: 9, rx: 4.5, fill: '#f8fafc', opacity: 0.85 }, g);
+    }
+    for (x = 45, i = 0; x < 1920; x += 160, i++) {
+      el('path', {
+        d: 'M' + x + ',478 q3,-14 8,-18 M' + (x + 6) + ',478 q0,-16 -4,-22 M' + (x + 12) + ',478 q6,-12 12,-15',
+        stroke: '#65a30d', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round'
+      }, g);
+      el('ellipse', { cx: x + 30 + ((i * 53) % 40), cy: 590, rx: 10, ry: 3, fill: '#f59e0b', opacity: 0.5 }, g);
+    }
+  })();
+
+  /* ---- animation state ---- */
+  var BB = { x: 455, y: 470 }, CRANK = 34, L1 = 85, L2 = 90;
+  var theta = 0.8;          // pedal angle (radians)
+  var dist = 0;             // ground distance travelled (px)
+  var speedPx = 62 * 4.2;   // ground speed px/s from the slider
+  var playing = true;
+
+  var pelican = $('pelican'), headGroup = $('headGroup'), pouch = $('pouchGroup');
+  var spokesRear = $('spokesRear'), spokesFront = $('spokesFront');
+  var cloudsMove = $('cloudsMove'), wavesMove = $('wavesMove'), palmsMove = $('palmsMove'), groundMove = $('groundMove');
+  var sunRays = $('sunRays'), chainringBolts = $('chainringBolts'), shadow = $('bikeShadow');
+  var scarf1 = $('scarfTail1'), scarf2 = $('scarfTail2');
+
+  var legs = [
+    { phaseOff: 0,        hip: { x: 415, y: 342 },
+      thighSh: $('thighNearSh'), thigh: $('thighNear'), shin: $('shinNear'),
+      foot: $('footNear'), crank: $('crankNear'), pedal: $('pedalNear') },
+    { phaseOff: Math.PI,  hip: { x: 396, y: 348 },
+      thighSh: $('thighFarSh'), thigh: $('thighFar'), shin: $('shinFar'),
+      foot: $('footFar'), crank: $('crankFar'), pedal: $('pedalFar') }
+  ];
+
+  function solveKnee(hip, foot) {
+    var dx = foot.x - hip.x, dy = foot.y - hip.y;
+    var d = Math.hypot(dx, dy);
+    var dc = Math.min(Math.max(d, Math.abs(L1 - L2) + 1), L1 + L2 - 1);
+    var ux = dx / d, uy = dy / d;
+    var a = (L1 * L1 - L2 * L2 + dc * dc) / (2 * dc);
+    var h = Math.sqrt(Math.max(L1 * L1 - a * a, 0));
+    var px = -uy, py = ux;
+    if (px < 0) { px = -px; py = -py; }   // knee bends forward
+    return { x: hip.x + a * ux + h * px, y: hip.y + a * uy + h * py };
+  }
+
+  function updateLeg(leg, bobY) {
+    var phase = theta + leg.phaseOff;
+    var footPos = { x: BB.x + CRANK * Math.cos(phase), y: BB.y + CRANK * Math.sin(phase) };
+    var ankle = { x: footPos.x, y: footPos.y - 9 };
+    var hip = { x: leg.hip.x, y: leg.hip.y + bobY };
+    var knee = solveKnee(hip, ankle);
+    var thighD = 'M' + hip.x.toFixed(1) + ',' + hip.y.toFixed(1) + 'L' + knee.x.toFixed(1) + ',' + knee.y.toFixed(1);
+    leg.thighSh.setAttribute('d', thighD);
+    leg.thigh.setAttribute('d', thighD);
+    leg.shin.setAttribute('d', 'M' + knee.x.toFixed(1) + ',' + knee.y.toFixed(1) + 'L' + ankle.x.toFixed(1) + ',' + ankle.y.toFixed(1));
+    var tilt = 14 * Math.sin(phase + 0.9);
+    leg.foot.setAttribute('transform', 'translate(' + ankle.x.toFixed(1) + ' ' + ankle.y.toFixed(1) + ') rotate(' + tilt.toFixed(1) + ')');
+    leg.crank.setAttribute('x2', footPos.x.toFixed(1));
+    leg.crank.setAttribute('y2', footPos.y.toFixed(1));
+    leg.pedal.setAttribute('transform', 'translate(' + footPos.x.toFixed(1) + ' ' + footPos.y.toFixed(1) + ')');
+  }
+
+  function update() {
+    var bobY = Math.sin(theta * 2) * 3;
+    var bobRot = Math.sin(theta * 2 + 0.4) * 0.8;
+    pelican.setAttribute('transform', 'translate(0 ' + bobY.toFixed(2) + ') rotate(' + bobRot.toFixed(2) + ' 410 330)');
+
+    var headBob = Math.sin(theta * 2 + 1.1);
+    headGroup.setAttribute('transform', 'translate(0 ' + (headBob * 2.2).toFixed(2) + ') rotate(' + (headBob * 1.6).toFixed(2) + ' 595 185)');
+    pouch.setAttribute('transform', 'rotate(' + (Math.sin(theta * 2 + 0.6) * 2.6).toFixed(2) + ' 638 186)');
+
+    var wheelDeg = ((dist / 80) * 57.2958) % 360;
+    spokesRear.setAttribute('transform', 'rotate(' + wheelDeg.toFixed(2) + ' 300 475)');
+    spokesFront.setAttribute('transform', 'rotate(' + wheelDeg.toFixed(2) + ' 640 475)');
+    chainringBolts.setAttribute('transform', 'rotate(' + ((theta * 57.2958) % 360).toFixed(2) + ' 455 470)');
+    sunRays.setAttribute('transform', 'rotate(' + ((dist * 0.04) % 360).toFixed(2) + ' 818 88)');
+
+    cloudsMove.setAttribute('transform', 'translate(' + (-(dist * 0.12 % 960)).toFixed(1) + ' 0)');
+    wavesMove.setAttribute('transform', 'translate(' + (-(dist * 0.30 % 960)).toFixed(1) + ' 0)');
+    palmsMove.setAttribute('transform', 'translate(' + (-(dist * 0.65 % 960)).toFixed(1) + ' 0)');
+    groundMove.setAttribute('transform', 'translate(' + (-(dist % 960)).toFixed(1) + ' 0)');
+
+    var shScale = 1 + Math.sin(theta * 2) * 0.015;
+    shadow.setAttribute('transform', 'translate(470 560) scale(' + shScale.toFixed(3) + ' 1) translate(-470 -560)');
+
+    var ph = dist * 0.055;
+    var w1 = Math.sin(ph) * 9, w2 = Math.sin(ph + 1.2) * 12, w3 = Math.sin(ph + 2.4) * 10;
+    scarf1.setAttribute('d', 'M532,238 C498,' + (224 + w1).toFixed(1) + ' 462,' + (248 + w2).toFixed(1) + ' 428,' + (230 + w3).toFixed(1) +
+      ' C408,' + (220 + w2).toFixed(1) + ' 394,' + (224 + w1).toFixed(1) + ' 386,' + (234 + w3).toFixed(1));
+    scarf2.setAttribute('d', 'M528,254 C500,' + (248 + w2).toFixed(1) + ' 472,' + (264 + w3).toFixed(1) + ' 442,' + (252 + w1).toFixed(1) +
+      ' C428,' + (244 + w3).toFixed(1) + ' 418,' + (248 + w2).toFixed(1) + ' 412,' + (256 + w1).toFixed(1));
+
+    legs.forEach(function (leg) { updateLeg(leg, bobY); });
+  }
+
+  var last = performance.now();
+  function frame(now) {
+    var dt = Math.min((now - last) / 1000, 0.05);
+    last = now;
+    if (playing) {
+      dist += speedPx * dt;
+      theta += dt * (speedPx / 80) * 0.55;
+    }
+    update();
+    requestAnimationFrame(frame);
+  }
+
+  /* ---- controls ---- */
+  var playBtn = $('playBtn'), speedRange = $('speedRange'), speedLabel = $('speedLabel');
+  function setPlaying(p) {
+    playing = p;
+    playBtn.textContent = playing ? '❚❚ Pause' : '▶ Pedal!';
+  }
+  playBtn.addEventListener('click', function () { setPlaying(!playing); });
+  speedRange.addEventListener('input', function () {
+    speedPx = (+speedRange.value) * 4.2;
+    speedLabel.textContent = Math.round(speedPx / 12) + ' km/h';
+  });
+  speedLabel.textContent = Math.round(speedPx / 12) + ' km/h';
+
+  /* ---- bell ---- */
+  var bell = $('bellGroup'), ding = $('dingText'), dingTimer = null, audioCtx = null;
+  function dingSound() {
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      audioCtx = audioCtx || new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      [2093, 2637].forEach(function (f, i) {
+        var t = audioCtx.currentTime + i * 0.12;
+        var osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.value = f;
+        gain.gain.setValueAtTime(0.0001, t);
+        gain.gain.exponentialRampToValueAtTime(0.18, t + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.45);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(t); osc.stop(t + 0.5);
+      });
+    } catch (e) { /* visual ding still shows */ }
+  }
+  function ringBell() {
+    bell.classList.remove('ringing');
+    bell.getBoundingClientRect();   // restart the CSS animation
+    bell.classList.add('ringing');
+    ding.classList.add('show');
+    clearTimeout(dingTimer);
+    dingTimer = setTimeout(function () { ding.classList.remove('show'); }, 900);
+    dingSound();
+  }
+  $('bellBtn').addEventListener('click', ringBell);
+  bell.addEventListener('click', ringBell);
+
+  /* ---- start ---- */
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setPlaying(false);
+  }
+  update();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
