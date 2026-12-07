@@ -12,7 +12,7 @@
 
 ## Critical Quality Rules (Zero Talking-Head Documentaries)
 
-- **Show Value on Screen — Never Just Move Between Talking Heads:** Never just swing the camera from Felint to Sterling while the voice lectures! Pass the **Mute Test**: every beat must show concrete proof, cause -> effect, or readable Minecraft UI.
+- **Show Value on Screen — Never Camp 1 Scene or Move Between Talking Heads ([STORYTELLING-MAP.md](../STORYTELLING-MAP.md)):** Never just swing the camera from Felint to Sterling while the voice lectures, and never trap `35s+` in 1 corner! Pass the **Mute Test**: every beat must show concrete proof, cause -> effect, or readable Minecraft UI. Keep cast persistent (no popping/teleporting on camera) and NEVER `crouch` non-player mobs.
 - **Expand Storytelling with Built-In Minecraft UI (`CHEATSHEET.md` §4):** Use `raw.tradeGui` (live emerald price spikes/discounts), `raw.craftGrid` (3x3 ingredients -> result), `raw.hud` (climbing/dropping counters like `PRICE` / `SUPPLY` / `%`), `raw.actionBar`, and `raw.chickHud` (`hearts`, `timer`, `inventory`) alongside physical 3D props (`brains`, `muscleGates`, `pouches`, `signs`, `doors`, `items`, `waves`). Hold UI panels `~1.2–2.0s` cleanly above captions!
 - **Narrate ONLY what the viewer literally sees on screen.** Never read technical anatomy or muscle/brain-region jargon over unrelated redstone or plain oak blocks!
 - **9:16 Eyelines ("It Depends on the Scene"):** When solo-focusing Felint or Sterling, keep `"look": "cam"` so eyes connect; only look across at each other when BOTH sit clearly in frame (`two_shot`, depth `over_shoulder`).

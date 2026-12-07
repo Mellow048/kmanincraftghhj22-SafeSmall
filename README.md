@@ -1,23 +1,36 @@
-# kmanincraft-SafeSmall
+# kmanincraft-SafeSmall — Universal Agent Map
 
 Weak-model-safe (`200k` context / low-token) fork of Kmanincraft for automated vertical **Minecraft Shorts (`1080x1920`, 30 fps)** using real Java textures, Remotion Three Fiber, Edge-TTS, PocketSphinx word alignment, and procedural `sound.py` mixes.
 
-## Quick Pick by Channel
+> **DO NOT brute-force read `STORYTELLING.md` (1,406 lines) or `CAMERA-TECHNIQUES.md` (3,174 lines) upfront!** Follow the **4-Step Map** below, then jump ONLY to the cited file/lines for your task or symptom.
 
-| Topic | Channel Style | Guide | Template & Gold Example |
-|---|---|---|---|
-| `in-this-town` | Weird supernatural rule + emotional betrayal + `in_this_town_sad.m4a` twist | [topics/in-this-town.md](topics/in-this-town.md) | [templates/in_this_town_template.py](templates/in_this_town_template.py) / `projects/in-this-town-nobody-can-let-their-flame-die` |
-| `explainer` | Visual Zack-D style demonstration in bright Minecraft sets | [topics/explainer.md](topics/explainer.md) | [templates/explainer_template.py](templates/explainer_template.py) / `projects/why-your-brain-forgets-when-you-enter-a-room` |
-| `server-lore` | SMP player mystery + `waves` build + `chatHud` + happy/sad/happy arc | [topics/server-lore.md](topics/server-lore.md) | [templates/server_lore_template.py](templates/server_lore_template.py) / `projects/the-player-who-boxed-everyone-in` |
+---
 
-## Core Docs
+## 1. Mandatory Reading Order (~3,000 words total)
 
-- [AGENTS.md](AGENTS.md) — workflow + unbreakable rules.
-- [CAMERA-MAP.md](CAMERA-MAP.md) — **Read before camera picking:** `9:16` eyeline rules (*"It depends on the scene"*) + preset lookup into [CAMERA-TECHNIQUES.md](CAMERA-TECHNIQUES.md).
-- [CHEATSHEET.md](CHEATSHEET.md) — Complete `Stage`, `ShotBuilder`, FX, skin, and SFX reference.
-- [scripts/mccheck/check/README.md](scripts/mccheck/check/README.md) — `gate.py` failure codes & tags.
+1. **[AGENTS.md](AGENTS.md)** — Workflow + ALL unbreakable rules (narration-visual match, ban scene reuse >2–3x, ban cast pop/teleport, **only players crouch**, `in_this_town_sad.m4a` on sad beats, `9:16` eyelines).
+2. **ONE Topic Guide** — [topics/in-this-town.md](topics/in-this-town.md) | [topics/explainer.md](topics/explainer.md) | [topics/server-lore.md](topics/server-lore.md).
+3. **[STORYTELLING-MAP.md](STORYTELLING-MAP.md)** + **[WHOLESOME-STORY-CRAFT.md](WHOLESOME-STORY-CRAFT.md)** — Show Don't Tell, Muted Video Test, Touching Wholesome Story Craft + line links into [STORYTELLING.md](STORYTELLING.md).
+4. **[CAMERA-MAP.md](CAMERA-MAP.md)** — *"It depends on the scene"* framing, Shot Cards + line links into [CAMERA-TECHNIQUES.md](CAMERA-TECHNIQUES.md).
+5. **[CHEATSHEET.md](CHEATSHEET.md)** — `Stage`, `ShotBuilder`, `SAFE_BLOCKS`, UI overlays (`hud`, `tradeGui`, `craftGrid`, `actionBar`, `chickHud`, `chatHud`), skins & SFX.
 
-## First-Time Setup
+---
+
+## 2. Universal Symptom & Task Router (Read Only What You Need)
+
+| Task / Failure to fix | Open ONLY this file / lines |
+|---|---|
+| **Narration & video mismatch ("just narrating, not showing")** | [STORYTELLING-MAP.md](STORYTELLING-MAP.md) & [STORYTELLING.md §2–6](STORYTELLING.md#L45-L412) |
+| **Stuck in 1 plaza/scene (`SCENE_REUSE`, >2–3x) / Disappearing cast (`CAST_POP`)** | [AGENTS.md §6 Rules](AGENTS.md#L42-L54) & [STORYTELLING-MAP.md](STORYTELLING-MAP.md) |
+| **Iron Golem or Villager crouching awkwardly** | Never use `crouch` on non-players (`AGENTS.md`); use `reach` / `headDrop` / `present` |
+| **In This Town sad/deepening beat needs emotional music** | [topics/in-this-town.md](topics/in-this-town.md) (`assets/music/in_this_town_sad.m4a`, `"loop": false`) |
+| **9:16 Side-Look Spam / Framing / Transition cuts** | [CAMERA-MAP.md](CAMERA-MAP.md) -> cited lines in [CAMERA-TECHNIQUES.md](CAMERA-TECHNIQUES.md) |
+| **Camera clips walls / LOOK_UNDERGROUND / SEE FAIL** | [scripts/mccheck/check/README.md](scripts/mccheck/check/README.md) & [CHEATSHEET.md](CHEATSHEET.md) |
+| **Copy-paste Python project template** | `templates/in_this_town_template.py` / `explainer_template.py` / `server_lore_template.py` |
+
+---
+
+## Quick Setup
 
 ```bash
 npm ci
