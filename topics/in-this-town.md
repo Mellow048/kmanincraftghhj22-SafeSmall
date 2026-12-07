@@ -16,3 +16,4 @@
 - **Female Cast**: Use **`wide/itt_girl`** for girl characters (long chestnut hair + rose ribbon); place stairs backrests behind sitting pads (`add_porch`).
 - `maxCuts: 3` (isolated 3D sets via foreground wood-wipe cuts; plan Shot Cards via [../CAMERA-MAP.md](../CAMERA-MAP.md)).
 - Shader: `"default"`. Gold starter template: [templates/in_this_town_template.py](../templates/in_this_town_template.py).
+- **Owner Master Benchmark:** Read [how-to-make-a-perfect-short-by-the-owner.md](how-to-make-a-perfect-short-by-the-owner.md) before directing any `in-this-town` short!
