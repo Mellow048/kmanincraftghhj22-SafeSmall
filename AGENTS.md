@@ -1,7 +1,7 @@
 # Agent Guide — Kmanincraft SafeSmall
 
 **Universal Reading Order (NEVER brute-force read `STORYTELLING.md` or `CAMERA-TECHNIQUES.md` in full):**
-Open ONLY: `AGENTS.md` -> ONE `topics/<topic>.md` -> [STORYTELLING-MAP.md](STORYTELLING-MAP.md) -> [CAMERA-MAP.md](CAMERA-MAP.md) -> [CHEATSHEET.md](CHEATSHEET.md) -> use line links or the **[Router in README.md](README.md)** when needed!
+Open ONLY: `AGENTS.md` -> ONE `topics/<topic>.md` -> [director/UNIVERSAL_STORY_DIRECTOR_MAP.md](director/UNIVERSAL_STORY_DIRECTOR_MAP.md) -> [HOW-TO-WRITE-A-SCRIPT.md](HOW-TO-WRITE-A-SCRIPT.md) -> [STORYTELLING-MAP.md](STORYTELLING-MAP.md) -> [CAMERA-MAP.md](CAMERA-MAP.md) -> [CHEATSHEET.md](CHEATSHEET.md) -> use line links or the **[Router in README.md](README.md)** when needed!
 **NEVER write raw `.voxel.json` or `autokey.json` by hand.** Always edit `sets/build_sets.py` (`Stage`) and `anim/build_autokey.py` (`ShotBuilder`).
 
 ## 8-Step Workflow
@@ -10,7 +10,7 @@ Open ONLY: `AGENTS.md` -> ONE `topics/<topic>.md` -> [STORYTELLING-MAP.md](STORY
    ```bash
    npm run new -- "Your Title" --topic in-this-town   # or explainer | server-lore
    ```
-2. **Story & Visual Show Pass BEFORE Sets/Code**: Check [STORYTELLING-MAP.md](STORYTELLING-MAP.md) & [WHOLESOME-STORY-CRAFT.md](WHOLESOME-STORY-CRAFT.md) to make every story **touching, wholesome, with a good ending**, natural conversational speech (no `"nobody knows why"` spam), visible actions + reactions (**Muted Video Test**), and distinct locations across a real town/world (**never camp 1 plaza corner!**).
+2. **Story Director & Visual Show Pass BEFORE Sets/Code**: Check [director/UNIVERSAL_STORY_DIRECTOR_MAP.md](director/UNIVERSAL_STORY_DIRECTOR_MAP.md) (read ONLY the active ~1-page specialist in `director/`: `story-craft.md`, `hook-craft.md`, `script-writing.md`, `human-writing.md`, `storyboarding.md`), [STORYTELLING-MAP.md](STORYTELLING-MAP.md) & [WHOLESOME-STORY-CRAFT.md](WHOLESOME-STORY-CRAFT.md) to make every story **touching, wholesome, with a good ending**, natural conversational speech (no AI tells or `"nobody knows why"` spam), visible actions + reactions (**Muted Video Test**), and distinct locations across a real town/world (**never camp 1 plaza corner!**).
 3. **Cinematography Pass BEFORE Animating**: Open [CAMERA-MAP.md](CAMERA-MAP.md), choose zoom, angle, and `"look"` from the scene (**"it depends on the scene"** — never spam rigid templates!). Keep `"look": "cam"` on tight solo `9:16` focus shots (don't twist zoomed faces sideways off-screen, and don't unzoom everything!). Self-grade **Variety 25% · Storytelling 25% · Execution 20% · Continuity 15% · Composition 15%**.
 4. **Write Script & Builders**: Check `topics/<topic>.md` and `templates/<topic>_template.py`. Edit `narration.md` (hit conflict inside 8s, NO 30s documentary stall, NO copying plots!), `sound.json`, `sets/build_sets.py`, and `anim/build_autokey.py` (`card="..."` per shot).
 5. **Voice + Word Alignment**:

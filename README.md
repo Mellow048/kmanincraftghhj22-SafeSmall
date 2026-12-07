@@ -10,7 +10,7 @@ Weak-model-safe (`200k` context / low-token) fork of Kmanincraft for automated v
 
 1. **[AGENTS.md](AGENTS.md)** — Workflow + ALL unbreakable rules (narration-visual match, ban scene reuse >2–3x, ban cast pop/teleport, **only players crouch**, `in_this_town_sad.m4a` on sad beats, `9:16` eyelines).
 2. **ONE Topic Guide** — [topics/in-this-town.md](topics/in-this-town.md) | [topics/explainer.md](topics/explainer.md) | [topics/server-lore.md](topics/server-lore.md).
-3. **[STORYTELLING-MAP.md](STORYTELLING-MAP.md)** + **[WHOLESOME-STORY-CRAFT.md](WHOLESOME-STORY-CRAFT.md)** — Show Don't Tell, Muted Video Test, Touching Wholesome Story Craft + line links into [STORYTELLING.md](STORYTELLING.md).
+3. **[director/UNIVERSAL_STORY_DIRECTOR_MAP.md](director/UNIVERSAL_STORY_DIRECTOR_MAP.md)** + **[HOW-TO-WRITE-A-SCRIPT.md](HOW-TO-WRITE-A-SCRIPT.md)** + **[WHOLESOME-STORY-CRAFT.md](WHOLESOME-STORY-CRAFT.md)** — Ultra-compact Story Director router (`director/{story-craft,hook-craft,script-writing,human-writing,storyboarding}.md`) + `# clip ... wait 1.3` pauses & [STORYTELLING-MAP.md](STORYTELLING-MAP.md).
 4. **[CAMERA-MAP.md](CAMERA-MAP.md)** — *"It depends on the scene"* framing, Shot Cards + line links into [CAMERA-TECHNIQUES.md](CAMERA-TECHNIQUES.md).
 5. **[CHEATSHEET.md](CHEATSHEET.md)** — `Stage`, `ShotBuilder`, `SAFE_BLOCKS`, UI overlays (`hud`, `tradeGui`, `craftGrid`, `actionBar`, `chickHud`, `chatHud`), skins & SFX.
 
@@ -20,6 +20,7 @@ Weak-model-safe (`200k` context / low-token) fork of Kmanincraft for automated v
 
 | Task / Failure to fix | Open ONLY this file / lines |
 |---|---|
+| **Story turns / AI voice / Weak 2s hook / Shot-intent plan** | [director/UNIVERSAL_STORY_DIRECTOR_MAP.md](director/UNIVERSAL_STORY_DIRECTOR_MAP.md) -> active ~1p sheet |
 | **Narration & video mismatch ("just narrating, not showing")** | [STORYTELLING-MAP.md](STORYTELLING-MAP.md) & [STORYTELLING.md §2–6](STORYTELLING.md#L45-L412) |
 | **Stuck in 1 plaza/scene (`SCENE_REUSE`, >2–3x) / Disappearing cast (`CAST_POP`)** | [AGENTS.md §6 Rules](AGENTS.md#L42-L54) & [STORYTELLING-MAP.md](STORYTELLING-MAP.md) |
 | **Iron Golem or Villager crouching awkwardly** | Never use `crouch` on non-players (`AGENTS.md`); use `reach` / `headDrop` / `present` |

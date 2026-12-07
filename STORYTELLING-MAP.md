@@ -1,6 +1,6 @@
 # Storytelling Map — SafeSmall Story & Directing Index
 
-> **NEVER read all 1,407 lines of [STORYTELLING.md](STORYTELLING.md) upfront.** Read this short map + **[WHOLESOME-STORY-CRAFT.md](WHOLESOME-STORY-CRAFT.md)** BEFORE writing `narration.md` or sets, and open ONLY the cited line numbers in [STORYTELLING.md](STORYTELLING.md) for the exact beat or problem you need.
+> **NEVER read all 1,407 lines of [STORYTELLING.md](STORYTELLING.md) upfront.** Pair **[director/UNIVERSAL_STORY_DIRECTOR_MAP.md](director/UNIVERSAL_STORY_DIRECTOR_MAP.md)** (`story-craft`, `hook-craft`, `script-writing`, `human-writing`, `storyboarding`) + **[WHOLESOME-STORY-CRAFT.md](WHOLESOME-STORY-CRAFT.md)** BEFORE writing `narration.md` or sets, and open ONLY the cited line numbers in [STORYTELLING.md](STORYTELLING.md) for the exact beat or problem you need.
 
 ---
 
