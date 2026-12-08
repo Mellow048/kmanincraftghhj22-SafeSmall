@@ -1,0 +1,139 @@
+{
+  "tool": "scripts/sound.py v1",
+  "film": "in-this-town-every-kid-got-a-name-tag-mine-stayed-blank",
+  "mix": "projects/in-this-town-every-kid-got-a-name-tag-mine-stayed-blank/audio/mix.mp3",
+  "seconds": 92.0667,
+  "built_from": {
+    "timing.json": "797256c7c1e8412b20753435ebc8061321a54551",
+    "sound.json": "17b8b3b8467f9b82870331b2c1b4dc2aa5fe7d83",
+    "narration.mp3": "320344998ef1552b821721a85d717ce5b2e268a7"
+  },
+  "mix_sha1": "ed74f3ddd12b905782b8aae5c710104e40ecc775",
+  "music_sections": [
+    {
+      "from": "01",
+      "mood": "town",
+      "at": 0.0,
+      "track": "assets/music/InThisTownMusic.aac"
+    },
+    {
+      "from": "04",
+      "mood": "curious",
+      "at": 6.93
+    },
+    {
+      "from": "07",
+      "mood": "playful",
+      "at": 13.33
+    },
+    {
+      "from": "11",
+      "mood": "sad",
+      "at": 22.97
+    },
+    {
+      "from": "13",
+      "mood": "wonder",
+      "at": 28.43
+    },
+    {
+      "from": "16",
+      "mood": "hope",
+      "at": 35.6
+    },
+    {
+      "from": "18",
+      "mood": "tense",
+      "at": 40.73
+    },
+    {
+      "from": "25",
+      "mood": "sad",
+      "at": 58.8,
+      "track": "assets/music/in_this_town_sad.m4a"
+    }
+  ],
+  "music_file": {
+    "path": "assets/music/InThisTownMusic.aac",
+    "sha1": "ac78c0596b68de45928fe2e3eb7d6179c70a8b8d"
+  },
+  "music_files": [
+    {
+      "path": "assets/music/InThisTownMusic.aac",
+      "sha1": "ac78c0596b68de45928fe2e3eb7d6179c70a8b8d"
+    },
+    {
+      "path": "assets/music/in_this_town_sad.m4a",
+      "sha1": "d42b4f65bcd6b5ce4a72f8229e28f531f6d767f4"
+    }
+  ],
+  "beds": 4,
+  "measured": {
+    "musicUnderVoiceDb": 16.4,
+    "secondsWithoutMusic": 0.3,
+    "bedsUnderVoiceDb": 24.6,
+    "sfx": 49,
+    "sfxPerMinute": 31.9,
+    "sfxKinds": 23,
+    "longestGapSeconds": 8.0,
+    "longestGapAt": 83.1,
+    "sfxBuried": 0,
+    "voiceOverRestMedianDb": 14.6,
+    "voiceOverRestWorstDb": 6.4,
+    "voiceOverRestWorst": [
+      {
+        "db": 6.4,
+        "t": 0.2,
+        "cue": "01",
+        "sounding": [
+          "sting"
+        ]
+      },
+      {
+        "db": 7.2,
+        "t": 10.3,
+        "cue": "05",
+        "sounding": [
+          "blink"
+        ]
+      },
+      {
+        "db": 7.5,
+        "t": 55.4,
+        "cue": "23",
+        "sounding": [
+          "zip"
+        ]
+      },
+      {
+        "db": 7.5,
+        "t": 37.7,
+        "cue": "16",
+        "sounding": [
+          "step_stone"
+        ]
+      },
+      {
+        "db": 7.6,
+        "t": 77.0,
+        "cue": "31",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 8.0,
+        "t": 28.8,
+        "cue": "13",
+        "sounding": [
+          "step_grass",
+          "sting"
+        ]
+      }
+    ],
+    "lufs": -14.8,
+    "truePeakDb": -2.2,
+    "limiterMaxDb": 2.2
+  },
+  "failures": []
+}

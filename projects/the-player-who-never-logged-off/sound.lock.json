@@ -1,0 +1,122 @@
+{
+  "tool": "scripts/sound.py v1",
+  "film": "the-player-who-never-logged-off",
+  "mix": "projects/the-player-who-never-logged-off/audio/mix.mp3",
+  "seconds": 68.5667,
+  "built_from": {
+    "timing.json": "3b2d5809950095d20827469dd4466dd3a14d4914",
+    "sound.json": "b3ae1844c2455afd5e69d40f28a105def73c58d3",
+    "narration.mp3": "0061b1d46c77916c692c3f4c2ad1f22aa04a7a0c"
+  },
+  "mix_sha1": "f21d9f539dd2ec6b825d323700f79df361125d3b",
+  "music_sections": [
+    {
+      "from": "01",
+      "mood": "hope",
+      "at": 0.0,
+      "track": "assets/music/up_happy.m4a"
+    },
+    {
+      "from": "09",
+      "mood": "sad",
+      "at": 21.2,
+      "track": "assets/music/up_sad.m4a"
+    },
+    {
+      "from": "19",
+      "mood": "none",
+      "at": 46.6
+    },
+    {
+      "from": "21",
+      "mood": "hope",
+      "at": 51.6,
+      "track": "assets/music/up_happy.m4a"
+    }
+  ],
+  "music_file": {
+    "path": "assets/music/up_happy.m4a",
+    "sha1": "28d561ce5e592a6d1e7e8c41f7b301d52bb88421"
+  },
+  "music_files": [
+    {
+      "path": "assets/music/up_happy.m4a",
+      "sha1": "28d561ce5e592a6d1e7e8c41f7b301d52bb88421"
+    },
+    {
+      "path": "assets/music/up_sad.m4a",
+      "sha1": "c580671a30b702c0676494f96fc28dbe5b32fca7"
+    }
+  ],
+  "beds": 6,
+  "measured": {
+    "musicUnderVoiceDb": 14.0,
+    "secondsWithoutMusic": 5.7,
+    "bedsUnderVoiceDb": 25.8,
+    "sfx": 74,
+    "sfxPerMinute": 64.8,
+    "sfxKinds": 24,
+    "longestGapSeconds": 3.1,
+    "longestGapAt": 0.7,
+    "sfxBuried": 5,
+    "voiceOverRestMedianDb": 12.2,
+    "voiceOverRestWorstDb": 4.5,
+    "voiceOverRestWorst": [
+      {
+        "db": 4.5,
+        "t": 60.2,
+        "cue": "23",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 5.3,
+        "t": 3.8,
+        "cue": "02",
+        "sounding": [
+          "creak",
+          "place"
+        ]
+      },
+      {
+        "db": 5.6,
+        "t": 9.6,
+        "cue": "04",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 5.9,
+        "t": 67.7,
+        "cue": "26",
+        "sounding": [
+          "chime",
+          "ding"
+        ]
+      },
+      {
+        "db": 6.1,
+        "t": 64.1,
+        "cue": "25",
+        "sounding": [
+          "power_up"
+        ]
+      },
+      {
+        "db": 6.7,
+        "t": 65.0,
+        "cue": "25",
+        "sounding": [
+          "power_up",
+          "rustle"
+        ]
+      }
+    ],
+    "lufs": -14.8,
+    "truePeakDb": -2.2,
+    "limiterMaxDb": 1.6
+  },
+  "failures": []
+}
