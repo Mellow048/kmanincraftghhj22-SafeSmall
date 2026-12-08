@@ -1,0 +1,261 @@
+{
+  "film": "in-this-town-every-lie-grows-a-flower",
+  "music": {
+    "track": "assets/music/InThisTownMusic.aac",
+    "gain": -16,
+    "sections": [
+      {
+        "from": "01",
+        "mood": "town",
+        "track": "assets/music/InThisTownMusic.aac",
+        "gain": 0
+      },
+      {
+        "from": "05",
+        "mood": "curious",
+        "gain": -1.5
+      },
+      {
+        "from": "14",
+        "mood": "sad",
+        "track": "assets/music/in_this_town_sad.m4a",
+        "loop": false,
+        "gain": -1
+      },
+      {
+        "from": "21",
+        "mood": "town",
+        "track": "assets/music/InThisTownMusic.aac",
+        "gain": 0
+      }
+    ]
+  },
+  "beds": [
+    {
+      "from": "01",
+      "to": "09",
+      "bed": "village",
+      "gain": -26
+    },
+    {
+      "from": "11",
+      "to": "12",
+      "bed": "night",
+      "gain": -24
+    },
+    {
+      "from": "13",
+      "to": "20",
+      "bed": "village",
+      "gain": -25
+    },
+    {
+      "from": "21",
+      "to": "24",
+      "bed": "crowd",
+      "gain": -24
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "01",
+      "sfx": "sting"
+    },
+    {
+      "cue": "01",
+      "word": "flower",
+      "sfx": "sparkle",
+      "trim": -4
+    },
+    {
+      "cue": "02",
+      "word": "friend.",
+      "sfx": "pop",
+      "trim": -3
+    },
+    {
+      "cue": "03",
+      "word": "fell",
+      "sfx": "thud"
+    },
+    {
+      "cue": "03",
+      "word": "bread",
+      "sfx": "dig",
+      "repeat": 2,
+      "every": 0.2,
+      "trim": -3
+    },
+    {
+      "cue": "04",
+      "word": "frozen",
+      "sfx": "pop",
+      "trim": -4
+    },
+    {
+      "cue": "05",
+      "word": "laughing",
+      "sfx": "zip",
+      "trim": 2
+    },
+    {
+      "cue": "05",
+      "word": "disappeared",
+      "sfx": "whoosh",
+      "trim": -2
+    },
+    {
+      "cue": "06",
+      "word": "arrived",
+      "sfx": "step_grass",
+      "repeat": 2,
+      "every": 0.25
+    },
+    {
+      "cue": "07",
+      "word": "asked",
+      "sfx": "blip",
+      "trim": -3
+    },
+    {
+      "cue": "08",
+      "word": "panicked",
+      "sfx": "sting",
+      "trim": -2
+    },
+    {
+      "cue": "08",
+      "word": "lied.",
+      "sfx": "pop",
+      "trim": -3
+    },
+    {
+      "cue": "09",
+      "word": "rival,",
+      "sfx": "sparkle",
+      "trim": -2
+    },
+    {
+      "cue": "09",
+      "word": "popped",
+      "sfx": "pop"
+    },
+    {
+      "cue": "10",
+      "word": "believed",
+      "sfx": "chime",
+      "trim": -3
+    },
+    {
+      "cue": "10",
+      "word": "shame.",
+      "sfx": "drop",
+      "trim": -3
+    },
+    {
+      "cue": "11",
+      "word": "alone.",
+      "sfx": "step_stone",
+      "repeat": 3,
+      "every": 0.3,
+      "trim": -3
+    },
+    {
+      "cue": "12",
+      "word": "dark.",
+      "sfx": "rustle",
+      "trim": -3
+    },
+    {
+      "cue": "13",
+      "word": "full",
+      "sfx": "sparkle",
+      "repeat": 2,
+      "every": 0.3,
+      "trim": -4
+    },
+    {
+      "cue": "14",
+      "word": "festival",
+      "sfx": "chime",
+      "trim": -3
+    },
+    {
+      "cue": "14",
+      "word": "cross.",
+      "sfx": "bonk",
+      "trim": -3
+    },
+    {
+      "cue": "15",
+      "word": "pulled",
+      "sfx": "rustle"
+    },
+    {
+      "cue": "15",
+      "word": "back",
+      "sfx": "pop",
+      "trim": -3
+    },
+    {
+      "cue": "16",
+      "word": "hiding",
+      "sfx": "step_grass",
+      "trim": -3
+    },
+    {
+      "cue": "17",
+      "word": "quietly.",
+      "sfx": "plink",
+      "trim": -4
+    },
+    {
+      "cue": "18",
+      "word": "truth",
+      "sfx": "chime",
+      "trim": -4
+    },
+    {
+      "cue": "19",
+      "word": "accident.",
+      "sfx": "blip",
+      "trim": -4
+    },
+    {
+      "cue": "20",
+      "word": "both.",
+      "sfx": "sparkle",
+      "trim": -3
+    },
+    {
+      "cue": "21",
+      "word": "except",
+      "sfx": "ding",
+      "trim": -5
+    },
+    {
+      "cue": "22",
+      "word": "flower.",
+      "sfx": "chime",
+      "trim": -3
+    },
+    {
+      "cue": "22",
+      "word": "festival,",
+      "sfx": "cheer",
+      "trim": -4
+    },
+    {
+      "cue": "23",
+      "word": "finally",
+      "sfx": "sparkle",
+      "trim": -4
+    },
+    {
+      "cue": "24",
+      "word": "square.",
+      "sfx": "chime",
+      "trim": -4
+    }
+  ]
+}
