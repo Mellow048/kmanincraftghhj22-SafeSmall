@@ -40,13 +40,13 @@ def build_autokey(proj_dir: Path) -> None:
     D, N = "town-dusk", "town-night"
 
     # 01 HOOK: lantern line at dusk, kid's lantern dark at the end of the row.
-    sb.add_shot("01", set_name=D, subject="kid", shot="wide", azimuth=-18, azimuth_to=-10,
+    sb.add_shot("01", set_name=D, subject="kid", shot="wide", azimuth=-24, azimuth_to=-14, fov=66, fov_to=62, headroom=0.36,
         card="Hook=lit lantern row, kid's dark at the end | Size=wide | Continuity=golem west lighting eastward",
         figs={
             "kid": {"at": [-3.0, 0.0, 4.5], "facing": -80, "look": "cam"},
             "vkid1": {"at": [-4.5, 0.0, 4.3], "facing": -85, "look": "golem"},
             "vkid2": {"at": [-6.0, 0.0, 4.3], "facing": -85, "look": "golem"},
-            "golem": {"walk": {"via": [[-7.5, 0.0, 4.2], [-5.2, 0.0, 4.3]], "frames": [0, 44]}, "facing": -90, "look": "kid"},
+            "golem": {"walk": {"via": [[-5.4, 0.0, 4.2], [-5.2, 0.0, 4.3]], "frames": [0, 44]}, "facing": -90, "look": "kid"},
         },
         acts={
             "kid": [{"kind": "headDrop", "f": 30, "len": 28}, {"kind": "expr", "f": 4, "expr": "sad"}],
@@ -83,14 +83,15 @@ def build_autokey(proj_dir: Path) -> None:
                {"id": "lantv1", "item": "lantern", "heldBy": "vkid1"}],
         raw={"held": {"vkid2": [{"f": 10, "item": "lantv2"}], "vkid1": [{"f": 30, "item": "lantv1"}]},
              "glints": [{"actor": "vkid2", "f": 10, "kind": "joy"}, {"actor": "vkid1", "f": 30, "kind": "joy"}]},
-        compose={"see": [{"id": "golem", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "golem", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": "golem", "start": 0, "end": 1, "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}, {"shot": "wide", "move": "track", "subject": "golem", "start": 1, "end": "end", "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 04 Villager kids lit first, one by one (vkid close).
-    sb.add_shot("04", set_name=D, subject="vkid1", shot="medium", azimuth=16, azimuth_to=10,
+    sb.add_shot("04", set_name=D, subject="vkid1", shot="wide", fov=58, fov_to=54,
         card="Purpose=villager kids lit first | Size=medium | Continuity=vkid1 west of kid, golem behind",
         figs={
             "vkid1": {"at": [-4.5, 0.0, 4.3], "facing": 85, "look": "golem"},
-            "golem": {"at": [-5.6, 0.0, 4.3], "facing": -75, "look": "vkid1"},
+            "golem": {"at": [-5.6, 0.0, 2.8], "facing": -75, "look": "vkid1"},
             "kid": {"at": [-3.0, 0.0, 4.5], "facing": 70, "look": "vkid1"},
         },
         acts={
@@ -100,10 +101,11 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "lantg", "item": "lantern", "heldBy": "golem"}, {"id": "lantv1", "item": "lantern", "heldBy": "vkid1"}],
         raw={"glints": [{"actor": "vkid1", "f": "@by", "kind": "joy"}]},
-        compose={"see": [{"id": "vkid1", "f": [4, "end"]}], "open": False})
+        compose={"see": [{"id": "vkid1", "f": [4, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-4.8, 0.7, 3.8], "facing": 0, "h": 2.7, "min_d": 9.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 05 Golem stops at the kid, sees the crack.
-    sb.add_shot("05", set_name=D, subject="kid", shot="two_shot", azimuth=-12, azimuth_to=-6,
+    sb.add_shot("05", set_name=D, subject={"at": [-3.6, 0.7, 4.4], "facing": 0, "h": 2.7, "min_d": 8.5}, shot="two_shot",
         card="Purpose=golem stops, sees the crack | Size=two-shot | Continuity=golem west towering, kid east small",
         figs={
             "golem": {"at": [-4.2, 0.0, 4.3], "facing": -70, "look": "kid"},
@@ -114,7 +116,8 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": [{"kind": "expr", "f": "@me", "expr": "worried"}],
         },
         props=[{"id": "lantkid", "item": "lantern", "heldBy": "kid"}, {"id": "lantg", "item": "lantern", "heldBy": "golem"}],
-        compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "golem", "f": [4, "end"]}], "open": False})
+        compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "golem", "f": [4, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-3.6, 0.7, 4.4], "facing": 0, "h": 2.7, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 06 Golem shakes his head and walks away.
     sb.add_shot("06", set_name=D, subject="golem", shot="medium", azimuth=18, azimuth_to=12,
@@ -149,31 +152,32 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("08", set_name=D, subject="kid", shot="face_closeup",
         card="Purpose=brief light, then wind kills it | Size=face close-up | Continuity=solo kid, lantern raised",
         figs={"kid": {"at": [-3.0, 0.0, 4.5], "facing": 0, "look": "cam"}},
-        acts={"kid": [{"kind": "expr", "f": "@lit", "expr": "excited"}, {"kind": "expr", "f": "@killed", "expr": "sad"}, {"kind": "headDrop", "f": "@killed", "len": 26}]},
+        acts={"kid": [{"kind": "reach", "f": "@second", "target": [-3.0, 1.2, 5.0], "len": 26}, {"kind": "expr", "f": "@lit", "expr": "excited"}, {"kind": "expr", "f": "@killed", "expr": "sad"}, {"kind": "headDrop", "f": "@killed", "len": 26}]},
         props=[{"id": "lantkid", "item": "lantern", "heldBy": "kid"}],
         raw={"glints": [{"actor": "kid", "f": "@lit", "kind": "joy"}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 09 Kid begs the baker for clay at the stall.
-    sb.add_shot("09", set_name=D, subject="two:kid,baker", shot="two_shot", azimuth=-10, azimuth_to=-4,
+    sb.add_shot("09", set_name=D, subject="two:kid,baker", shot="two_shot", elevation=14, elevation_to=12,
         card="Purpose=begging the baker for clay | Size=two-shot depth | Continuity=baker behind stall north, kid south facing him",
         figs={
-            "baker": {"at": [-11.5, 0.0, 0.8], "facing": 0, "look": "kid"},
-            "kid": {"at": [-11.5, 0.0, 3.2], "facing": 180, "look": "baker"},
+            "baker": {"at": [-8.6, 0.0, 1.6], "facing": 0, "look": "kid"},
+            "kid": {"at": [-11.5, 0.0, 3.2], "facing": -135, "look": "baker"},
         },
         acts={
             "kid": [{"kind": "present", "f": "@clay", "len": 30}, {"kind": "expr", "f": "@begged", "expr": "worried"}],
             "baker": [{"kind": "expr", "f": 8, "expr": "worried"}],
         },
         props=[{"id": "lantkid", "item": "lantern", "heldBy": "kid"}],
-        compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "baker", "f": [4, "end"]}], "open": False})
+        compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "baker", "f": [4, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": {"at": [-10.2, 0.7, 2.4], "facing": 0, "h": 2.0, "min_d": 9.0}, "start": 0, "end": 1, "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}, {"shot": "wide", "move": "hold", "subject": {"at": [-10.2, 0.7, 2.4], "facing": 0, "h": 2.0, "min_d": 9.0}, "start": 1, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 10 Baker shakes his head: no clay holds that crack.
-    sb.add_shot("10", set_name=D, subject="baker", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("10", set_name=D, subject="baker", shot="medium", azimuth=-14, azimuth_to=-8, elevation=14, elevation_to=12,
         card="Purpose=baker refuses kindly | Size=medium | Continuity=baker behind counter, kid foreground back",
         figs={
-            "baker": {"at": [-11.5, 0.0, 0.8], "facing": 0, "look": "kid"},
-            "kid": {"at": [-11.5, 0.0, 3.2], "facing": 180, "look": "baker"},
+            "baker": {"at": [-8.6, 0.0, 1.6], "facing": 0, "look": "kid"},
+            "kid": {"at": [-11.5, 0.0, 3.2], "facing": -135, "look": "baker"},
         },
         acts={
             "baker": [{"kind": "headShake", "f": "@shook", "len": 30}],
@@ -183,10 +187,10 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "baker", "f": [4, "end"]}], "open": False})
 
     # 11 Kid asks the cleric for a new wick.
-    sb.add_shot("11", set_name=D, subject="two:kid,cleric", shot="two_shot", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("11", set_name=D, cut=True, subject="two:kid,cleric", shot="two_shot", azimuth=-30, azimuth_to=-20,
         card="Purpose=asking the cleric for a wick | Size=two-shot | Continuity=cleric cottage front east lane",
         figs={
-            "kid": {"walk": {"via": [[8.0, 0.0, 4.3], [11.0, 0.0, 4.2]], "frames": [0, 36]}, "facing": -90, "look": "cleric"},
+            "kid": {"walk": {"via": [[10.3, 0.0, 4.3], [11.0, 0.0, 4.2]], "frames": [0, 36]}, "facing": -90, "look": "cleric"},
             "cleric": {"at": [12.5, 0.0, 3.0], "facing": 115, "look": "kid"},
         },
         acts={
@@ -211,25 +215,26 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "cleric", "f": [4, "end"]}], "open": False})
 
     # 13 Kid walks home dark behind the glowing kids.
-    sb.add_shot("13", set_name=D, subject="kid", shot="follow_rear", azimuth=162, azimuth_to=172,
+    sb.add_shot("13", set_name=D, subject="kid", shot="follow_rear", azimuth=168, azimuth_to=176,
         card="Purpose=dark walk home behind glowing kids | Size=wide follow-rear | Continuity=lit kids ahead east, kid dark behind",
         figs={
             "kid": {"walk": {"via": [[2.0, 0.0, 4.5], [10.0, 0.0, 4.4]], "frames": [0, 58]}, "facing": -90},
-            "vkid1": {"walk": {"via": [[5.0, 0.0, 4.3], [13.0, 0.0, 4.3]], "frames": [0, 58]}, "facing": -90, "look": "cam"},
-            "vkid2": {"walk": {"via": [[6.5, 0.0, 4.3], [14.0, 0.0, 4.3]], "frames": [0, 58]}, "facing": -90, "look": "cam"},
+            "vkid1": {"walk": {"via": [[5.0, 0.0, 4.3], [13.0, 0.0, 4.3]], "frames": [0, 58]}, "facing": -90},
+            "vkid2": {"walk": {"via": [[6.5, 0.0, 4.3], [14.0, 0.0, 4.3]], "frames": [0, 58]}, "facing": -90},
         },
         acts={"kid": [{"kind": "headDrop", "f": "@dark", "len": 34}]},
         props=[{"id": "lantkid", "item": "lantern", "heldBy": "kid"},
                {"id": "lantv1", "item": "lantern", "heldBy": "vkid1"},
                {"id": "lantv2", "item": "lantern", "heldBy": "vkid2"}],
         raw={"glints": [{"actor": "vkid1", "f": 6, "kind": "joy"}, {"actor": "vkid2", "f": 10, "kind": "joy"}]},
-        compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "follow_rear", "move": "cut", "subject": "kid", "start": 0, "end": 1, "azimuth": 168, "azimuthTo": 176}, {"shot": "follow_rear", "move": "track", "subject": "kid", "start": 1, "end": "end", "azimuth": 168, "azimuthTo": 176}]})
 
     # 14 Then the golem came back for him.
     sb.add_shot("14", set_name=D, subject="golem", shot="wide", azimuth=-16, azimuth_to=-10,
         card="Purpose=golem returns down the lane | Size=wide | Continuity=golem west walking east to the kid",
         figs={
-            "golem": {"walk": {"via": [[-2.0, 0.0, 4.2], [5.2, 0.0, 4.3]], "frames": [0, 46]}, "facing": -90, "look": "kid"},
+            "golem": {"walk": {"via": [[2.0, 0.0, 4.2], [5.2, 0.0, 4.3]], "frames": [0, 46]}, "facing": -90, "look": "kid"},
             "kid": {"walk": {"via": [[10.0, 0.0, 4.4], [11.0, 0.0, 4.3]], "frames": [0, 46]}, "facing": -90, "look": "golem"},
         },
         acts={
@@ -238,7 +243,8 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "lantkid", "item": "lantern", "heldBy": "kid"}, {"id": "lantg", "item": "lantern", "heldBy": "golem"},
                {"id": "clay", "item": "clay_ball", "heldBy": "golem"}],
-        compose={"see": [{"id": "golem", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "golem", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": "golem", "start": 0, "end": 1, "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}, {"shot": "wide", "move": "track", "subject": "golem", "start": 1, "end": "end", "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 15 Golem presses clay into the crack.
     sb.add_shot("15", set_name=D, subject="two:golem,kid", shot="medium", azimuth=-14, azimuth_to=-8,
@@ -260,8 +266,8 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=lit at last, walking home glowing | Size=wide tracking | Continuity=kid centre, lit kids around",
         figs={
             "kid": {"walk": {"via": [[11.0, 0.0, 4.3], [16.0, 0.0, 4.3]], "frames": [0, 52]}, "facing": -90, "look": "cam"},
-            "vkid1": {"walk": {"via": [[13.5, 0.0, 4.3], [18.0, 0.0, 4.3]], "frames": [0, 52]}, "facing": -90, "look": "cam"},
-            "vkid2": {"walk": {"via": [[15.0, 0.0, 4.3], [19.5, 0.0, 4.3]], "frames": [0, 52]}, "facing": -90, "look": "cam"},
+            "vkid1": {"walk": {"via": [[13.5, 0.0, 3.4], [14.6, 0.0, 3.4]], "frames": [0, 52]}, "facing": -90, "look": "cam"},
+            "vkid2": {"walk": {"via": [[12.5, 0.0, 3.4], [13.4, 0.0, 3.4]], "frames": [0, 52]}, "facing": -90, "look": "cam"},
         },
         acts={
             "kid": [{"kind": "expr", "f": "@lit", "expr": "happy_tears"}, {"kind": "bounce", "f": "@glowing", "n": 2, "every": 13, "hop": 0.22}],
@@ -271,24 +277,26 @@ def build_autokey(proj_dir: Path) -> None:
                {"id": "lantv1", "item": "lantern", "heldBy": "vkid1"},
                {"id": "lantv2", "item": "lantern", "heldBy": "vkid2"}],
         raw={"glints": [{"actor": "kid", "f": "@glowing", "kind": "joy"}, {"actor": "vkid1", "f": "@glowing", "kind": "joy"}]},
-        compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 17 Night: bell, zombies pour through the gate. (CUT to town-night)
-    sb.add_shot("17", set_name=N, cut=True, subject="golem", shot="wide", azimuth=-18, azimuth_to=-12,
+    sb.add_shot("17", set_name=N, subject="golem", shot="wide", azimuth=-18, azimuth_to=-12,
         card="Purpose=bell tolls, zombies pour through gate | Size=wide | Continuity=golem enters gate from west",
         figs={
-            "golem": {"walk": {"via": [[2.0, 0.0, 3.5], [8.0, 0.0, 3.6]], "frames": [0, 46]}, "facing": -90, "look": "z1"},
+            "golem": {"walk": {"via": [[2.0, 0.0, 4.6], [8.0, 0.0, 4.6]], "frames": [0, 46]}, "facing": -90, "look": "z1"},
             "z1": {"walk": {"via": [[14.0, 0.0, 3.4], [9.5, 0.0, 3.5]], "frames": [12, 52]}, "facing": 90, "look": "golem"},
-            "z2": {"walk": {"via": [[15.0, 0.0, 4.4], [10.5, 0.0, 4.3]], "frames": [18, 56]}, "facing": 90, "look": "golem"},
+            "z2": {"walk": {"via": [[15.0, 0.0, 4.4], [12.5, 0.0, 4.3]], "frames": [18, 56]}, "facing": 90, "look": "golem"},
         },
         acts={"golem": [{"kind": "expr", "f": "@bell", "expr": "angry"}]},
-        compose={"see": [{"id": "golem", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "golem", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": "golem", "start": 0, "end": 1, "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}, {"shot": "wide", "move": "track", "subject": "golem", "start": 1, "end": "end", "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 18 Golem charges in, swinging both arms.
     sb.add_shot("18", set_name=N, subject="golem-low", shot="medium", azimuth=-16, azimuth_to=-10,
         card="Purpose=golem fighting at the gate | Size=medium | Continuity=golem-low at gate gap, zombies airborne east",
         figs={
-            "golem-low": {"at": [8.0, 0.0, 3.6], "facing": -90, "look": "z1"},
+            "golem-low": {"at": [8.0, 0.0, 4.6], "facing": -90, "look": "z1"},
             "z1": {"keys": [
                 {"f": 0, "at": [10.0, 0.0, 3.5], "facing": 90},
                 {"f": "@swinging", "at": [9.4, 0.0, 3.5], "facing": 90},
@@ -314,7 +322,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("19", set_name=N, subject="two:kid,vkid1", shot="two_shot", azimuth=-14, azimuth_to=-8,
         card="Purpose=lost kids found in the dark woods | Size=two-shot | Continuity=kid arrives west, kids huddled east",
         figs={
-            "kid": {"walk": {"via": [[10.0, 0.0, 4.4], [15.2, 0.0, 4.2]], "frames": [0, 44]}, "facing": -90, "look": "vkid1"},
+            "kid": {"walk": {"via": [[13.5, 0.0, 4.3], [15.2, 0.0, 4.2]], "frames": [0, 44]}, "facing": -90, "look": "vkid1"},
             "vkid1": {"at": [16.8, 0.0, 4.0], "facing": 100, "look": "kid"},
             "vkid2": {"at": [17.6, 0.0, 4.4], "facing": 85, "look": "kid"},
         },
@@ -325,7 +333,8 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "lantkid", "item": "lantern", "heldBy": "kid"}],
         raw={"glints": [{"actor": "kid", "f": "@found", "kind": "joy"}]},
-        compose={"see": [{"id": "kid", "f": [6, "end"]}, {"id": "vkid1", "f": [10, "end"]}], "open": False})
+        compose={"see": [{"id": "kid", "f": [6, "end"]}, {"id": "vkid1", "f": [10, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": {"at": [16.5, 0.7, 4.1], "facing": 0, "h": 2.0, "min_d": 9.5}, "start": 0, "end": 1, "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}, {"shot": "wide", "move": "hold", "subject": {"at": [16.5, 0.7, 4.1], "facing": 0, "h": 2.0, "min_d": 9.5}, "start": 1, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 20 He gives them his lit lantern and takes their hands.
     sb.add_shot("20", set_name=N, subject="kid", shot="medium", azimuth=-16, azimuth_to=-10,
@@ -367,7 +376,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("22", set_name=N, cut=True, subject="golem-med", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=golem alone at the gate, cracking | Size=medium | Continuity=gate gap west, zombies east airborne",
         figs={
-            "golem-med": {"at": [8.0, 0.0, 3.6], "facing": -90, "look": "z1"},
+            "golem-med": {"at": [8.0, 0.0, 4.6], "facing": -90, "look": "z1"},
             "z1": {"keys": [
                 {"f": 0, "at": [10.2, 0.0, 3.5], "facing": 90},
                 {"f": "@alone", "at": [9.6, 0.0, 3.5], "facing": 90},
@@ -398,7 +407,8 @@ def build_autokey(proj_dir: Path) -> None:
             "vkid2": [{"kind": "point", "f": "@hid", "target": spots["hut_door"], "len": 22}],
         },
         props=[{"id": "lantv1", "item": "lantern", "heldBy": "vkid1"}],
-        compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": "two:kid,vkid1", "start": 0, "end": 1, "azimuth": -14, "azimuthTo": -8, "fov": 54, "fovTo": 50}, {"shot": "wide", "subject": "two:kid,vkid1", "start": 1, "end": "end", "azimuth": -14, "azimuthTo": -8, "fov": 54, "fovTo": 50}]})
 
     # 24 Heavy footsteps; he closes his eyes in the dark.
     sb.add_shot("24", set_name=N, subject="kid", shot="face_closeup",
@@ -463,43 +473,45 @@ def build_autokey(proj_dir: Path) -> None:
             "vkid2": {"at": [6.5, 0.0, 4.3], "facing": -85, "look": "kid"},
         },
         acts={
-            "kid": [{"kind": "reach", "f": "@every", "target": [4.5, 1.0, 4.2], "len": 28}, {"kind": "expr", "f": "@lit", "expr": "happy"}],
-            "vkid1": [{"kind": "bounce", "f": "@lit", "n": 2, "every": 12, "hop": 0.24}],
+            "kid": [{"kind": "reach", "f": 8, "target": [4.5, 1.0, 4.2], "len": 28}, {"kind": "expr", "f": "@lit", "expr": "happy"}],
+            "vkid1": [{"kind": "bounce", "f": 8, "n": 2, "every": 12, "hop": 0.24}],
             "vkid2": [{"kind": "bounce", "f": 44, "n": 2, "every": 12, "hop": 0.24}],
         },
         props=[{"id": "lantkid2", "item": "lantern", "heldBy": "kid"},
                {"id": "lantv1", "item": "lantern", "heldBy": "vkid1"},
                {"id": "lantv2", "item": "lantern", "heldBy": "vkid2"}],
-        raw={"held": {"vkid1": [{"f": 0, "item": None}, {"f": "@lit", "item": "lantv1"}],
+        raw={"held": {"vkid1": [{"f": 0, "item": None}, {"f": 8, "item": "lantv1"}],
                       "vkid2": [{"f": 0, "item": None}, {"f": 44, "item": "lantv2"}]},
-             "glints": [{"actor": "vkid1", "f": "@lit", "kind": "joy"}, {"actor": "vkid2", "f": 44, "kind": "joy"}]},
-        compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
+             "glints": [{"actor": "vkid1", "f": 8, "kind": "joy"}, {"actor": "vkid2", "f": 44, "kind": "joy"}]},
+        compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 29 Baker smiles as the kid lights his lantern at the stall.
-    sb.add_shot("29", set_name=D, subject="two:kid,baker", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("29", set_name=D, subject="two:kid,baker", shot="medium", azimuth=-14, azimuth_to=-8, elevation=14, elevation_to=12,
         card="Purpose=baker smiles, his lantern lit by the kid | Size=medium | Continuity=stall west end of lane",
         figs={
-            "kid": {"walk": {"via": [[-6.0, 0.0, 4.2], [-11.5, 0.0, 3.4]], "frames": [0, 40]}, "facing": 130, "look": "baker"},
-            "baker": {"at": [-11.5, 0.0, 0.8], "facing": 0, "look": "kid"},
+            "kid": {"walk": {"via": [[-6.0, 0.0, 4.2], [-11.0, 0.0, 3.0]], "frames": [0, 40]}, "facing": -135, "look": "baker"},
+            "baker": {"at": [-8.6, 0.0, 1.6], "facing": 0, "look": "kid"},
         },
         acts={
-            "kid": [{"kind": "reach", "f": "@smiled", "target": [-11.5, 0.9, 1.2], "len": 28}],
+            "kid": [{"kind": "reach", "f": "@smiled", "target": [-8.6, 0.9, 1.8], "len": 28}],
             "baker": [{"kind": "expr", "f": "@smiled", "expr": "happy"}, {"kind": "nod", "f": "@smiled", "len": 20}],
         },
         props=[{"id": "lantkid2", "item": "lantern", "heldBy": "kid"}, {"id": "lantb", "item": "lantern", "heldBy": "baker"}],
         raw={"held": {"baker": [{"f": 0, "item": None}, {"f": "@smiled", "item": "lantb"}]},
              "glints": [{"actor": "baker", "f": "@smiled", "kind": "joy"}]},
-        compose={"see": [{"id": "kid", "f": [6, "end"]}, {"id": "baker", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "kid", "f": [6, "end"]}, {"id": "baker", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": {"at": [-10.2, 0.7, 2.4], "facing": 0, "h": 2.0, "min_d": 9.0}, "start": 0, "end": 1, "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}, {"shot": "wide", "move": "hold", "subject": {"at": [-10.2, 0.7, 2.4], "facing": 0, "h": 2.0, "min_d": 9.0}, "start": 1, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 30 Parade home at last, every lantern lit; loop line, fade on "home".
     sb.add_shot("30", set_name=D, subject={"at": [2.0, 0.7, 4.2], "facing": 0, "h": 2.2, "min_d": 10.0}, shot="wide",
         card="Purpose=parade of lit lanterns, loop line turns true | Size=held wide | Continuity=kid front centre, cleric at cottage east edge",
         figs={
-            "kid": {"walk": {"via": [[-2.0, 0.0, 4.3], [6.0, 0.0, 4.2]], "frames": [0, 55]}, "facing": -90, "look": "cam"},
-            "vkid1": {"walk": {"via": [[-1.0, 0.0, 4.3], [7.0, 0.0, 4.3]], "frames": [0, 55]}, "facing": -90, "look": "cam"},
-            "vkid2": {"walk": {"via": [[0.0, 0.0, 4.3], [8.0, 0.0, 4.3]], "frames": [0, 55]}, "facing": -90, "look": "cam"},
-            "golem": {"walk": {"via": [[-4.5, 0.0, 4.0], [3.5, 0.0, 4.0]], "frames": [0, 55]}, "facing": -90, "look": "kid"},
-            "cleric": {"at": [12.0, 0.0, 3.0], "facing": 115, "look": "kid"},
+            "kid": {"walk": {"via": [[-2.0, 0.0, 4.3], [4.5, 0.0, 4.2]], "frames": [0, 55]}, "facing": -90, "look": "cam"},
+            "vkid1": {"walk": {"via": [[-1.0, 0.0, 4.3], [3.8, 0.0, 4.3]], "frames": [0, 55]}, "facing": -90, "look": "cam"},
+            "vkid2": {"walk": {"via": [[0.0, 0.0, 4.3], [5.0, 0.0, 4.3]], "frames": [0, 55]}, "facing": -90, "look": "cam"},
+            "golem": {"walk": {"via": [[-1.5, 0.0, 4.0], [3.5, 0.0, 4.0]], "frames": [0, 55]}, "facing": -90, "look": "kid"},
+            "cleric": {"at": [5.5, 0.0, 3.0], "facing": 115, "look": "kid"},
         },
         acts={
             "kid": [{"kind": "armsUp", "f": "@too", "len": 34}, {"kind": "expr", "f": "@lit", "expr": "happy_tears", "len": 70}],
@@ -511,7 +523,7 @@ def build_autokey(proj_dir: Path) -> None:
                {"id": "lantv1", "item": "lantern", "heldBy": "vkid1"},
                {"id": "lantv2", "item": "lantern", "heldBy": "vkid2"},
                {"id": "lantg", "item": "lantern", "heldBy": "golem"}],
-        raw={"glints": [{"actor": "kid", "f": "@lantern", "kind": "joy"}, {"actor": "vkid1", "f": 16, "kind": "joy"}, {"actor": "vkid2", "f": 26, "kind": "joy"}],
+        raw={"glints": [{"actor": "kid", "f": "@lantern", "kind": "joy"}, {"actor": "vkid1", "f": 8, "kind": "joy"}, {"actor": "vkid2", "f": 26, "kind": "joy"}],
              "fadeBlack": [[0, 0.0], ["@home + 24", 0.0], ["end", 1.0]]},
         cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [2.0, 0.7, 4.2], "facing": 0, "h": 2.2, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
