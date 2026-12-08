@@ -1,0 +1,8744 @@
+{
+ "continuous": true,
+ "maxCuts": 3,
+ "shader": "default",
+ "cameraStyle": "in-this-town",
+ "captions": {
+  "style": "mc-pixel",
+  "y": 0.715,
+  "size": 1.05,
+  "letterCase": "upper",
+  "motion": "on-beat"
+ },
+ "cast": {
+  "kid": {
+   "mob": "creeper",
+   "baby": true,
+   "h": 0.9
+  },
+  "mum": {
+   "mob": "creeper",
+   "h": 1.9
+  },
+  "elder": {
+   "mob": "creeper",
+   "h": 2.2
+  },
+  "adult1": {
+   "mob": "creeper",
+   "h": 1.9
+  },
+  "adult2": {
+   "mob": "creeper",
+   "h": 1.9
+  },
+  "adult3": {
+   "mob": "creeper",
+   "h": 2.1
+  },
+  "playerkid": {
+   "mob": "player",
+   "skin": "wide/itt_red",
+   "h": 1.35
+  }
+ },
+ "shots": {
+  "01": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -10.0,
+      0.0,
+      4.5
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -18,
+    "azimuthTo": -10,
+    "fov": 60,
+    "fovTo": 56
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -10.0,
+        0.0,
+        4.5
+       ],
+       [
+        -4.0,
+        0.0,
+        4.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1154
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "mum": {
+     "at": [
+      3.0,
+      0.0,
+      2.2
+     ],
+     "facing": 100,
+     "look": "kid"
+    },
+    "elder": {
+     "at": [
+      -1.0,
+      0.0,
+      3.4
+     ],
+     "facing": 120,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "powder",
+     "item": "barrel",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "wave",
+      "f": 12,
+      "side": "r",
+      "len": 24
+     },
+     {
+      "kind": "expr",
+      "f": 4,
+      "expr": "happy"
+     }
+    ],
+    "mum": [
+     {
+      "kind": "wave",
+      "f": 20,
+      "side": "r",
+      "len": 26
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "02": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -4.0,
+      0.0,
+      4.4
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "fov": 62,
+    "fovTo": 58,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -4.0,
+        0.0,
+        4.4
+       ],
+       [
+        2.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.12
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "adult1": {
+     "at": [
+      -6.0,
+      0.0,
+      2.4
+     ],
+     "facing": -60,
+     "look": "kid"
+    },
+    "adult2": {
+     "at": [
+      5.0,
+      0.0,
+      2.4
+     ],
+     "facing": 120,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "powder",
+     "item": "barrel",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "bounce",
+      "f": 14,
+      "n": 2,
+      "every": 13,
+      "hop": 0.15
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18",
+     "exit:adult1@0-18",
+     "exit:adult2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "03": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": 16,
+    "azimuthTo": 10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        2.0,
+        0.0,
+        4.3
+       ],
+       [
+        -8.0,
+        0.0,
+        4.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1852
+     },
+     "facing": 90,
+     "look": "cam"
+    },
+    "adult1": {
+     "at": [
+      -11.0,
+      0.0,
+      2.6
+     ],
+     "facing": 55,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "powder",
+     "item": "barrel",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": 30,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18",
+     "exit:adult1@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "04": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": 14,
+    "azimuthTo": 10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "powder",
+     "item": "barrel",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@meow",
+      "expr": "shock"
+     },
+     {
+      "kind": "headShake",
+      "f": "@outside",
+      "len": 20
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "05": {
+   "set": "cave",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": 70,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "powder",
+     "item": "barrel",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@meow",
+      "expr": "worried"
+     },
+     {
+      "kind": "headShake",
+      "f": "@meow",
+      "len": 16
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "06": {
+   "set": "mouth",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      6.0,
+      0.0,
+      4.2
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": 16,
+    "azimuthTo": 10,
+    "fov": 58,
+    "fovTo": 54
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        6.0,
+        0.0,
+        4.2
+       ],
+       [
+        -2.5,
+        0.0,
+        3.9
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1772
+     },
+     "facing": 90,
+     "look": "cam"
+    },
+    "mum": {
+     "at": [
+      8.0,
+      0.0,
+      3.0
+     ],
+     "facing": 100,
+     "look": "kid"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@curious",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "07": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.2,
+      0.0,
+      3.9
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@rain",
+      "len": 26
+     },
+     {
+      "kind": "expr",
+      "f": 6,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "08": {
+   "set": "mouth",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -12,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.2,
+      0.0,
+      3.9
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@wet",
+      "target": [
+       -1.0,
+       0.5,
+       3.0
+      ],
+      "len": 30
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "09": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -3.2,
+        0.0,
+        3.9
+       ],
+       [
+        -1.6,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0485
+     },
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@scare",
+      "expr": "worried"
+     },
+     {
+      "kind": "headShake",
+      "f": "@shaking",
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "10": {
+   "set": "mouth",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -1.6,
+        0.0,
+        4.3
+       ],
+       [
+        0.5,
+        0.0,
+        4.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0657
+     },
+     "facing": -90,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@inside",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "11": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": 14,
+    "azimuthTo": 10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        0.5,
+        0.0,
+        4.4
+       ],
+       [
+        -2.2,
+        0.0,
+        4.0
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0803
+     },
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@help",
+      "target": [
+       -1.0,
+       0.5,
+       3.0
+      ],
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "12": {
+   "set": "mouth",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -2.2,
+      0.0,
+      4.0
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@close",
+      "target": [
+       -1.0,
+       0.5,
+       3.0
+      ],
+      "len": 36
+     },
+     {
+      "kind": "headShake",
+      "f": "@scared",
+      "len": 22
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "13": {
+   "set": "mouth",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -2.2,
+      0.0,
+      4.0
+     ],
+     "facing": 0,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@idea",
+      "expr": "excited"
+     },
+     {
+      "kind": "badge",
+      "f": "@idea",
+      "len": 26,
+      "badge": "!"
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "14": {
+   "set": "mouth",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -2.2,
+      0.0,
+      4.0
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": 16,
+    "azimuthTo": 10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -2.2,
+        0.0,
+        4.0
+       ],
+       [
+        7.0,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.2422
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": 6,
+      "expr": "excited"
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "15": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -8.0,
+        0.0,
+        4.4
+       ],
+       [
+        -12.5,
+        0.0,
+        3.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1213
+     },
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "at": [
+      -12.5,
+      0.0,
+      2.6
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@box",
+      "target": [
+       -12.5,
+       0.8,
+       2.6
+      ],
+      "len": 26
+     },
+     {
+      "kind": "expr",
+      "f": "@found",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "16": {
+   "set": "mouth",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      7.0,
+      0.0,
+      4.2
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        7.0,
+        0.0,
+        4.2
+       ],
+       [
+        -2.8,
+        0.0,
+        3.9
+       ]
+      ],
+      "start": 0,
+      "speed": 0.2451
+     },
+     "facing": 90,
+     "look": "cam",
+     "gait": "run"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "excited"
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "17": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      3.9
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "at": [
+      -2.0,
+      0.0,
+      3.3
+     ],
+     "facing": 90
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "place",
+      "f": "@side",
+      "target": [
+       -2.0,
+       0.4,
+       3.3
+      ],
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -1,
+       0,
+       3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "18": {
+   "set": "mouth",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      3.9
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "at": [
+      -2.0,
+      0.0,
+      3.3
+     ],
+     "facing": 90
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@walked",
+      "expr": "happy"
+     },
+     {
+      "kind": "bounce",
+      "f": "@love",
+      "n": 2,
+      "every": 12,
+      "hop": 0.18
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -2.0,
+       0,
+       3.3
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "19": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      3.9
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@shut",
+      "target": [
+       -2.0,
+       0.9,
+       3.3
+      ],
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": "@shut",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "storm": {
+     "keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "end",
+       0.9
+      ]
+     ]
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "20": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -16.0,
+      0.0,
+      4.3
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "fov": 58,
+    "fovTo": 54
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -16.0,
+        0.0,
+        4.3
+       ],
+       [
+        -9.0,
+        0.0,
+        4.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1458
+     },
+     "facing": -90,
+     "look": "cam"
+    }
+   },
+   "cut": true,
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "worried"
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "21": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": -85,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@meow",
+      "expr": "shock"
+     },
+     {
+      "kind": "headShake",
+      "f": "@faint",
+      "len": 20
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "22": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      2.0,
+      0.0,
+      3.4
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": 16,
+    "azimuthTo": 10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "elder",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": 16,
+      "azimuthTo": 10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "walk": {
+      "via": [
+       [
+        2.0,
+        0.0,
+        3.4
+       ],
+       [
+        -4.0,
+        0.0,
+        3.6
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1501
+     },
+     "facing": 90,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@turned",
+      "expr": "worried"
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@saw",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:elder@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "23": {
+   "set": "cave",
+   "cam": {
+    "shot": "two_shot",
+    "subject": {
+     "at": [
+      -6.0,
+      0.0,
+      4.0
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        -6.0,
+        0.7,
+        4.0
+       ],
+       "facing": 0,
+       "h": 2.2,
+       "min_d": 9.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      -4.0,
+      0.0,
+      3.6
+     ],
+     "facing": 85,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "elder": [
+     {
+      "kind": "point",
+      "f": "@box",
+      "target": [
+       -8.0,
+       1.0,
+       4.4
+      ],
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:elder@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "24": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": -80,
+     "look": "elder"
+    },
+    "elder": {
+     "at": [
+      -4.0,
+      0.0,
+      3.6
+     ],
+     "facing": 85,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "present",
+      "f": "@gunpowder",
+      "len": 30
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18",
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "25": {
+   "set": "cave",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": 14,
+    "azimuthTo": 10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      -4.0,
+      0.0,
+      3.6
+     ],
+     "facing": 85,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "elder": [
+     {
+      "kind": "headShake",
+      "f": "@meow",
+      "len": 26
+     },
+     {
+      "kind": "point",
+      "f": 10,
+      "target": [
+       -8.0,
+       1.0,
+       4.4
+      ],
+      "len": 22
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-end",
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "26": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": -80,
+     "look": "elder"
+    },
+    "elder": {
+     "at": [
+      -4.0,
+      0.0,
+      3.6
+     ],
+     "facing": 85,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@holes",
+      "target": [
+       -7.6,
+       1.0,
+       4.4
+      ],
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18",
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "27": {
+   "set": "cave",
+   "cam": {
+    "shot": "two_shot",
+    "subject": {
+     "at": [
+      -6.0,
+      0.0,
+      4.0
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        -6.0,
+        0.7,
+        4.0
+       ],
+       "facing": 0,
+       "h": 2.2,
+       "min_d": 9.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "walk": {
+      "via": [
+       [
+        -4.0,
+        0.0,
+        3.6
+       ],
+       [
+        -10.0,
+        0.0,
+        3.2
+       ]
+      ],
+      "start": 28,
+      "speed": 0.167
+     },
+     "facing": 85,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@stared",
+      "expr": "worried"
+     },
+     {
+      "kind": "headDrop",
+      "f": "@slowly",
+      "len": 24
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@stared",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:elder@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "28": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -8.0,
+      0.0,
+      4.4
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": 14,
+    "azimuthTo": 10,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": 14,
+      "azimuthTo": 10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -8.0,
+        0.0,
+        4.4
+       ],
+       [
+        -12.5,
+        0.0,
+        3.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1058
+     },
+     "facing": 90,
+     "look": "cam",
+     "gait": "run"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "kid": [
+      {
+       "f": 0,
+       "item": "box"
+      },
+      {
+       "f": 58,
+       "item": null
+      }
+     ]
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "29": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -12.8,
+      0.0,
+      3.0
+     ],
+     "facing": -60,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "box",
+     "item": "chest",
+     "at": [
+      -12.0,
+      0.0,
+      1.8
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@open",
+      "target": [
+       -12.0,
+       0.8,
+       1.8
+      ],
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": "@curled",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       -12.2,
+       0,
+       2.6
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "30": {
+   "set": "cave",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "mum",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        6.0,
+        0.0,
+        3.0
+       ],
+       [
+        3.6,
+        0.0,
+        2.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0687
+     },
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fishbarrel",
+     "item": "barrel",
+     "at": [
+      3.0,
+      0.0,
+      1.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "point",
+      "f": "@counting",
+      "target": [
+       3.0,
+       0.8,
+       1.0
+      ],
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "31": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "mum",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      3.6,
+      0.0,
+      2.4
+     ],
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fishbarrel",
+     "item": "barrel",
+     "at": [
+      3.0,
+      0.0,
+      1.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "point",
+      "f": "@missing",
+      "target": [
+       3.0,
+       0.8,
+       1.0
+      ],
+      "len": 26
+     },
+     {
+      "kind": "expr",
+      "f": "@missing",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "32": {
+   "set": "cave",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "mum",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      3.6,
+      0.0,
+      2.4
+     ],
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fishbarrel",
+     "item": "barrel",
+     "at": [
+      3.0,
+      0.0,
+      1.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "headDrop",
+      "f": "@gone",
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": "@gone",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "33": {
+   "set": "cave",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "mum",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      3.6,
+      0.0,
+      2.4
+     ],
+     "facing": 30,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "mum": [
+     {
+      "kind": "headDrop",
+      "f": "@disappeared",
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": "@disappeared",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "34": {
+   "set": "cave",
+   "cam": {
+    "shot": "two_shot",
+    "subject": "two:mum,kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        2.6,
+        0.7,
+        2.9
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 9.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      3.4,
+      0.0,
+      2.4
+     ],
+     "facing": 54,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      2.0,
+      0.0,
+      3.4
+     ],
+     "facing": 80,
+     "look": "mum"
+    }
+   },
+   "acts": {
+    "mum": [
+     {
+      "kind": "point",
+      "f": "@suspicious",
+      "target": [
+       2.0,
+       1.0,
+       3.4
+      ],
+      "len": 26
+     }
+    ],
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@suspicious",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:mum@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "35": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      3.4,
+      0.0,
+      2.4
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        3.4,
+        0.0,
+        2.4
+       ],
+       [
+        7.5,
+        0.0,
+        3.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1055
+     },
+     "facing": -90,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "mum": [
+     {
+      "kind": "place",
+      "f": "@trap",
+      "target": [
+       6.0,
+       1.0,
+       2.0
+      ],
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "36": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "mum",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      7.5,
+      0.0,
+      3.4
+     ],
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fish",
+     "item": "cod",
+     "at": [
+      6.0,
+      0.0,
+      2.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "headDrop",
+      "f": "@waited",
+      "len": 30
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "37": {
+   "set": "cave",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "mum",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      7.5,
+      0.0,
+      3.4
+     ],
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fish",
+     "item": "cod",
+     "at": [
+      6.0,
+      0.0,
+      2.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "expr",
+      "f": "@clang",
+      "expr": "shock"
+     },
+     {
+      "kind": "armsUp",
+      "f": "@clang",
+      "len": 22
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       6,
+       0,
+       2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "38": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -12.5,
+      0.0,
+      3.0
+     ],
+     "facing": -60,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@noise",
+      "expr": "shock"
+     },
+     {
+      "kind": "armsUp",
+      "f": "@woke",
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "39": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      7.5,
+      0.0,
+      3.4
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      7.5,
+      0.0,
+      3.4
+     ],
+     "facing": 90,
+     "look": "cam"
+    },
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -12.5,
+        0.0,
+        3.2
+       ],
+       [
+        -6.0,
+        0.0,
+        3.6
+       ]
+      ],
+      "start": 0,
+      "speed": 0.148
+     },
+     "facing": -90,
+     "look": "mum",
+     "gait": "run"
+    }
+   },
+   "props": [
+    {
+     "id": "fish",
+     "item": "cod",
+     "at": [
+      6.0,
+      0.0,
+      2.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       6,
+       0,
+       2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:mum@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "40": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "mum",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      7.5,
+      0.0,
+      3.4
+     ],
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fish",
+     "item": "cod",
+     "at": [
+      6.0,
+      0.0,
+      2.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "headShake",
+      "f": "@shaking",
+      "len": 28
+     },
+     {
+      "kind": "reach",
+      "f": "@shaking",
+      "target": [
+       6.0,
+       0.8,
+       2.0
+      ],
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       6,
+       0,
+       2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "41": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "mum",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        7.5,
+        0.0,
+        3.4
+       ],
+       [
+        9.5,
+        0.0,
+        3.8
+       ]
+      ],
+      "start": 0,
+      "speed": 0.068
+     },
+     "facing": 90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fish",
+     "item": "cod",
+     "at": [
+      6.0,
+      0.0,
+      2.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "backWalk",
+      "f": 0,
+      "len": 30
+     },
+     {
+      "kind": "expr",
+      "f": 6,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       6,
+       0,
+       2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "42": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      9.5,
+      0.0,
+      3.8
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        6.5,
+        0.7,
+        2.6
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 8.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      9.5,
+      0.0,
+      3.8
+     ],
+     "facing": 95,
+     "look": "cam"
+    },
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -6.0,
+        0.0,
+        3.6
+       ],
+       [
+        0.0,
+        0.0,
+        4.0
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1503
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    }
+   },
+   "props": [
+    {
+     "id": "fish",
+     "item": "cod",
+     "at": [
+      6.0,
+      0.0,
+      2.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "mum": [
+     {
+      "kind": "headDrop",
+      "f": "@scratching",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       6,
+       0,
+       2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:mum@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "43": {
+   "set": "cave",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "mum",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "mum": {
+     "at": [
+      9.5,
+      0.0,
+      3.8
+     ],
+     "facing": 20,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "mum": [
+     {
+      "kind": "expr",
+      "f": "@then",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "mum",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "44": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -2.0,
+      0.0,
+      3.8
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -16,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -2.0,
+        0.0,
+        3.8
+       ],
+       [
+        5.0,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1461
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    },
+    "mum": {
+     "at": [
+      9.5,
+      0.0,
+      3.8
+     ],
+     "facing": 95,
+     "look": "kid"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@shot",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       4,
+       0,
+       1.5
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "45": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -16,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        5.0,
+        0.0,
+        4.2
+       ],
+       [
+        12.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1346
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@chased",
+      "target": [
+       14.0,
+       0.8,
+       4.2
+      ],
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       14,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "46": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      2.0,
+      0.0,
+      4.0
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        4.0,
+        0.7,
+        4.0
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 10.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        2.0,
+        0.0,
+        4.0
+       ],
+       [
+        3.8,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0431
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    },
+    "mum": {
+     "at": [
+      9.5,
+      0.0,
+      3.8
+     ],
+     "facing": -100,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@square",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "47": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "adult1",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "adult1": {
+     "walk": {
+      "via": [
+       [
+        -8.0,
+        0.0,
+        2.5
+       ],
+       [
+        -1.0,
+        0.0,
+        3.6
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1771
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      3.8,
+      0.0,
+      4.2
+     ],
+     "facing": -80,
+     "look": "adult1"
+    }
+   },
+   "acts": {
+    "adult1": [
+     {
+      "kind": "point",
+      "f": "@spotted",
+      "target": [
+       5.0,
+       0.5,
+       4.2
+      ],
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": "@spotted",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:adult1@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "adult1",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "48": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "adult2",
+    "headroom": 0.19,
+    "azimuth": 14,
+    "azimuthTo": 10,
+    "blend": 0.22
+   },
+   "figs": {
+    "adult2": {
+     "at": [
+      12.0,
+      0.0,
+      3.0
+     ],
+     "facing": 95,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      3.8,
+      0.0,
+      4.2
+     ],
+     "facing": -70,
+     "look": "adult2"
+    }
+   },
+   "acts": {
+    "adult2": [
+     {
+      "kind": "point",
+      "f": "@another",
+      "target": [
+       5.0,
+       0.5,
+       4.2
+      ],
+      "len": 26
+     },
+     {
+      "kind": "expr",
+      "f": "@another",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:adult2@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "adult2",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "49": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        3.0,
+        0.7,
+        4.0
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 11.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 60,
+      "fovTo": 56,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      3.8,
+      0.0,
+      4.2
+     ],
+     "facing": -80,
+     "look": "cam"
+    },
+    "adult1": {
+     "walk": {
+      "via": [
+       [
+        -1.0,
+        0.0,
+        3.6
+       ],
+       [
+        -9.0,
+        0.0,
+        3.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.182
+     },
+     "facing": 90,
+     "look": "cam",
+     "gait": "run"
+    },
+    "adult2": {
+     "walk": {
+      "via": [
+       [
+        12.0,
+        0.0,
+        3.0
+       ],
+       [
+        16.0,
+        0.0,
+        3.4
+       ]
+      ],
+      "start": 4,
+      "speed": 0.0914
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    },
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        9.5,
+        0.0,
+        3.8
+       ],
+       [
+        12.0,
+        0.0,
+        2.6
+       ]
+      ],
+      "start": 8,
+      "speed": 0.0693
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    }
+   },
+   "acts": {
+    "adult1": [
+     {
+      "kind": "panicJump",
+      "f": "@panic",
+      "n": 3,
+      "every": 12,
+      "hop": 0.3
+     }
+    ],
+    "adult2": [
+     {
+      "kind": "panicJump",
+      "f": "@panic",
+      "n": 3,
+      "every": 12,
+      "hop": 0.3
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@panic",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:adult1@0-18",
+     "exit:adult2@0-18",
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "50": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -9.0,
+      0.0,
+      3.2
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        0.0,
+        0.7,
+        2.5
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 12.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 62,
+      "fovTo": 58,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "adult1": {
+     "walk": {
+      "via": [
+       [
+        -9.0,
+        0.0,
+        3.2
+       ],
+       [
+        -12.0,
+        0.0,
+        1.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1002
+     },
+     "facing": 150,
+     "look": "cam"
+    },
+    "adult2": {
+     "walk": {
+      "via": [
+       [
+        16.0,
+        0.0,
+        3.4
+       ],
+       [
+        13.0,
+        0.0,
+        1.2
+       ]
+      ],
+      "start": 4,
+      "speed": 0.1033
+     },
+     "facing": 170,
+     "look": "cam"
+    },
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        12.0,
+        0.0,
+        2.6
+       ],
+       [
+        4.0,
+        0.0,
+        1.2
+       ]
+      ],
+      "start": 8,
+      "speed": 0.2256
+     },
+     "facing": 160,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "adult1": [
+     {
+      "kind": "headDrop",
+      "f": "@slammed",
+      "len": 24
+     }
+    ],
+    "mum": [
+     {
+      "kind": "headDrop",
+      "f": "@closed",
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "doors": [
+     {
+      "at": [
+       -12,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        0,
+        1
+       ],
+       [
+        16,
+        0
+       ],
+       [
+        "end",
+        0
+       ]
+      ]
+     },
+     {
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        4,
+        1
+       ],
+       [
+        20,
+        0
+       ],
+       [
+        "end",
+        0
+       ]
+      ]
+     },
+     {
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        8,
+        1
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        "end",
+        0
+       ]
+      ]
+     },
+     {
+      "at": [
+       13,
+       0,
+       0
+      ],
+      "hinge": "-x",
+      "opens": "+z",
+      "open": [
+       [
+        12,
+        1
+       ],
+       [
+        28,
+        0
+       ],
+       [
+        "end",
+        0
+       ]
+      ]
+     }
+    ],
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:adult1@0-18",
+     "exit:adult2@0-18",
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "adult1",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "51": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "adult3",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "adult3": {
+     "at": [
+      10.5,
+      0.0,
+      2.6
+     ],
+     "facing": 100,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      3.8,
+      0.0,
+      4.2
+     ],
+     "facing": -80,
+     "look": "adult3"
+    }
+   },
+   "acts": {
+    "adult3": [
+     {
+      "kind": "headDrop",
+      "f": "@hiding",
+      "len": 34
+     },
+     {
+      "kind": "expr",
+      "f": "@hiding",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:adult3@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "adult3",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "52": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -4.0,
+      0.0,
+      3.4
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "elder",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -16,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "walk": {
+      "via": [
+       [
+        -4.0,
+        0.0,
+        3.4
+       ],
+       [
+        8.0,
+        0.0,
+        4.0
+       ]
+      ],
+      "start": 0,
+      "speed": 0.2311
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      3.8,
+      0.0,
+      4.2
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": 10,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10,
+       0,
+       4.2
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "53": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      8.0,
+      0.0,
+      4.0
+     ],
+     "facing": -85,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      3.8,
+      0.0,
+      4.2
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "props": [
+    {
+     "id": "stick",
+     "item": "stick",
+     "heldBy": "elder"
+    }
+   ],
+   "acts": {
+    "elder": [
+     {
+      "kind": "headDrop",
+      "f": "@stick",
+      "len": 30
+     },
+     {
+      "kind": "reach",
+      "f": "@forward",
+      "target": [
+       10.0,
+       0.5,
+       4.2
+      ],
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10,
+       0,
+       4.2
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "54": {
+   "set": "cave",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      8.0,
+      0.0,
+      4.0
+     ],
+     "facing": -85,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "stick",
+     "item": "stick",
+     "heldBy": "elder"
+    }
+   ],
+   "acts": {
+    "elder": [
+     {
+      "kind": "reach",
+      "f": "@poke",
+      "target": [
+       10.0,
+       0.5,
+       4.2
+      ],
+      "len": 30
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10,
+       0,
+       4.2
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "55": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      8.0,
+      0.0,
+      4.0
+     ],
+     "facing": -85,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "stick",
+     "item": "stick",
+     "heldBy": "elder"
+    }
+   ],
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@turned",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10,
+       0,
+       4.2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "56": {
+   "set": "cave",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "elder",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      8.0,
+      0.0,
+      4.0
+     ],
+     "facing": 5,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@meow",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10,
+       0,
+       4.2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "57": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      8.0,
+      0.0,
+      4.0
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": 16,
+    "azimuthTo": 10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "elder",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": 16,
+      "azimuthTo": 10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "walk": {
+      "via": [
+       [
+        8.0,
+        0.0,
+        4.0
+       ],
+       [
+        -6.0,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.3044
+     },
+     "facing": 90,
+     "look": "cam",
+     "gait": "run"
+    },
+    "kid": {
+     "at": [
+      3.8,
+      0.0,
+      4.2
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "props": [
+    {
+     "id": "stick",
+     "item": "stick",
+     "heldBy": "elder"
+    }
+   ],
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@dropped",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "elder": [
+      {
+       "f": 0,
+       "item": "stick"
+      },
+      {
+       "f": "@dropped",
+       "item": null
+      }
+     ]
+    },
+    "items": [
+     {
+      "item": "stick",
+      "from": [
+       8.6,
+       1.0,
+       4.2
+      ],
+      "land": [
+       9.2,
+       0.05,
+       4.2
+      ],
+      "f": "@dropped",
+      "dur": 8
+     }
+    ],
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10,
+       0,
+       4.2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "58": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        3.8,
+        0.0,
+        4.2
+       ],
+       [
+        8.8,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.125
+     },
+     "facing": -90,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@sat",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10,
+       0,
+       4.2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "59": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        2.0,
+        0.7,
+        3.0
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 12.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 62,
+      "fovTo": 58,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      8.8,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "cam"
+    },
+    "adult1": {
+     "at": [
+      -12.0,
+      0.0,
+      1.2
+     ],
+     "facing": -60,
+     "look": "cam"
+    },
+    "mum": {
+     "at": [
+      4.0,
+      0.0,
+      1.2
+     ],
+     "facing": -80,
+     "look": "cam"
+    },
+    "adult2": {
+     "at": [
+      13.0,
+      0.0,
+      1.2
+     ],
+     "facing": 95,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "adult1": [
+     {
+      "kind": "headDrop",
+      "f": 10,
+      "len": 24
+     }
+    ],
+    "mum": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10,
+       0,
+       4.2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:adult1@0-18",
+     "exit:mum@0-18",
+     "exit:adult2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "60": {
+   "set": "cave",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      8.8,
+      0.0,
+      4.3
+     ],
+     "facing": 0,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@scared",
+      "expr": "worried"
+     },
+     {
+      "kind": "expr",
+      "f": "@hurt",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "61": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -14,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.3
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        8.8,
+        0.0,
+        4.3
+       ],
+       [
+        10.8,
+        0.0,
+        4.25
+       ]
+      ],
+      "start": 0,
+      "speed": 0.05
+     },
+     "facing": -90,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": 6,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       12,
+       0,
+       4.2
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "62": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      10.8,
+      0.0,
+      4.25
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fishhand",
+     "item": "cod",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@nudged",
+      "target": [
+       11.8,
+       0.3,
+       4.2
+      ],
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": "@shaking",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "kid": [
+      {
+       "f": 0,
+       "item": "fishhand"
+      },
+      {
+       "f": "@nudged",
+       "item": null
+      }
+     ]
+    },
+    "items": [
+     {
+      "item": "cod",
+      "from": [
+       11.2,
+       0.8,
+       4.2
+      ],
+      "land": [
+       11.8,
+       0.05,
+       4.2
+      ],
+      "f": "@nudged",
+      "dur": 8
+     }
+    ],
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       12,
+       0,
+       4.2
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "63": {
+   "set": "cave",
+   "cam": {
+    "shot": "two_shot",
+    "subject": {
+     "at": [
+      10.0,
+      0.0,
+      3.83
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        11.2,
+        0.7,
+        4.2
+       ],
+       "facing": 0,
+       "h": 1.6,
+       "min_d": 8.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      10.8,
+      0.0,
+      4.25
+     ],
+     "facing": -80,
+     "look": "cam"
+    },
+    "adult1": {
+     "at": [
+      9.2,
+      0.0,
+      3.4
+     ],
+     "facing": -100,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fishbowl",
+     "item": "cod",
+     "at": [
+      11.8,
+      0.0,
+      4.2
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@eating",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       12.2,
+       0,
+       4.2
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:adult1@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "64": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      10.8,
+      0.0,
+      4.25
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@rubbed",
+      "expr": "happy_tears"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       11.6,
+       0,
+       4.2
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "65": {
+   "set": "cave",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      10.8,
+      0.0,
+      4.25
+     ],
+     "facing": -30,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "sit",
+      "f": 16,
+      "len": 56
+     },
+     {
+      "kind": "expr",
+      "f": "@curled",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       11.5,
+       0,
+       4.6
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "66": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      10.8,
+      0.0,
+      4.25
+     ],
+     "facing": -10,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@stood",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       11.5,
+       0,
+       4.6
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "67": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        2.0,
+        0.7,
+        3.5
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 12.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 62,
+      "fovTo": 58,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      10.8,
+      0.0,
+      4.25
+     ],
+     "facing": -80,
+     "look": "cam"
+    },
+    "adult1": {
+     "walk": {
+      "via": [
+       [
+        -12.0,
+        0.0,
+        1.2
+       ],
+       [
+        -12.0,
+        0.0,
+        2.8
+       ]
+      ],
+      "start": 0,
+      "speed": 0.04
+     },
+     "facing": -80,
+     "look": "cam"
+    },
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        4.0,
+        0.0,
+        1.2
+       ],
+       [
+        4.0,
+        0.0,
+        2.8
+       ]
+      ],
+      "start": 8,
+      "speed": 0.0444
+     },
+     "facing": -80,
+     "look": "cam"
+    },
+    "adult2": {
+     "walk": {
+      "via": [
+       [
+        13.0,
+        0.0,
+        1.2
+       ],
+       [
+        13.0,
+        0.0,
+        2.8
+       ]
+      ],
+      "start": 16,
+      "speed": 0.05
+     },
+     "facing": -100,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": 10,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       11.5,
+       0,
+       4.6
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:adult1@0-18",
+     "exit:mum@0-18",
+     "exit:adult2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "68": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        2.0,
+        0.7,
+        3.5
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 12.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 62,
+      "fovTo": 58,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      10.8,
+      0.0,
+      4.25
+     ],
+     "facing": 80,
+     "look": "mum"
+    },
+    "adult1": {
+     "walk": {
+      "via": [
+       [
+        -12.0,
+        0.0,
+        2.8
+       ],
+       [
+        -12.0,
+        0.0,
+        4.0
+       ]
+      ],
+      "start": 0,
+      "speed": 0.04
+     },
+     "facing": -80,
+     "look": "cam"
+    },
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        4.0,
+        0.0,
+        2.8
+       ],
+       [
+        4.0,
+        0.0,
+        4.0
+       ]
+      ],
+      "start": 4,
+      "speed": 0.04
+     },
+     "facing": -80,
+     "look": "cam"
+    },
+    "adult2": {
+     "walk": {
+      "via": [
+       [
+        13.0,
+        0.0,
+        2.8
+       ],
+       [
+        13.0,
+        0.0,
+        4.0
+       ]
+      ],
+      "start": 8,
+      "speed": 0.04
+     },
+     "facing": -100,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "mum": [
+     {
+      "kind": "nod",
+      "f": "@stepped",
+      "len": 20
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@stepped",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       11.5,
+       0,
+       4.6
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:adult1@0-18",
+     "exit:mum@0-18",
+     "exit:adult2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "69": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      0.0,
+      0.0,
+      3.4
+     ],
+     "facing": 10,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "headShake",
+      "f": "@convinced",
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": "@convinced",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "70": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      0.0,
+      0.0,
+      3.4
+     ],
+     "facing": 160,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "reach",
+      "f": "@bell",
+      "target": [
+       1,
+       7.5,
+       -7
+      ],
+      "len": 30
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "71": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": "elder",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        4.0,
+        0.7,
+        4.0
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 11.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 60,
+      "fovTo": 56,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      2.0,
+      0.0,
+      3.6
+     ],
+     "facing": -40,
+     "look": "cam"
+    },
+    "adult1": {
+     "at": [
+      -3.0,
+      0.0,
+      3.6
+     ],
+     "facing": -70,
+     "look": "cam"
+    },
+    "mum": {
+     "at": [
+      5.0,
+      0.0,
+      3.2
+     ],
+     "facing": -90,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "present",
+      "f": "@gathered",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10.5,
+       0,
+       4.2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18",
+     "exit:adult1@0-18",
+     "exit:mum@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "72": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      2.0,
+      0.0,
+      3.6
+     ],
+     "facing": -20,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "present",
+      "f": "@fall",
+      "len": 30
+     },
+     {
+      "kind": "headDrop",
+      "f": "@told",
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "73": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      2.0,
+      0.0,
+      3.6
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "elder",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -14,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      2.0,
+      0.0,
+      3.6
+     ],
+     "facing": -85,
+     "look": "playerkid"
+    },
+    "playerkid": {
+     "at": [
+      19.0,
+      0.0,
+      3.8
+     ],
+     "facing": 90,
+     "look": "elder"
+    },
+    "kid": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "elder"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "point",
+      "f": "@player",
+      "target": [
+       19.0,
+       1.2,
+       3.8
+      ],
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       19.8,
+       0,
+       4.0
+      ],
+      "facing": 90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18",
+     "exit:playerkid@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "74": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      2.0,
+      0.0,
+      3.6
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": 14,
+    "azimuthTo": 10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "elder",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": 14,
+      "azimuthTo": 10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "walk": {
+      "via": [
+       [
+        2.0,
+        0.0,
+        3.6
+       ],
+       [
+        -6.0,
+        0.0,
+        3.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1819
+     },
+     "facing": 90,
+     "look": "cam",
+     "gait": "run"
+    },
+    "adult1": {
+     "walk": {
+      "via": [
+       [
+        -3.0,
+        0.0,
+        3.6
+       ],
+       [
+        -12.0,
+        0.0,
+        3.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.2047
+     },
+     "facing": 90,
+     "look": "cam",
+     "gait": "run"
+    },
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        5.0,
+        0.0,
+        3.2
+       ],
+       [
+        -4.0,
+        0.0,
+        3.8
+       ]
+      ],
+      "start": 4,
+      "speed": 0.205
+     },
+     "facing": 90,
+     "look": "cam",
+     "gait": "run"
+    },
+    "kid": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": 80,
+     "look": "elder"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "panicJump",
+      "f": "@ran",
+      "n": 3,
+      "every": 13,
+      "hop": 0.26
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10.5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18",
+     "exit:adult1@0-18",
+     "exit:mum@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "75": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      -6.0,
+      0.0,
+      3.4
+     ],
+     "facing": 10,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "headDrop",
+      "f": "@first",
+      "len": 34
+     },
+     {
+      "kind": "expr",
+      "f": "@first",
+      "expr": "sad"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "76": {
+   "set": "cave",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "elder",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      -6.0,
+      0.0,
+      3.4
+     ],
+     "facing": 0,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@never",
+      "expr": "sad"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "77": {
+   "set": "cave",
+   "cam": {
+    "shot": "two_shot",
+    "subject": "two:elder,kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        5.5,
+        0.7,
+        3.9
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 10.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      2.0,
+      0.0,
+      3.6
+     ],
+     "facing": -80,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": 80,
+     "look": "elder"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "point",
+      "f": "@cats",
+      "target": [
+       10.5,
+       0.5,
+       4.2
+      ],
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10.5,
+       0,
+       4.2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "78": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        4.0,
+        0.7,
+        4.0
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 11.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 60,
+      "fovTo": 56,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "elder"
+    },
+    "elder": {
+     "at": [
+      2.0,
+      0.0,
+      3.6
+     ],
+     "facing": -80,
+     "look": "kid"
+    },
+    "mum": {
+     "at": [
+      4.0,
+      0.0,
+      4.0
+     ],
+     "facing": -85,
+     "look": "cam"
+    },
+    "adult1": {
+     "at": [
+      -8.0,
+      0.0,
+      3.8
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@quiet",
+      "len": 36
+     }
+    ],
+    "elder": [
+     {
+      "kind": "headDrop",
+      "f": "@quiet",
+      "len": 30
+     }
+    ],
+    "mum": [
+     {
+      "kind": "expr",
+      "f": "@quiet",
+      "expr": "sad"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10.5,
+       0,
+       4.2
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:elder@0-18",
+     "exit:mum@0-18",
+     "exit:adult1@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "79": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -14,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": -90,
+     "look": "cam"
+    },
+    "elder": {
+     "at": [
+      2.0,
+      0.0,
+      3.6
+     ],
+     "facing": -85,
+     "look": "kid"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@scratching",
+      "expr": "shock"
+     }
+    ],
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@scratching",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10.5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "80": {
+   "set": "cave",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@turned",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       10.5,
+       0,
+       4.2
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "81": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      9.0,
+      0.0,
+      4.3
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -16,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        9.0,
+        0.0,
+        4.3
+       ],
+       [
+        16.0,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1591
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@stop",
+      "target": [
+       18.0,
+       0.8,
+       4.0
+      ],
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       20.5,
+       0,
+       4.0
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "82": {
+   "set": "cave",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      16.0,
+      0.0,
+      4.2
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -16,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        16.0,
+        0.0,
+        4.2
+       ],
+       [
+        19.0,
+        0.0,
+        4.1
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0834
+     },
+     "facing": -90,
+     "look": "cam",
+     "gait": "run"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@chased",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       20.5,
+       0,
+       4.0
+      ],
+      "facing": -90,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "83": {
+   "set": "mouth",
+   "cam": {
+    "shot": "low_angle",
+    "subject": "playerkid",
+    "headroom": 0.19,
+    "azimuth": -20,
+    "azimuthTo": -14,
+    "fov": 58,
+    "fovTo": 54
+   },
+   "figs": {
+    "playerkid": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 30,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "playerkid": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "neutral"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-end"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "playerkid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "84": {
+   "set": "mouth",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        5.0,
+        0.7,
+        3.8
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 10.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    },
+    "playerkid": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 30,
+     "look": "kid"
+    },
+    "elder": {
+     "at": [
+      3.5,
+      0.0,
+      4.3
+     ],
+     "facing": -70,
+     "look": "playerkid"
+    },
+    "mum": {
+     "at": [
+      4.8,
+      0.0,
+      4.4
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    },
+    "adult1": {
+     "at": [
+      2.2,
+      0.0,
+      4.1
+     ],
+     "facing": -70,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": 10,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:playerkid@0-18",
+     "exit:elder@0-18",
+     "exit:mum@0-18",
+     "exit:adult1@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "85": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      3.5,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    },
+    "playerkid": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 30,
+     "look": "elder"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@saw",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18",
+     "exit:playerkid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "86": {
+   "set": "mouth",
+   "cam": {
+    "shot": "two_shot",
+    "subject": "playerkid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        7.0,
+        0.7,
+        3.0
+       ],
+       "facing": 0,
+       "h": 1.6,
+       "min_d": 8.5
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "playerkid": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 20,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "playerkid": [
+     {
+      "kind": "expr",
+      "f": 6,
+      "expr": "neutral"
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:playerkid@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "playerkid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "87": {
+   "set": "mouth",
+   "cam": {
+    "shot": "dutch",
+    "subject": "elder",
+    "headroom": 0.19,
+    "azimuth": -16,
+    "azimuthTo": -12,
+    "blend": 0.22
+   },
+   "figs": {
+    "elder": {
+     "at": [
+      3.5,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@fall",
+      "expr": "worried"
+     },
+     {
+      "kind": "headDrop",
+      "f": "@fall",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:elder@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "elder",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "88": {
+   "set": "mouth",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        4.5,
+        0.7,
+        4.0
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 10.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    },
+    "elder": {
+     "at": [
+      3.5,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    },
+    "mum": {
+     "walk": {
+      "via": [
+       [
+        4.8,
+        0.0,
+        4.4
+       ],
+       [
+        3.2,
+        0.0,
+        4.5
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0472
+     },
+     "facing": -80,
+     "look": "cam"
+    },
+    "adult1": {
+     "walk": {
+      "via": [
+       [
+        2.2,
+        0.0,
+        4.1
+       ],
+       [
+        0.5,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0501
+     },
+     "facing": -80,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "elder": [
+     {
+      "kind": "expr",
+      "f": "@froze",
+      "expr": "shock"
+     }
+    ],
+    "mum": [
+     {
+      "kind": "backWalk",
+      "f": 0,
+      "len": 30
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:elder@0-18",
+     "exit:mum@0-18",
+     "exit:adult1@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "89": {
+   "set": "mouth",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": 0,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@move",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "90": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "playerkid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "playerkid": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 10,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "playerkid": [
+     {
+      "kind": "headShake",
+      "f": "@looked",
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:playerkid@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "playerkid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "91": {
+   "set": "mouth",
+   "cam": {
+    "shot": "three_quarter",
+    "subject": "playerkid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "playerkid": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 10,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "playerkid": [
+     {
+      "kind": "headDrop",
+      "f": "@down",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:kid@0-end",
+     "exit:playerkid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "playerkid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "92": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "playerkid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "playerkid": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 0,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "playerkid": [
+     {
+      "kind": "kneel",
+      "f": 8,
+      "len": 44
+     },
+     {
+      "kind": "reach",
+      "f": "@picked",
+      "target": [
+       7.5,
+       0.5,
+       3.3
+      ],
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "fxProps": {
+     "cat": {
+      "item": "fx:cat",
+      "at": [
+       7.5,
+       0,
+       3.3
+      ],
+      "facing": 0,
+      "scale": 1.7
+     }
+    },
+    "tags": [
+     "exit:playerkid@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "playerkid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "93": {
+   "set": "mouth",
+   "cam": {
+    "shot": "two_shot",
+    "subject": "playerkid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        7.0,
+        0.7,
+        3.2
+       ],
+       "facing": 0,
+       "h": 1.6,
+       "min_d": 8.5
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "playerkid": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 10,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "playerkid": [
+     {
+      "kind": "expr",
+      "f": "@struggle",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "playerkid": [
+      {
+       "f": 0,
+       "item": "fx:cat"
+      }
+     ]
+    },
+    "tags": [
+     "exit:playerkid@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "playerkid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "94": {
+   "set": "mouth",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      7.5,
+      0.0,
+      2.5
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "playerkid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -16,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "playerkid": {
+     "walk": {
+      "via": [
+       [
+        7.5,
+        0.0,
+        2.5
+       ],
+       [
+        12.5,
+        0.0,
+        1.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1076
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "playerkid": [
+     {
+      "kind": "expr",
+      "f": 10,
+      "expr": "neutral"
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "playerkid": [
+      {
+       "f": 0,
+       "item": "fx:cat"
+      }
+     ]
+    },
+    "tags": [
+     "exit:playerkid@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "playerkid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "95": {
+   "set": "mouth",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        6.0,
+        0.7,
+        3.8
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 10.5
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    },
+    "playerkid": {
+     "walk": {
+      "via": [
+       [
+        12.5,
+        0.0,
+        1.2
+       ],
+       [
+        13.5,
+        0.0,
+        1.0
+       ]
+      ],
+      "start": 0,
+      "speed": 0.04
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "elder": {
+     "at": [
+      3.5,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    },
+    "mum": {
+     "at": [
+      4.8,
+      0.0,
+      4.4
+     ],
+     "facing": -80,
+     "look": "playerkid"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@relief",
+      "expr": "happy"
+     }
+    ],
+    "elder": [
+     {
+      "kind": "headDrop",
+      "f": "@sigh",
+      "len": 28
+     }
+    ],
+    "mum": [
+     {
+      "kind": "headDrop",
+      "f": "@sigh",
+      "len": 24
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "playerkid": [
+      {
+       "f": 0,
+       "item": "fx:cat"
+      }
+     ]
+    },
+    "tags": [
+     "exit:kid@0-18",
+     "exit:playerkid@0-18",
+     "exit:elder@0-18",
+     "exit:mum@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "96": {
+   "set": "mouth",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      6.5,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fishbowl",
+     "item": "bowl",
+     "at": [
+      6.8,
+      0.0,
+      3.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@proud",
+      "expr": "happy_tears"
+     },
+     {
+      "kind": "bounce",
+      "f": "@conquered",
+      "n": 2,
+      "every": 13,
+      "hop": 0.2
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "97": {
+   "set": "mouth",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      6.5,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@wrong",
+      "expr": "worried"
+     },
+     {
+      "kind": "headDrop",
+      "f": "@wonder",
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "98": {
+   "set": "mouth",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      6.5,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "fov": 58,
+    "fovTo": 54,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "track",
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -16,
+      "azimuthTo": -10,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        6.5,
+        0.0,
+        3.5
+       ],
+       [
+        11.0,
+        0.0,
+        3.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.041
+     },
+     "facing": -90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "fishbowl",
+     "item": "bowl",
+     "at": [
+      6.8,
+      0.0,
+      3.0
+     ],
+     "facing": 0
+    },
+    {
+     "id": "fish",
+     "item": "cod",
+     "at": [
+      6.8,
+      0.15,
+      3.0
+     ],
+     "facing": 0
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@gate",
+      "target": [
+       6.8,
+       0.3,
+       3.0
+      ],
+      "len": 26
+     },
+     {
+      "kind": "expr",
+      "f": "@back",
+      "expr": "happy"
+     },
+     {
+      "kind": "headShake",
+      "f": 78,
+      "len": 18
+     }
+    ]
+   },
+   "raw": {
+    "fadeBlack": [
+     [
+      0,
+      0.0
+     ],
+     [
+      "end-36",
+      0.0
+     ],
+     [
+      "end",
+      1.0
+     ]
+    ],
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  }
+ }
+}
