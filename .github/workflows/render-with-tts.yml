@@ -21,6 +21,10 @@ on:
         description: "Edge TTS speaking rate"
         required: false
         default: "+10%"
+      wpm:
+        description: "Target words per minute"
+        required: false
+        default: "255"
       gap:
         description: "Air gap between narration clips in seconds"
         required: false
@@ -71,9 +75,10 @@ jobs:
         env:
           SLUG: ${{ inputs.slug }}
           GAP: ${{ inputs.gap }}
+          WPM: ${{ inputs.wpm }}
         run: |
-          python3 scripts/narration.py build "$SLUG" --require-alignment --gap "$GAP" || \
-          python3 scripts/narration.py build "$SLUG" --gap "$GAP"
+          python3 scripts/narration.py build "$SLUG" --require-alignment --gap "$GAP" --wpm "$WPM" || \
+          python3 scripts/narration.py build "$SLUG" --gap "$GAP" --wpm "$WPM"
 
       - name: Build music and effects mix
         env:
