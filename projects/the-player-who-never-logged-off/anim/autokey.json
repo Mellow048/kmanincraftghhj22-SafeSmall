@@ -178,6 +178,12 @@
     ]
    },
    "raw": {
+    "actionBar": {
+     "text": "3:00 AM",
+     "f0": 0,
+     "f1": 80,
+     "color": "#ffd84d"
+    },
     "chests": [
      {
       "at": [
@@ -280,7 +286,7 @@
        "f": 18,
        "sender": "Kai",
        "senderColor": "#55ff55",
-       "text": "who keeps walling spawn??"
+       "text": "3am and he is STILL building"
       }
      ]
     }

@@ -122,14 +122,14 @@ def build() -> dict:
                 ],
             },
             "raw": {
-                "chests": quarry_chest,
+                "actionBar": {"text": "3:00 AM", "f0": 0, "f1": 80, "color": "#ffd84d"}, "chests": quarry_chest,
                 "waves": [{"cells": [
                     [-15, 0, 5, 10], [-15, 0, 6, 15], [-15, 0, 7, 20],
                     [-11, 0, 5, 25], [-11, 0, 6, 30], [-11, 0, 7, 35],
                     [-14, 0, 4, 40], [-13, 0, 4, 45], [-12, 0, 4, 50],
                     [-15, 1, 5, 55], [-11, 1, 5, 60], [-14, 1, 4, 65], [-12, 1, 4, 70],
                 ], "from": "air", "to": "smp-builds"}],
-                "chatHud": {"lines": [{"f": 18, "sender": "Kai", "senderColor": "#55ff55", "text": "who keeps walling spawn??"}]},
+                "chatHud": {"lines": [{"f": 18, "sender": "Kai", "senderColor": "#55ff55", "text": "3am and he is STILL building"}]},
             },
             "compose": {"see": [{"id": "hero"}, {"id": "kai"}]},
         },

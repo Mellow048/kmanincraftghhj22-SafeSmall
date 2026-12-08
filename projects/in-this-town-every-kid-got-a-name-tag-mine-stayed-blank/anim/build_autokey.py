@@ -74,7 +74,7 @@ def main() -> None:
         acts={
             "kid": [
                 {"kind": "expr", "f": 0, "expr": "sad", "len": 53},
-                {"kind": "sigh", "f": 10, "len": 26},
+                {"kind": "sigh", "f": 10, "len": 26}, {"kind": "badge", "f": "@tag", "len": 30, "badge": "?"},
             ],
         },
         props=[{"id": "gtag", "item": "name_tag", "heldBy": "golem"}],
@@ -96,7 +96,7 @@ def main() -> None:
             "golem": [{"kind": "reach", "f": "@handing", "target": [-14.2, 0.9, 3.4], "len": 30}],
             "vkid1": [
                 {"kind": "expr", "f": 0, "expr": "happy", "len": 129},
-                {"kind": "bounce", "f": "@handing", "n": 2, "every": 14, "hop": 0.25},
+                {"kind": "bounce", "f": "@handing", "n": 2, "every": 14, "hop": 0.25}, {"kind": "tag", "f": 0, "text": "MAYA", "len": 999},
             ],
             "kid": [{"kind": "expr", "f": 0, "expr": "happy", "len": 129}],
         },
@@ -219,7 +219,7 @@ def main() -> None:
             "golem": [{"kind": "reach", "f": "@gave", "target": [-9.2, 0.85, 3.8], "len": 32}],
             "vkid2": [
                 {"kind": "expr", "f": 0, "expr": "happy", "len": 92},
-                {"kind": "bounce", "f": "@gave", "n": 2, "every": 12, "hop": 0.25},
+                {"kind": "bounce", "f": "@gave", "n": 2, "every": 12, "hop": 0.25}, {"kind": "tag", "f": 0, "text": "TOM", "len": 999},
             ],
             "kid": [{"kind": "expr", "f": 0, "expr": "sad", "len": 92}],
         },

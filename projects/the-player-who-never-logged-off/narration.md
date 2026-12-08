@@ -15,7 +15,7 @@
 
 # clip 03-irl wait 0.25
 [09] But he was not a bot at all.
-[10] In real life, his bedroom stayed dark while the server slept.
+[10] He could not sleep, so his bedroom stayed dark at night.
 [11] His keyboard stayed quiet, so he never typed warnings in chat.
 [12] When his mom checked his room, he could only click his mouse.
 
@@ -40,6 +40,6 @@
 [24] Together they built a glowing watch tower over spawn at sunrise.
 
 # clip 08-payoff wait 0.25
-[25] When he joined again, every teammate stood crouching hello in a row.
-[26] He finally typed one word. Home.
+[25] When everyone logged in again, every teammate stood crouching hello in a row.
+[26] He finally typed one word. Home. Subscribe if you would stay up for spawn, too.
 ```
