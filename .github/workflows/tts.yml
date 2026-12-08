@@ -51,6 +51,11 @@ jobs:
           WPM: ${{ inputs.wpm }}
         run: python3 scripts/narration.py build "$COMPOSITION" --require-alignment --gap "$GAP" --wpm "$WPM"
 
+      - name: Build music and effects mix
+        env:
+          COMPOSITION: ${{ inputs.composition }}
+        run: python3 scripts/sound.py build "$COMPOSITION"
+
       - name: Upload generated audio and timing
         uses: actions/upload-artifact@v4
         with:
