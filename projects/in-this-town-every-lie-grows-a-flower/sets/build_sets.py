@@ -60,6 +60,13 @@ def _build_square(sets_dir: Path, set_id: str, grown: bool) -> dict:
         st.set(wx, 0, 0, "oak_log")
         st.set(wx, 1, 0, "lantern")
     _flower_beds(st, grown)
+    # Bakery stall in the square (counter + posts + roof) where the basket fell.
+    st.fill(3, 0, 1, 6, 0, 1, "oak_planks")
+    st.set(4, 1, 1, "hay_block")
+    st.set(5, 1, 1, "barrel")
+    st.set(3, 0, 0, "oak_log"); st.set(3, 1, 0, "oak_log"); st.set(3, 2, 0, "oak_log")
+    st.set(6, 0, 0, "oak_log"); st.set(6, 1, 0, "oak_log"); st.set(6, 2, 0, "oak_log")
+    st.fill(2, 3, 0, 7, 3, 1, "spruce_planks")
     Stage.write_variant(sets_dir, set_id, st.build_voxel(set_id), backdrop_seed=63)
     return {"bell_at": ct["bell_at"], "bak_door": bak["door_at"], "clock_at": ct["clock_at"], "doors": [h1["door_at"], h2["door_at"], bak["door_at"]]}
 
@@ -98,14 +105,13 @@ def main() -> None:
     sets_dir.mkdir(parents=True, exist_ok=True)
     meta = _build_square(sets_dir, "square", grown=True)
     _build_square(sets_dir, "square-wilted", grown=False)
-    bmeta = _build_bakery(sets_dir)
     _build_nightpath(sets_dir)
 
     shot_sets = {
         **{f"{i:02d}": "square" for i in (1, 2, 12, 13, 14, 17, 18, 19, 20)},
-        **{f"{i:02d}": "bakery" for i in range(3, 10)},
+        **{f"{i:02d}": "square" for i in range(3, 10)},
         **{f"{i:02d}": "nightpath" for i in (10, 11)},
-        **{f"{i:02d}": "bakery" for i in (15, 16)},
+        **{f"{i:02d}": "square" for i in (15, 16)},
         **{f"{i:02d}": "square-wilted" for i in range(21, 25)},
     }
     Stage.write_anchors(
@@ -115,9 +121,9 @@ def main() -> None:
     )
     spots = {
         "bell_at": meta["bell_at"],
-        "bak_door": bmeta["bak_door"],
-        "porch_seat": bmeta["porch_seat"],
-        "porch_center": bmeta["porch_center"],
+        "bak_door": meta["bak_door"],
+        "porch_seat": [4.5, 0.0, 2.5],
+        "porch_center": [4.5, 0.0, 3.0],
         "flower_cells": [[x, 0, z] for (x, z) in FLOWER_CELLS],
         "festival_at": [6.0, 0.0, 2.0],
         "square_doors": meta["doors"],

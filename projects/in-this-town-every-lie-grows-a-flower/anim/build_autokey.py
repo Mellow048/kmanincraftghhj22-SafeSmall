@@ -37,12 +37,12 @@ def build_autokey(proj_dir: Path) -> None:
         figs={
             "girl": {"at": [0.0, 0.0, 4.5], "facing": 8, "look": "cam"},
             "hero": {"at": [-2.2, 0.0, 4.0], "facing": -30, "look": "girl"},
-            "elder1": {"at": [3.2, 0.0, 3.4], "facing": 130, "look": "girl"},
+            "eld1": {"at": [3.2, 0.0, 3.4], "facing": 130, "look": "girl"},
         },
         acts={
             "girl": [{"kind": "headDrop", "f": "@lie", "len": 34}, {"kind": "expr", "f": 4, "expr": "worried"}],
             "hero": [{"kind": "expr", "f": 0, "expr": "sad", "len": 60}],
-            "elder1": [{"kind": "expr", "f": 0, "expr": "worried", "len": 60}],
+            "eld1": [{"kind": "expr", "f": 0, "expr": "worried", "len": 60}],
         },
         raw={"glints": [{"actor": "girl", "f": "@lie", "kind": "joy"}]},
         compose={"see": [{"id": "girl", "f": [4, "end"]}], "open": False})
@@ -61,10 +61,10 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "girl", "f": [4, "end"]}, {"id": "hero", "f": [4, "end"]}], "open": False})
 
     # 03 Basket of bread fell outside the bakery; rival bolts past.
-    sb.add_shot("03", set_name="bakery", subject="hero", shot="three_quarter",
+    sb.add_shot("03", set_name="square", subject="hero", shot="three_quarter",
         card="Purpose=basket fell outside bakery | Size=medium tracking hero | Continuity=basket ground centre, rival crosses behind",
         figs={
-            "hero": {"walk": {"via": [[6.0, 0.0, 4.2], [3.9, 0.0, 3.7]], "frames": [0, 34]}, "facing": 100, "look": "cam"},
+            "hero": {"walk": {"via": [[1.8, 0.0, 4.2], [3.2, 0.0, 3.8]], "frames": [0, 34]}, "facing": -90, "look": "cam"},
             "rival": {"walk": {"via": [[10.0, 0.0, 3.1], [-8.0, 0.0, 3.6]], "frames": [10, 58]}, "facing": 90, "look": "cam"},
         },
         acts={
@@ -79,11 +79,11 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "hero", "f": [4, "end"]}], "open": False})
 
     # 04 Friend frozen with bread all around him.
-    sb.add_shot("04", set_name="bakery", subject="hero", shot="medium",
+    sb.add_shot("04", set_name="square", subject="hero", shot="medium", azimuth=-20, azimuth_to=-12,
         card="Purpose=friend frozen amid fallen bread | Size=medium | Continuity=hero at basket, bread on ground",
         figs={
-            "hero": {"at": [3.9, 0.0, 3.7], "facing": -85, "look": "cam"},
-            "rival": {"walk": {"via": [[-1.0, 0.0, 3.4], [-8.0, 0.0, 3.8]], "frames": [0, 36]}, "facing": 90, "look": "cam"},
+            "hero": {"at": [3.2, 0.0, 3.8], "facing": 85, "look": "cam"},
+            "rival": {"walk": {"via": [[-8.0, 0.0, 3.6], [-11.0, 0.0, 3.9]], "frames": [0, 30]}, "facing": 90, "look": "cam"},
         },
         acts={
             "hero": [{"kind": "expr", "f": "@frozen", "expr": "shock"}, {"kind": "armsUp", "f": "@bread", "len": 24}],
@@ -96,12 +96,12 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "hero", "f": [4, "end"]}], "open": False})
 
     # 05 Rival ran past laughing and disappeared down the lane.
-    sb.add_shot("05", set_name="bakery", subject="two:girl,hero", shot="wide",
+    sb.add_shot("05", set_name="square", subject="two:girl,hero", shot="wide",
         card="Purpose=rival disappeared down the lane | Size=wide two-shot | Continuity=lane west emptying, pair watching",
         figs={
             "girl": {"at": [1.4, 0.0, 3.9], "facing": 80, "look": "rival"},
             "hero": {"at": [3.9, 0.0, 3.7], "facing": 75, "look": "rival"},
-            "rival": {"walk": {"via": [[-2.0, 0.0, 3.4], [-9.0, 0.0, 3.8]], "frames": [0, 38]}, "facing": 90, "look": "cam"},
+            "rival": {"walk": {"via": [[-11.0, 0.0, 3.9], [-15.0, 0.0, 4.0]], "frames": [0, 38]}, "facing": 90, "look": "cam"},
         },
         acts={
             "girl": [{"kind": "point", "f": "@disappeared", "target": [-6.0, 1.0, 3.6], "len": 24}],
@@ -110,7 +110,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "girl", "f": [4, "end"]}, {"id": "hero", "f": [4, "end"]}], "open": False})
 
     # 06 Girl arrives and sees the mess.
-    sb.add_shot("06", set_name="bakery", subject="girl", shot="three_quarter",
+    sb.add_shot("06", set_name="square", subject="girl", shot="three_quarter",
         card="Purpose=girl arrives, sees the mess | Size=medium tracking | Continuity=girl west to basket east",
         figs={
             "girl": {"walk": {"via": [[-6.0, 0.0, 4.5], [1.4, 0.0, 3.9]], "frames": [0, 42]}, "facing": -90, "look": "hero"},
@@ -123,37 +123,38 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "girl", "f": [4, "end"]}], "open": False})
 
     # 07 Elder looks at the friend and asks who did it.
-    sb.add_shot("07", set_name="bakery", subject="two:elder1,hero", shot="two_shot",
+    sb.add_shot("07", set_name="square", cut=True, subject="two:eld1,hero", shot="two_shot",
         card="Purpose=elder asks who did it | Size=two-shot | Continuity=elder east facing hero, girl beside",
         figs={
-            "elder1": {"at": [5.4, 0.0, 3.3], "facing": 95, "look": "hero"},
-            "hero": {"at": [3.9, 0.0, 3.7], "facing": -75, "look": "elder1"},
-            "girl": {"at": [2.2, 0.0, 4.1], "facing": -55, "look": "elder1"},
+            "eld1": {"at": [5.4, 0.0, 4.4], "facing": 95, "look": "hero"},
+            "hero": {"at": [3.9, 0.0, 3.7], "facing": -75, "look": "eld1"},
+            "girl": {"at": [2.0, 0.0, 3.2], "facing": -55, "look": "eld1"},
         },
         acts={
-            "elder1": [{"kind": "point", "f": "@asked", "target": [3.9, 1.0, 3.7], "len": 24}],
+            "eld1": [{"kind": "point", "f": "@asked", "target": [3.9, 1.0, 3.7], "len": 24}],
             "hero": [{"kind": "headShake", "f": "@friend", "len": 26}, {"kind": "expr", "f": 6, "expr": "worried"}],
             "girl": [{"kind": "expr", "f": "@looked", "expr": "shock"}, {"kind": "headGrab", "f": "@looked", "len": 26}],
         },
-        compose={"see": [{"id": "elder1", "f": [4, "end"]}, {"id": "hero", "f": [4, "end"]}], "open": False})
+        compose={"see": [{"id": "eld1", "f": [4, "end"]}, {"id": "hero", "f": [4, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "two_shot", "subject": {"at": [4.4, 0.7, 3.6], "facing": 0, "h": 2.0, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 12, "fov": 52, "fovTo": 48, "headroom": 0.3}]})
 
     # 08 Friend looks at her; she panics and lies. Solo close-up.
-    sb.add_shot("08", set_name="bakery", subject="girl", shot="face_closeup",
+    sb.add_shot("08", set_name="square", subject="girl", shot="face_closeup",
         card="Purpose=panic and the lie | Size=face close-up | Continuity=solo girl look cam",
         figs={"girl": {"at": [2.2, 0.0, 4.1], "facing": 10, "look": "cam"}},
         acts={"girl": [{"kind": "expr", "f": "@panicked", "expr": "shock"}, {"kind": "badge", "f": "@lied", "len": 30, "badge": "?"}]},
         compose={"see": [{"id": "girl", "f": [4, "end"]}], "open": False})
 
     # 09 "It was the rival." A flower pops up by her shoes.
-    sb.add_shot("09", set_name="bakery", subject="girl", shot="three_quarter",
+    sb.add_shot("09", set_name="square", subject="girl", shot="three_quarter", azimuth=18, azimuth_to=26,
         card="Purpose=lie spoken, flower pops at her shoes | Size=medium | Continuity=girl points west to lane, rival protesting east",
         figs={
             "girl": {"at": [2.2, 0.0, 4.1], "facing": -102, "look": "rival"},
-            "rival": {"at": [6.5, 0.0, 3.2], "facing": 100, "look": "girl"},
-            "elder1": {"at": [5.4, 0.0, 3.3], "facing": 95, "look": "girl"},
+            "rival": {"at": [6.5, 0.0, 3.8], "facing": 100, "look": "girl"},
+            "eld1": {"at": [5.4, 0.0, 4.4], "facing": 95, "look": "girl"},
         },
         acts={
-            "girl": [{"kind": "point", "f": "@rival", "target": [6.5, 1.0, 3.2], "len": 26}],
+            "girl": [{"kind": "point", "f": "@rival", "target": [6.5, 1.0, 3.8], "len": 26}],
             "rival": [{"kind": "headShake", "f": "@rival", "len": 26}, {"kind": "armsUp", "f": "@rival", "len": 22}],
         },
         raw={
@@ -163,19 +164,20 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "girl", "f": [4, "end"]}], "open": False})
 
     # 10 They believed her; rival sent away in shame.
-    sb.add_shot("10", set_name="bakery", subject="rival", shot="three_quarter",
+    sb.add_shot("10", set_name="square", cut=True, subject="rival", shot="wide",
         card="Purpose=elder believes the lie, rival sent away | Size=medium tracking exit | Continuity=rival west exit, girl head down",
         figs={
-            "rival": {"walk": {"via": [[6.5, 0.0, 3.2], [-7.0, 0.0, 3.7]], "frames": [6, 52]}, "facing": 90, "look": "cam"},
-            "elder1": {"at": [5.4, 0.0, 3.3], "facing": 95, "look": "rival"},
+            "rival": {"walk": {"via": [[6.5, 0.0, 3.8], [-7.0, 0.0, 3.7]], "frames": [6, 52]}, "facing": 90, "look": "cam"},
+            "eld1": {"at": [5.4, 0.0, 4.4], "facing": 95, "look": "rival"},
             "girl": {"at": [2.2, 0.0, 4.1], "facing": -40, "look": "rival"},
         },
         acts={
             "rival": [{"kind": "headShake", "f": "@shame", "len": 30}, {"kind": "armsUp", "f": 14, "len": 24}],
             "girl": [{"kind": "headDrop", "f": "@believed", "len": 32}],
-            "elder1": [{"kind": "point", "f": "@away", "target": [-4.0, 1.0, 3.6], "len": 24}],
+            "eld1": [{"kind": "point", "f": "@away", "target": [-4.0, 1.0, 3.6], "len": 24}],
         },
-        compose={"see": [{"id": "rival", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "rival", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "rival", "start": 0, "end": "end", "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 54, "fovTo": 50, "headroom": 0.3}]})
 
     # 11 Night walk home alone.
     sb.add_shot("11", set_name="nightpath", subject="girl", shot="follow_rear", azimuth=168, azimuth_to=176,
@@ -185,14 +187,14 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "girl", "f": [6, "end"]}], "open": False})
 
     # 12 More flowers along the dark path.
-    sb.add_shot("12", set_name="nightpath", subject="girl", shot="high_angle",
+    sb.add_shot("12", set_name="nightpath", subject="girl", shot="high_angle", azimuth=-14, azimuth_to=-8,
         card="Purpose=flowers grown along her path | Size=high wide | Continuity=flower row beside her path",
-        figs={"girl": {"walk": {"via": [[-2.0, 0.0, 4.5], [9.0, 0.0, 4.4]], "frames": [0, 44]}, "facing": -90}},
+        figs={"girl": {"walk": {"via": [[8.0, 0.0, 4.5], [13.0, 0.0, 4.3]], "frames": [0, 44]}, "facing": -90}},
         acts={"girl": [{"kind": "expr", "f": 4, "expr": "worried"}, {"kind": "headDrop", "f": "@dark", "len": 28}]},
         compose={"see": [{"id": "girl", "f": [6, "end"]}], "open": False})
 
     # 13 Morning: whole square full of flowers.
-    sb.add_shot("13", set_name="square", subject="girl", shot="wide",
+    sb.add_shot("13", set_name="square", cut=True, subject="girl", shot="wide",
         card="Purpose=morning square full of flowers | Size=wide establishing | Continuity=girl enters flower square",
         figs={
             "girl": {"walk": {"via": [[-8.0, 0.0, 4.5], [-1.0, 0.0, 4.4]], "frames": [0, 42]}, "facing": -90, "look": "cam"},
@@ -202,24 +204,25 @@ def build_autokey(proj_dir: Path) -> None:
             "girl": [{"kind": "expr", "f": "@full", "expr": "shock"}],
             "hero": [{"kind": "expr", "f": 0, "expr": "sad", "len": 60}],
         },
-        compose={"see": [{"id": "girl", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "girl", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "girl", "start": 0, "end": "end", "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 54, "fovTo": 50, "headroom": 0.3}]})
 
     # 14 Festival today; nobody can cross the flowers.
     sb.add_shot("14", set_name="square", subject="girl", shot="three_quarter",
         card="Purpose=festival today behind the flower wall | Size=medium | Continuity=sign right of girl, elder at clock tower",
         figs={
-            "girl": {"at": [-1.0, 0.0, 4.4], "facing": -55, "look": "elder1"},
-            "elder1": {"at": [3.2, 0.0, 3.4], "facing": 130, "look": "girl"},
+            "girl": {"at": [-1.0, 0.0, 4.4], "facing": -55, "look": "eld1"},
+            "eld1": {"at": [3.2, 0.0, 3.4], "facing": 130, "look": "girl"},
         },
         acts={
             "girl": [{"kind": "point", "f": "@festival", "target": spots["festival_at"], "len": 24}],
-            "elder1": [{"kind": "headShake", "f": "@cross", "len": 26}],
+            "eld1": [{"kind": "headShake", "f": "@cross", "len": 26}],
         },
         raw={"signs": festival_sign},
         compose={"see": [{"id": "girl", "f": [4, "end"]}], "open": False})
 
     # 15 She pulls at the flowers; more grow back.
-    sb.add_shot("15", set_name="square", subject="girl", shot="medium",
+    sb.add_shot("15", set_name="square", subject="girl", shot="medium", azimuth=165, azimuth_to=175,
         card="Purpose=pulling flowers, they grow back | Size=medium | Continuity=kneeling at flower bed",
         figs={"girl": {"walk": {"via": [[-1.0, 0.0, 4.4], [-1.4, 0.0, 2.9]], "frames": [0, 26]}, "facing": 171}},
         acts={
@@ -229,11 +232,11 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "girl", "f": [6, "end"]}], "open": False})
 
     # 16 Behind the bakery, her friend finds her hiding.
-    sb.add_shot("16", set_name="bakery", subject="two:girl,hero", shot="two_shot",
+    sb.add_shot("16", set_name="square", subject="two:girl,hero", shot="two_shot",
         card="Purpose=friend finds her hiding behind bakery | Size=two-shot | Continuity=porch side",
         figs={
-            "girl": {"at": [-2.0, 0.0, 1.5], "facing": -35, "look": "hero"},
-            "hero": {"walk": {"via": [[5.0, 0.0, 3.6], [0.2, 0.0, 2.6]], "frames": [0, 40]}, "facing": 75, "look": "girl"},
+            "girl": {"at": [-2.0, 0.0, 2.8], "facing": -35, "look": "hero"},
+            "hero": {"walk": {"via": [[5.0, 0.0, 3.6], [0.2, 0.0, 3.2]], "frames": [0, 40]}, "facing": 75, "look": "girl"},
         },
         acts={
             "girl": [{"kind": "expr", "f": "@hiding", "expr": "shock"}, {"kind": "headDrop", "f": 18, "len": 26}],
@@ -242,14 +245,14 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "girl", "f": [6, "end"]}, {"id": "hero", "f": [10, "end"]}], "open": False})
 
     # 17 He holds out his hand quietly.
-    sb.add_shot("17", set_name="bakery", subject="two:girl,hero", shot="medium",
+    sb.add_shot("17", set_name="square", subject="two:girl,hero", shot="medium",
         card="Purpose=quiet hand offered, no shouting | Size=medium two-shot | Continuity=hero reach to girl",
         figs={
-            "girl": {"at": [-2.0, 0.0, 1.5], "facing": -35, "look": "hero"},
-            "hero": {"at": [0.2, 0.0, 2.6], "facing": 60, "look": "girl"},
+            "girl": {"at": [-2.0, 0.0, 2.8], "facing": -35, "look": "hero"},
+            "hero": {"at": [0.2, 0.0, 3.2], "facing": 60, "look": "girl"},
         },
         acts={
-            "hero": [{"kind": "reach", "f": "@hand", "target": [-2.0, 0.8, 1.5], "len": 34}],
+            "hero": [{"kind": "reach", "f": "@hand", "target": [-2.0, 0.8, 2.8], "len": 34}],
             "girl": [{"kind": "expr", "f": "@quietly", "expr": "sad"}, {"kind": "nod", "f": 36, "len": 18}],
         },
         compose={"see": [{"id": "girl", "f": [4, "end"]}, {"id": "hero", "f": [4, "end"]}], "open": False})
@@ -258,23 +261,24 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("18", set_name="square", subject="two:girl,hero", shot="wide",
         card="Purpose=walk to elder, truth told | Size=wide tracking | Continuity=pair east toward clock tower",
         figs={
-            "girl": {"walk": {"via": [[-9.0, 0.0, 4.5], [-0.5, 0.0, 4.3]], "frames": [0, 52]}, "facing": -90, "look": "elder1"},
-            "hero": {"walk": {"via": [[-7.4, 0.0, 4.1], [1.1, 0.0, 3.9]], "frames": [0, 52]}, "facing": -90, "look": "elder1"},
-            "elder1": {"at": [3.2, 0.0, 3.4], "facing": 130, "look": "girl"},
+            "girl": {"walk": {"via": [[-2.0, 0.0, 2.8], [0.6, 0.0, 3.8]], "frames": [0, 52]}, "facing": -90, "look": "eld1"},
+            "hero": {"walk": {"via": [[0.2, 0.0, 3.2], [1.0, 0.0, 4.2]], "frames": [0, 52]}, "facing": -90, "look": "eld1"},
+            "eld1": {"at": [3.2, 0.0, 3.4], "facing": 130, "look": "girl"},
         },
         acts={
             "girl": [{"kind": "headDrop", "f": "@truth", "len": 30}, {"kind": "expr", "f": "@truth", "expr": "sad"}],
-            "elder1": [{"kind": "expr", "f": 30, "expr": "worried"}],
+            "eld1": [{"kind": "expr", "f": 30, "expr": "worried"}],
         },
-        compose={"see": [{"id": "girl", "f": [6, "end"]}], "open": False})
+        compose={"see": [{"id": "girl", "f": [6, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [1.2, 0.7, 3.8], "facing": 0, "h": 2.0, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": -4, "fov": 60, "fovTo": 60, "headroom": 0.36}]})
 
     # 19 It was an accident, caught helping.
-    sb.add_shot("19", set_name="square", subject="hero", shot="medium",
+    sb.add_shot("19", set_name="square", subject="hero", shot="medium", azimuth=-16, azimuth_to=-10,
         card="Purpose=friend explains: accident while helping | Size=medium | Continuity=hero presents toward elder",
         figs={
-            "hero": {"at": [0.2, 0.0, 4.3], "facing": -60, "look": "elder1"},
-            "girl": {"at": [1.4, 0.0, 3.9], "facing": -55, "look": "hero"},
-            "elder1": {"at": [3.2, 0.0, 3.4], "facing": 125, "look": "hero"},
+            "hero": {"at": [1.0, 0.0, 4.2], "facing": -60, "look": "eld1"},
+            "girl": {"at": [1.2, 0.0, 3.8], "facing": -55, "look": "hero"},
+            "eld1": {"at": [3.2, 0.0, 3.4], "facing": 125, "look": "hero"},
         },
         acts={
             "hero": [{"kind": "present", "f": "@help", "len": 30}, {"kind": "headShake", "f": 20, "len": 20}],
@@ -283,19 +287,20 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "hero", "f": [4, "end"]}], "open": False})
 
     # 20 Rival comes back; elder believes them both.
-    sb.add_shot("20", set_name="square", subject="two:elder1,rival", shot="two_shot",
+    sb.add_shot("20", set_name="square", subject={"at": [0.8, 0.7, 3.6], "facing": 0, "h": 2.2, "min_d": 11.0}, shot="two_shot",
         card="Purpose=rival returns, elder believes them | Size=two-shot | Continuity=elder centre, rival right",
         figs={
-            "rival": {"walk": {"via": [[-8.0, 0.0, 3.8], [-1.6, 0.0, 3.9]], "frames": [0, 42]}, "facing": -70, "look": "elder1"},
-            "elder1": {"at": [3.2, 0.0, 3.4], "facing": 120, "look": "rival"},
-            "girl": {"at": [1.6, 0.0, 4.1], "facing": -50, "look": "rival"},
+            "rival": {"walk": {"via": [[-3.2, 0.0, 3.8], [-1.6, 0.0, 3.9]], "frames": [0, 36]}, "facing": -70, "look": "eld1"},
+            "eld1": {"at": [3.2, 0.0, 3.4], "facing": 120, "look": "rival"},
+            "girl": {"at": [1.6, 0.0, 2.9], "facing": -50, "look": "rival"},
         },
         acts={
-            "elder1": [{"kind": "nod", "f": "@believed", "len": 26}, {"kind": "badge", "f": "@believed", "len": 30, "badge": "!"}],
+            "eld1": [{"kind": "nod", "f": "@believed", "len": 26}, {"kind": "badge", "f": "@believed", "len": 30, "badge": "!"}],
             "rival": [{"kind": "expr", "f": "@back", "expr": "sad"}, {"kind": "headDrop", "f": "@back", "len": 26}],
             "girl": [{"kind": "expr", "f": "@both", "expr": "relief"}],
         },
-        compose={"see": [{"id": "elder1", "f": [4, "end"]}, {"id": "rival", "f": [10, "end"]}], "open": False})
+        compose={"see": [{"id": "eld1", "f": [4, "end"]}, {"id": "rival", "f": [10, "end"]}], "open": False},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [0.8, 0.7, 3.6], "facing": 0, "h": 2.2, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]})
 
     # 21 Flowers wilted, except one in her hand.
     sb.add_shot("21", set_name="square-wilted", subject="girl", shot="medium",
@@ -334,11 +339,11 @@ def build_autokey(proj_dir: Path) -> None:
         figs={
             "girl": {"walk": {"via": [[0.5, 0.0, 4.3], [0.5, 0.0, 5.2]], "frames": [0, 26]}, "facing": 0, "look": "cam"},
             "hero": {"at": [2.2, 0.0, 4.0], "facing": 40, "look": "girl"},
-            "elder1": {"at": [3.2, 0.0, 3.4], "facing": 125, "look": "girl"},
+            "eld1": {"at": [3.2, 0.0, 3.4], "facing": 125, "look": "girl"},
         },
         acts={
             "girl": [{"kind": "present", "f": "@truth", "len": 34}, {"kind": "expr", "f": "@finally", "expr": "happy"}],
-            "elder1": [{"kind": "nod", "f": "@everyone", "len": 20}],
+            "eld1": [{"kind": "nod", "f": "@everyone", "len": 20}],
         },
         compose={"see": [{"id": "girl", "f": [4, "end"]}], "open": False})
 
