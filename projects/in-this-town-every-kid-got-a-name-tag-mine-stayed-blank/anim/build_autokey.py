@@ -141,7 +141,7 @@ def main() -> None:
         },
         props=[{"id": "gtag", "item": "name_tag", "heldBy": "golem"}],
         raw={"tags": ["lead:kid", "ignore:vkid2", "exit:vkid1@0-end"]},
-        compose={"see": [{"id": "kid", "f": [8, "end"]}, {"id": "golem", "f": [8, 22]}], "open": False},
+        compose={"see": [{"id": "kid", "f": [8, "end"]}, {"id": "golem", "f": [8, 14]}], "open": False},
         cam_overrides={
             "shots": [
                 {"shot": "two_shot", "move": "cut", "subject": {"at": [-14.8, 0.8, 3.8], "facing": 0, "h": 2.7, "min_d": 9.8}, "start": 0, "end": "@hoping", "size": "wide", "azimuth": 4, "azimuthTo": 14, "elevation": 8, "elevationTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.34},
@@ -166,7 +166,7 @@ def main() -> None:
         },
         props=[{"id": "gtag", "item": "name_tag", "heldBy": "golem"}],
         raw={"tags": ["lead:kid", "exit:golem@28-end", "ignore:vkid2"]},
-        compose={"see": [{"id": "golem", "f": [14, 28]}, {"id": "kid", "f": [44, "end"]}], "open": False},
+        compose={"see": [{"id": "golem", "f": [14, 22]}, {"id": "kid", "f": [44, "end"]}], "open": False},
         cam_overrides={
             "shots": [
                 {"shot": "low_angle", "move": "cut", "subject": {"at": [-13.4, 0.8, 3.7], "facing": 0, "h": 2.7, "min_d": 7.6}, "start": 0, "end": "@stared", "size": "wide", "azimuth": -18, "azimuthTo": 8, "elevation": -6, "elevationTo": -10, "fov": 54, "fovTo": 48, "headroom": 0.34},
@@ -255,7 +255,7 @@ def main() -> None:
         subject="kid",
         card="vkid1/vkid2 waving cheerfully -> crisp cut at @copying (~f60) onto kid copying their waves",
         figs={
-            "kid": {"walk": {"via": [[-14.2, 0.0, 3.8], [-5.2, 0.0, 3.4]], "frames": [0, 56]}, "facing": -90, "look": "vkid1"},
+            "kid": {"walk": {"via": [[-14.2, 0.0, 3.8], [-5.2, 0.0, 3.4]], "frames": [0, 34]}, "facing": -90, "look": "vkid1"},
             "vkid1": {"at": [-3.0, 0.0, 2.5], "facing": 40, "look": "vkid2"},
             "vkid2": {"at": [-1.2, 0.0, 2.3], "facing": -40, "look": "vkid1"},
         },
@@ -264,16 +264,16 @@ def main() -> None:
             "vkid2": [{"kind": "wave", "f": 14, "side": "l", "len": 45}, {"kind": "expr", "f": 0, "expr": "happy", "len": 113}],
             "kid": [
                 {"kind": "expr", "f": 0, "expr": "happy", "len": 113},
-                {"kind": "wave", "f": "@copying", "side": "r", "len": 42},
-                {"kind": "wave", "f": "@copying", "side": "l", "len": 42},
+                {"kind": "wave", "f": "@copying + 22", "side": "r", "len": 42},
+                {"kind": "wave", "f": "@copying + 22", "side": "l", "len": 42},
             ],
         },
         raw={"tags": ["lead:kid", "exit:kid@0-68", "exit:vkid1@48-end", "exit:vkid2@48-end"]},
-        compose={"see": [{"id": "vkid1", "f": [8, 46]}, {"id": "kid", "f": [68, "end"]}], "open": False},
+        compose={"see": [{"id": "vkid1", "f": [8, "@copying + 21"]}, {"id": "kid", "f": [68, "end"]}], "open": False},
         cam_overrides={
             "shots": [
-                {"shot": "wide", "move": "cut", "subject": {"at": [-2.1, 0.5, 2.4], "facing": 0, "h": 1.4, "min_d": 5.8}, "start": 0, "end": "@copying", "azimuth": -12, "azimuthTo": 12, "fov": 50, "fovTo": 46, "headroom": 0.28},
-                {"shot": "medium", "move": "cut", "subject": "kid", "start": "@copying", "size": "full", "sizeTo": "medium", "azimuth": -22, "azimuthTo": -10, "fov": 46, "fovTo": 40, "headroom": 0.26},
+                {"shot": "wide", "move": "cut", "subject": {"at": [-2.1, 0.5, 2.4], "facing": 0, "h": 1.4, "min_d": 5.8}, "start": 0, "end": "@copying + 22", "azimuth": -12, "azimuthTo": 12, "fov": 50, "fovTo": 46, "headroom": 0.28},
+                {"shot": "medium", "move": "cut", "subject": "kid", "start": "@copying + 22", "size": "full", "sizeTo": "medium", "azimuth": -22, "azimuthTo": -10, "fov": 46, "fovTo": 40, "headroom": 0.26},
             ]
         },
     )
@@ -315,7 +315,7 @@ def main() -> None:
         subject="kid",
         card="Kid carries warm bakery bread -> offers toward elder1 & mom with wide generous headroom",
         figs={
-            "kid": {"walk": {"via": [[1.2, 0.0, 3.0], [9.6, 0.0, 1.8], [12.4, 0.0, 2.2]], "frames": [0, 50]}, "facing": -90, "look": "elder1"},
+            "kid": {"walk": {"via": [[1.2, 0.0, 3.0], [9.6, 0.0, 1.8], [12.4, 0.0, 2.2]], "frames": [0, 23]}, "facing": -90, "look": "elder1"},
             "elder1": {"at": [14.2, 0.0, 2.1], "facing": 85, "look": "kid"},
             "mom": {"at": [15.4, 0.0, 3.1], "facing": 75, "look": "kid"},
         },
@@ -331,7 +331,7 @@ def main() -> None:
         cam_overrides={
             "shots": [
                 {"shot": "wide", "subject": "kid", "start": 0, "end": "@share", "size": "wide", "azimuth": -30, "azimuthTo": -14, "fov": 54, "fovTo": 50, "headroom": 0.36},
-                {"shot": "two_shot", "move": "cut", "subject": {"at": [13.0, 0.6, 2.2], "facing": 0, "h": 2.0, "min_d": 7.6}, "start": "@share", "size": "wide", "azimuth": -18, "azimuthTo": -8, "fov": 56, "fovTo": 52, "headroom": 0.36},
+                {"shot": "two_shot", "move": "cut", "subject": {"at": [13.0, 0.6, 2.2], "facing": 0, "h": 2.0, "min_d": 9.2}, "start": "@share", "size": "wide", "azimuth": -26, "azimuthTo": -14, "fov": 58, "fovTo": 54, "headroom": 0.36},
             ]
         },
     )
@@ -645,7 +645,7 @@ def main() -> None:
             "glints": [{"actor": "kid", "f": "@handed", "kind": "joy"}],
             "tags": ["lead:kid", "ignore:vkid1", "ignore:elder1", "ignore:mom"],
         },
-        compose={"see": [{"id": "kid", "f": [8, "end"]}, {"id": "golem", "f": [12, "end"]}], "open": False},
+        compose={"see": [{"id": "kid", "f": [8, "end"]}, {"id": "golem", "f": [32, "end"]}], "open": False},
         cam_overrides={
             "shots": [
                 {"shot": "wide", "subject": {"at": [4.0, 0.6, 3.1], "facing": 0, "h": 2.7, "min_d": 6.2}, "start": 0, "end": "@handed", "azimuth": -14, "azimuthTo": 12, "elevation": 6, "elevationTo": 4, "fov": 52, "fovTo": 46, "headroom": 0.30},
@@ -739,7 +739,7 @@ def main() -> None:
         cam_overrides={
             "shots": [
                 {"shot": "low_angle", "move": "cut", "subject": "golem", "start": 0, "end": "@knocking", "size": "wide", "azimuth": -26, "azimuthTo": -10, "elevation": -6, "elevationTo": -8, "fov": 52, "fovTo": 48, "headroom": 0.32},
-                {"shot": "wide", "move": "cut", "subject": {"at": [9.2, 1.3, 3.0], "facing": 0, "h": 3.0, "min_d": 8.6}, "start": "@knocking", "azimuth": -12, "azimuthTo": 14, "elevation": 8, "elevationTo": 10, "fov": 54, "fovTo": 50, "headroom": 0.36},
+                {"shot": "wide", "move": "cut", "subject": {"at": [9.2, 1.3, 3.0], "facing": 0, "h": 3.0, "min_d": 9.6}, "start": "@knocking", "azimuth": -4, "azimuthTo": 10, "elevation": 8, "elevationTo": 10, "fov": 56, "fovTo": 52, "headroom": 0.36},
             ]
         },
     )
@@ -875,11 +875,11 @@ def main() -> None:
         subject="kid",
         card="Kid sprints from [13.5,0,4.4] under lantern -> waves both arms -> EVERY zombie chases kid East!",
         figs={
-            "kid": {"walk": {"via": [[13.5, 0.0, 4.4], [15.0, 0.0, 2.8], [29.0, 0.0, 4.6]], "frames": [0, 110]}, "facing": -90, "gait": "run", "look": "z4"},
-            "z4": {"walk": {"via": [[8.8, 0.0, 2.8], [13.5, 0.0, 3.2], [24.0, 0.0, 4.2]], "frames": [18, 110]}, "facing": -90, "gait": "run"},
-            "z5": {"walk": {"via": [[5.4, 0.0, 2.6], [12.0, 0.0, 2.8], [22.0, 0.0, 3.8]], "frames": [24, 110]}, "facing": -90, "gait": "run"},
-            "z6": {"walk": {"via": [[5.8, 0.0, 2.0], [11.5, 0.0, 3.8], [21.5, 0.0, 4.8]], "frames": [28, 110]}, "facing": -90, "gait": "run"},
-            "z7": {"walk": {"via": [[6.8, 0.0, 1.8], [11.0, 0.0, 2.2], [20.5, 0.0, 3.2]], "frames": [32, 110]}, "facing": -90, "gait": "run"},
+            "kid": {"walk": {"via": [[13.5, 0.0, 4.4], [15.0, 0.0, 2.8], [29.0, 0.0, 4.6]], "frames": [0, 78]}, "facing": -90, "gait": "run", "look": "z4"},
+            "z4": {"walk": {"via": [[8.8, 0.0, 2.8], [13.5, 0.0, 3.2], [24.0, 0.0, 4.2]], "frames": [18, 78]}, "facing": -90, "gait": "run"},
+            "z5": {"walk": {"via": [[5.4, 0.0, 2.6], [12.0, 0.0, 2.8], [22.0, 0.0, 3.8]], "frames": [24, 78]}, "facing": -90, "gait": "run"},
+            "z6": {"walk": {"via": [[5.8, 0.0, 2.0], [11.5, 0.0, 3.8], [21.5, 0.0, 4.8]], "frames": [28, 78]}, "facing": -90, "gait": "run"},
+            "z7": {"walk": {"via": [[6.8, 0.0, 1.8], [11.0, 0.0, 2.2], [20.5, 0.0, 3.2]], "frames": [32, 78]}, "facing": -90, "gait": "run"},
             "golem-cracked": {"at": [6.9, 0.0, 3.5], "facing": -90, "tilt": [32, -8]},
         },
         acts={
@@ -898,7 +898,7 @@ def main() -> None:
         compose={"see": [{"id": "kid", "f": [6, "@chased"]}, {"id": "z4", "f": ["@chased", "end"]}], "open": False},
         cam_overrides={
             "shots": [
-                {"shot": "medium", "subject": "kid", "start": 0, "end": "@chased", "size": "wide", "azimuth": -24, "azimuthTo": -12, "fov": 48, "fovTo": 44, "headroom": 0.28},
+                {"shot": "medium", "subject": "kid", "start": 0, "end": "@chased", "size": "wide", "azimuth": -16, "azimuthTo": -8, "fov": 54, "fovTo": 50, "headroom": 0.28},
                 {"shot": "wide", "subject": "two:kid,z4", "start": "@chased", "blend": 0.22, "size": "wide", "azimuth": -26, "azimuthTo": -10, "elevation": 12, "elevationTo": 8, "fov": 56, "fovTo": 50, "headroom": 0.30},
             ]
         },
@@ -1013,7 +1013,7 @@ def main() -> None:
         cam_overrides={
             "shots": [
                 {"shot": "wide", "subject": {"at": [33.8, 0.6, 4.2], "facing": 0, "h": 2.8, "min_d": 13.0}, "start": 0, "end": "@pit", "size": "wide", "azimuth": -6, "azimuthTo": 6, "elevation": 16, "elevationTo": 12, "fov": 62, "fovTo": 58, "headroom": 0.40},
-                {"shot": "high_angle", "subject": {"at": [35.0, -0.5, 4.0], "facing": 0, "h": 2.2, "min_d": 6.4}, "start": "@pit", "blend": 0.20, "azimuth": -16, "azimuthTo": 14, "elevation": 32, "elevationTo": 26, "fov": 52, "fovTo": 48, "headroom": 0.30, "keepAngle": True},
+                {"shot": "high_angle", "subject": {"at": [36.2, -0.5, 4.2], "facing": 0, "h": 2.2, "min_d": 10.5}, "start": "@pit", "blend": 0.20, "azimuth": -4, "azimuthTo": 6, "elevation": 32, "elevationTo": 26, "fov": 58, "fovTo": 54, "headroom": 0.30, "keepAngle": True},
             ]
         },
     )

@@ -571,7 +571,7 @@
       "id": "golem",
       "f": [
        8,
-       22
+       14
       ]
      }
     ],
@@ -685,7 +685,7 @@
       "id": "golem",
       "f": [
        14,
-       28
+       22
       ]
      },
      {
@@ -1040,7 +1040,7 @@
        "min_d": 5.8
       },
       "start": 0,
-      "end": "@copying",
+      "end": "@copying + 22",
       "azimuth": -12,
       "azimuthTo": 12,
       "fov": 50,
@@ -1051,7 +1051,7 @@
       "shot": "medium",
       "move": "cut",
       "subject": "kid",
-      "start": "@copying",
+      "start": "@copying + 22",
       "size": "full",
       "sizeTo": "medium",
       "azimuth": -22,
@@ -1078,7 +1078,7 @@
        ]
       ],
       "start": 0,
-      "speed": 0.1609
+      "speed": 0.265
      },
      "facing": -90,
      "look": "vkid1"
@@ -1140,13 +1140,13 @@
      },
      {
       "kind": "wave",
-      "f": "@copying",
+      "f": "@copying + 22",
       "side": "r",
       "len": 42
      },
      {
       "kind": "wave",
-      "f": "@copying",
+      "f": "@copying + 22",
       "side": "l",
       "len": 42
      }
@@ -1168,7 +1168,7 @@
       "id": "vkid1",
       "f": [
        8,
-       46
+       "@copying + 21"
       ]
      },
      {
@@ -1393,14 +1393,14 @@
        ],
        "facing": 0,
        "h": 2.0,
-       "min_d": 7.6
+       "min_d": 9.2
       },
       "start": "@share",
       "size": "wide",
-      "azimuth": -18,
-      "azimuthTo": -8,
-      "fov": 56,
-      "fovTo": 52,
+      "azimuth": -26,
+      "azimuthTo": -14,
+      "fov": 58,
+      "fovTo": 54,
       "headroom": 0.36
      }
     ]
@@ -1426,7 +1426,7 @@
        ]
       ],
       "start": 0,
-      "speed": 0.2263
+      "speed": 0.4919
      },
      "facing": -90,
      "look": "elder1"
@@ -2919,7 +2919,7 @@
      {
       "id": "golem",
       "f": [
-       12,
+       32,
        "end"
       ]
      }
@@ -3233,15 +3233,15 @@
        ],
        "facing": 0,
        "h": 3.0,
-       "min_d": 8.6
+       "min_d": 9.6
       },
       "start": "@knocking",
-      "azimuth": -12,
-      "azimuthTo": 14,
+      "azimuth": -4,
+      "azimuthTo": 10,
       "elevation": 8,
       "elevationTo": 10,
-      "fov": 54,
-      "fovTo": 50,
+      "fov": 56,
+      "fovTo": 52,
       "headroom": 0.36
      }
     ]
@@ -4274,10 +4274,10 @@
       "start": 0,
       "end": "@chased",
       "size": "wide",
-      "azimuth": -24,
-      "azimuthTo": -12,
-      "fov": 48,
-      "fovTo": 44,
+      "azimuth": -16,
+      "azimuthTo": -8,
+      "fov": 54,
+      "fovTo": 50,
       "headroom": 0.28
      },
      {
@@ -4317,7 +4317,7 @@
        ]
       ],
       "start": 0,
-      "speed": 0.1483
+      "speed": 0.2091
      },
      "facing": -90,
      "gait": "run",
@@ -4343,7 +4343,7 @@
        ]
       ],
       "start": 18,
-      "speed": 0.1659
+      "speed": 0.2544
      },
      "facing": -90,
      "gait": "run"
@@ -4368,7 +4368,7 @@
        ]
       ],
       "start": 24,
-      "speed": 0.1936
+      "speed": 0.3084
      },
      "facing": -90,
      "gait": "run"
@@ -4393,7 +4393,7 @@
        ]
       ],
       "start": 28,
-      "speed": 0.1955
+      "speed": 0.3205
      },
      "facing": -90,
      "gait": "run"
@@ -4418,7 +4418,7 @@
        ]
       ],
       "start": 32,
-      "speed": 0.1766
+      "speed": 0.2994
      },
      "facing": -90,
      "gait": "run"
@@ -4724,22 +4724,22 @@
       "shot": "high_angle",
       "subject": {
        "at": [
-        35.0,
+        36.2,
         -0.5,
-        4.0
+        4.2
        ],
        "facing": 0,
        "h": 2.2,
-       "min_d": 6.4
+       "min_d": 10.5
       },
       "start": "@pit",
       "blend": 0.2,
-      "azimuth": -16,
-      "azimuthTo": 14,
+      "azimuth": -4,
+      "azimuthTo": 6,
       "elevation": 32,
       "elevationTo": 26,
-      "fov": 52,
-      "fovTo": 48,
+      "fov": 58,
+      "fovTo": 54,
       "headroom": 0.3,
       "keepAngle": true
      }
