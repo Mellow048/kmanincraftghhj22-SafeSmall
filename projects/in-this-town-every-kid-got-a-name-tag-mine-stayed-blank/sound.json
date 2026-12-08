@@ -279,7 +279,69 @@
     {
       "cue": "36",
       "sfx": "cheer",
-      "word": "belong"
+      "word": "belong",
+      "repeat": 2,
+      "every": 0.5
+    },
+    {
+      "cue": "33",
+      "word": "opened",
+      "sfx": "step_stone",
+      "repeat": 2,
+      "every": 0.28,
+      "trim": -2
+    },
+    {
+      "cue": "33",
+      "word": "stared",
+      "sfx": "pop",
+      "trim": -4
+    },
+    {
+      "cue": "34",
+      "word": "walked",
+      "sfx": "step_stone",
+      "repeat": 3,
+      "every": 0.3,
+      "trim": -3
+    },
+    {
+      "cue": "34",
+      "word": "home",
+      "sfx": "slide_up",
+      "trim": -6
+    },
+    {
+      "cue": "34",
+      "word": "tall",
+      "sfx": "ding",
+      "trim": -8
+    },
+    {
+      "cue": "35",
+      "word": "sunrise",
+      "sfx": "sparkle",
+      "trim": -4
+    },
+    {
+      "cue": "35",
+      "word": "nobody",
+      "sfx": "pop",
+      "repeat": 2,
+      "every": 0.25,
+      "trim": -3
+    },
+    {
+      "cue": "35",
+      "word": "blank",
+      "sfx": "blink",
+      "trim": -4
+    },
+    {
+      "cue": "36",
+      "word": "name",
+      "sfx": "chime",
+      "trim": -8
     }
   ]
 }
