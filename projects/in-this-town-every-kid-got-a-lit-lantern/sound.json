@@ -1,0 +1,295 @@
+{
+  "film": "in-this-town-every-kid-got-a-lit-lantern",
+  "music": {
+    "track": "assets/music/InThisTownMusic.aac",
+    "gain": -16,
+    "sections": [
+      {
+        "from": "01",
+        "mood": "town",
+        "track": "assets/music/InThisTownMusic.aac",
+        "gain": 0
+      },
+      {
+        "from": "05",
+        "mood": "curious",
+        "gain": -1.5
+      },
+      {
+        "from": "20",
+        "mood": "sad",
+        "track": "assets/music/in_this_town_sad.m4a",
+        "loop": false,
+        "gain": -1
+      },
+      {
+        "from": "28",
+        "mood": "town",
+        "track": "assets/music/InThisTownMusic.aac",
+        "gain": 0
+      }
+    ]
+  },
+  "beds": [
+    {
+      "from": "01",
+      "to": "16",
+      "bed": "village",
+      "gain": -26
+    },
+    {
+      "from": "17",
+      "to": "27",
+      "bed": "night",
+      "gain": -24
+    },
+    {
+      "from": "28",
+      "to": "30",
+      "bed": "crowd",
+      "gain": -24
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "01",
+      "sfx": "sting"
+    },
+    {
+      "cue": "01",
+      "word": "lantern",
+      "sfx": "sparkle",
+      "trim": -4
+    },
+    {
+      "cue": "02",
+      "word": "cracked.",
+      "sfx": "pop",
+      "trim": -3
+    },
+    {
+      "cue": "03",
+      "word": "lit",
+      "sfx": "chime",
+      "trim": -3
+    },
+    {
+      "cue": "04",
+      "word": "by",
+      "sfx": "pop",
+      "repeat": 2,
+      "every": 0.3,
+      "trim": -3
+    },
+    {
+      "cue": "05",
+      "word": "crack.",
+      "sfx": "sting",
+      "trim": -3
+    },
+    {
+      "cue": "06",
+      "word": "away.",
+      "sfx": "whoosh",
+      "trim": -2
+    },
+    {
+      "cue": "07",
+      "word": "catch.",
+      "sfx": "sparkle",
+      "trim": -3
+    },
+    {
+      "cue": "08",
+      "word": "second,",
+      "sfx": "ding",
+      "trim": -4
+    },
+    {
+      "cue": "08",
+      "word": "killed",
+      "sfx": "drop",
+      "trim": -2
+    },
+    {
+      "cue": "09",
+      "word": "carried",
+      "sfx": "step_grass",
+      "repeat": 2,
+      "every": 0.28,
+      "trim": -3
+    },
+    {
+      "cue": "10",
+      "word": "shook",
+      "sfx": "bonk",
+      "trim": -3
+    },
+    {
+      "cue": "11",
+      "word": "wick",
+      "sfx": "plink",
+      "trim": -3
+    },
+    {
+      "cue": "12",
+      "word": "shook",
+      "sfx": "bonk",
+      "trim": -3
+    },
+    {
+      "cue": "13",
+      "word": "home",
+      "sfx": "step_stone",
+      "repeat": 3,
+      "every": 0.3,
+      "trim": -3
+    },
+    {
+      "cue": "14",
+      "word": "back",
+      "sfx": "heartbeat",
+      "trim": -3
+    },
+    {
+      "cue": "15",
+      "word": "pressed",
+      "sfx": "dig",
+      "trim": -3
+    },
+    {
+      "cue": "16",
+      "word": "glowing",
+      "sfx": "sparkle",
+      "repeat": 2,
+      "every": 0.35,
+      "trim": -4
+    },
+    {
+      "cue": "17",
+      "word": "bell",
+      "sfx": "bell",
+      "repeat": 3,
+      "every": 0.36,
+      "trim": -7
+    },
+    {
+      "cue": "17",
+      "word": "poured",
+      "sfx": "whoosh_low",
+      "trim": -2
+    },
+    {
+      "cue": "18",
+      "word": "swinging",
+      "sfx": "whoosh_low",
+      "repeat": 2,
+      "every": 0.38,
+      "trim": -2
+    },
+    {
+      "cue": "18",
+      "word": "arms",
+      "sfx": "hit",
+      "trim": -3
+    },
+    {
+      "cue": "19",
+      "word": "found",
+      "sfx": "pop",
+      "trim": -3
+    },
+    {
+      "cue": "19",
+      "word": "crying",
+      "sfx": "sting",
+      "trim": -3
+    },
+    {
+      "cue": "20",
+      "word": "gave",
+      "sfx": "chime",
+      "trim": -3
+    },
+    {
+      "cue": "21",
+      "word": "dark",
+      "sfx": "heartbeat",
+      "trim": -4
+    },
+    {
+      "cue": "21",
+      "word": "circled",
+      "sfx": "rustle",
+      "trim": -3
+    },
+    {
+      "cue": "22",
+      "word": "gate",
+      "sfx": "boom",
+      "trim": -6
+    },
+    {
+      "cue": "22",
+      "word": "cracking.",
+      "sfx": "crack",
+      "trim": -3
+    },
+    {
+      "cue": "23",
+      "word": "hid",
+      "sfx": "rustle",
+      "trim": -3
+    },
+    {
+      "cue": "24",
+      "word": "footsteps",
+      "sfx": "stomp",
+      "repeat": 2,
+      "every": 0.45,
+      "trim": -3
+    },
+    {
+      "cue": "25",
+      "word": "happened?",
+      "sfx": "blink",
+      "trim": -4
+    },
+    {
+      "cue": "26",
+      "word": "lit",
+      "sfx": "chime",
+      "trim": -3
+    },
+    {
+      "cue": "27",
+      "word": "glowing.",
+      "sfx": "sparkle",
+      "trim": -4
+    },
+    {
+      "cue": "28",
+      "word": "lit",
+      "sfx": "chime",
+      "trim": -3
+    },
+    {
+      "cue": "29",
+      "word": "smiled.",
+      "sfx": "ding",
+      "trim": -4
+    },
+    {
+      "cue": "30",
+      "word": "town,",
+      "sfx": "sparkle",
+      "trim": -4
+    },
+    {
+      "cue": "30",
+      "word": "home.",
+      "sfx": "cheer",
+      "trim": -3
+    }
+  ]
+}

@@ -1,0 +1,3607 @@
+{
+ "continuous": true,
+ "maxCuts": 3,
+ "shader": "default",
+ "cameraStyle": "in-this-town",
+ "captions": {
+  "style": "mc-pixel",
+  "y": 0.715,
+  "size": 1.05,
+  "letterCase": "upper",
+  "motion": "on-beat"
+ },
+ "cast": {
+  "kid": {
+   "mob": "skeleton",
+   "baby": true,
+   "h": 1.0
+  },
+  "vkid1": {
+   "mob": "villager",
+   "overlays": [
+    "type/plains"
+   ],
+   "baby": true,
+   "h": 1.0
+  },
+  "vkid2": {
+   "mob": "villager",
+   "overlays": [
+    "type/plains"
+   ],
+   "baby": true,
+   "h": 1.0
+  },
+  "golem": {
+   "mob": "iron_golem",
+   "h": 2.7
+  },
+  "golem-low": {
+   "mob": "iron_golem",
+   "overlays": [
+    "entity/iron_golem/iron_golem_crackiness_low"
+   ],
+   "h": 2.7
+  },
+  "golem-med": {
+   "mob": "iron_golem",
+   "overlays": [
+    "entity/iron_golem/iron_golem_crackiness_medium"
+   ],
+   "h": 2.7
+  },
+  "golem-high": {
+   "mob": "iron_golem",
+   "overlays": [
+    "entity/iron_golem/iron_golem_crackiness_high"
+   ],
+   "h": 2.7
+  },
+  "baker": {
+   "mob": "villager",
+   "overlays": [
+    "type/plains",
+    "profession/farmer"
+   ],
+   "h": 1.95
+  },
+  "cleric": {
+   "mob": "villager",
+   "overlays": [
+    "type/plains",
+    "profession/cleric"
+   ],
+   "h": 1.95
+  },
+  "z1": {
+   "mob": "zombie",
+   "h": 1.95
+  },
+  "z2": {
+   "mob": "zombie",
+   "h": 1.95
+  }
+ },
+ "shots": {
+  "01": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "wide",
+    "subject": "kid",
+    "headroom": 0.28,
+    "azimuth": -18,
+    "azimuthTo": -10
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      4.5
+     ],
+     "facing": -80,
+     "look": "cam"
+    },
+    "vkid1": {
+     "at": [
+      -4.5,
+      0.0,
+      4.3
+     ],
+     "facing": -85,
+     "look": "golem"
+    },
+    "vkid2": {
+     "at": [
+      -6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -85,
+     "look": "golem"
+    },
+    "golem": {
+     "walk": {
+      "via": [
+       [
+        -7.5,
+        0.0,
+        4.2
+       ],
+       [
+        -5.2,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0523
+     },
+     "facing": -90,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantg",
+     "item": "lantern",
+     "heldBy": "golem"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": 30,
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": 4,
+      "expr": "sad"
+     }
+    ],
+    "golem": [
+     {
+      "kind": "reach",
+      "f": "@lit",
+      "target": [
+       -4.5,
+       1.0,
+       4.3
+      ],
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "vkid1",
+      "f": 8,
+      "kind": "joy"
+     },
+     {
+      "actor": "vkid2",
+      "f": 4,
+      "kind": "joy"
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "02": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "prop_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      4.5
+     ],
+     "facing": 0,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@cracked",
+      "expr": "worried"
+     },
+     {
+      "kind": "headShake",
+      "f": "@cracked",
+      "len": 22
+     },
+     {
+      "kind": "badge",
+      "f": "@cracked",
+      "len": 26,
+      "badge": "?"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "03": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -7.5,
+      0.0,
+      4.2
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "golem": {
+     "walk": {
+      "via": [
+       [
+        -7.5,
+        0.0,
+        4.2
+       ],
+       [
+        -3.4,
+        0.0,
+        4.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0821
+     },
+     "facing": -90,
+     "look": "kid"
+    },
+    "vkid2": {
+     "at": [
+      -6.0,
+      0.0,
+      4.3
+     ],
+     "facing": -85,
+     "look": "golem"
+    },
+    "vkid1": {
+     "at": [
+      -4.5,
+      0.0,
+      4.3
+     ],
+     "facing": -85,
+     "look": "golem"
+    },
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      4.5
+     ],
+     "facing": -80,
+     "look": "golem"
+    }
+   },
+   "props": [
+    {
+     "id": "lantg",
+     "item": "lantern",
+     "heldBy": "golem"
+    },
+    {
+     "id": "lantv2",
+     "item": "lantern",
+     "heldBy": "vkid2"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    }
+   ],
+   "acts": {
+    "golem": [
+     {
+      "kind": "reach",
+      "f": "@lit",
+      "target": [
+       -4.5,
+       1.0,
+       4.3
+      ],
+      "len": 26
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "bounce",
+      "f": 30,
+      "n": 2,
+      "every": 12,
+      "hop": 0.22
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "vkid2": [
+      {
+       "f": 10,
+       "item": "lantv2"
+      }
+     ],
+     "vkid1": [
+      {
+       "f": 30,
+       "item": "lantv1"
+      }
+     ]
+    },
+    "glints": [
+     {
+      "actor": "vkid2",
+      "f": 10,
+      "kind": "joy"
+     },
+     {
+      "actor": "vkid1",
+      "f": 30,
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:golem@0-18",
+     "exit:vkid2@0-18",
+     "exit:vkid1@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "golem",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "04": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "medium",
+    "subject": "vkid1",
+    "headroom": 0.19,
+    "azimuth": 16,
+    "azimuthTo": 10,
+    "blend": 0.22
+   },
+   "figs": {
+    "vkid1": {
+     "at": [
+      -4.5,
+      0.0,
+      4.3
+     ],
+     "facing": 85,
+     "look": "golem"
+    },
+    "golem": {
+     "at": [
+      -5.6,
+      0.0,
+      4.3
+     ],
+     "facing": -75,
+     "look": "vkid1"
+    },
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      4.5
+     ],
+     "facing": 70,
+     "look": "vkid1"
+    }
+   },
+   "props": [
+    {
+     "id": "lantg",
+     "item": "lantern",
+     "heldBy": "golem"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    }
+   ],
+   "acts": {
+    "golem": [
+     {
+      "kind": "reach",
+      "f": "@by",
+      "target": [
+       -4.5,
+       1.0,
+       4.3
+      ],
+      "len": 26
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "bounce",
+      "f": "@by",
+      "n": 3,
+      "every": 12,
+      "hop": 0.25
+     },
+     {
+      "kind": "expr",
+      "f": "@by",
+      "expr": "happy"
+     }
+    ],
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@first",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "vkid1",
+      "f": "@by",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:vkid1@0-18",
+     "exit:golem@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "vkid1",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "05": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "two_shot",
+    "subject": "kid",
+    "headroom": 0.28,
+    "azimuth": -12,
+    "azimuthTo": -6,
+    "blend": 0.22
+   },
+   "figs": {
+    "golem": {
+     "at": [
+      -4.2,
+      0.0,
+      4.3
+     ],
+     "facing": -70,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      4.5
+     ],
+     "facing": 65,
+     "look": "golem"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantg",
+     "item": "lantern",
+     "heldBy": "golem"
+    }
+   ],
+   "acts": {
+    "golem": [
+     {
+      "kind": "headDrop",
+      "f": "@crack",
+      "len": 28
+     },
+     {
+      "kind": "reach",
+      "f": "@stopped",
+      "target": [
+       -3.0,
+       0.9,
+       4.9
+      ],
+      "len": 26
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@me",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:golem@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "golem",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "06": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "medium",
+    "subject": "golem",
+    "headroom": 0.19,
+    "azimuth": 18,
+    "azimuthTo": 12,
+    "blend": 0.22
+   },
+   "figs": {
+    "golem": {
+     "walk": {
+      "via": [
+       [
+        -4.2,
+        0.0,
+        4.3
+       ],
+       [
+        -9.0,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1143
+     },
+     "facing": 90,
+     "look": "cam"
+    },
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      4.5
+     ],
+     "facing": 80,
+     "look": "golem"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "golem": [
+     {
+      "kind": "headShake",
+      "f": "@shook",
+      "len": 30
+     }
+    ],
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@away",
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:golem@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "golem",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "07": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "two_shot",
+    "subject": "two:kid,vkid1",
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      4.5
+     ],
+     "facing": 75,
+     "look": "vkid1"
+    },
+    "vkid1": {
+     "at": [
+      -4.5,
+      0.0,
+      4.3
+     ],
+     "facing": -75,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@flames",
+      "target": [
+       -4.3,
+       1.0,
+       4.4
+      ],
+      "len": 34
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "expr",
+      "f": 6,
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "kid",
+      "f": "@catch",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:kid@0-18",
+     "exit:vkid1@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "vkid1",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "08": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      -3.0,
+      0.0,
+      4.5
+     ],
+     "facing": 0,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@lit",
+      "expr": "excited"
+     },
+     {
+      "kind": "expr",
+      "f": "@killed",
+      "expr": "sad"
+     },
+     {
+      "kind": "headDrop",
+      "f": "@killed",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "kid",
+      "f": "@lit",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "09": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "two_shot",
+    "subject": {
+     "at": [
+      -11.5,
+      0.0,
+      2.0
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -10,
+    "azimuthTo": -4,
+    "blend": 0.22
+   },
+   "figs": {
+    "baker": {
+     "at": [
+      -11.5,
+      0.0,
+      0.8
+     ],
+     "facing": 0,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      -11.5,
+      0.0,
+      3.2
+     ],
+     "facing": 180,
+     "look": "baker"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "present",
+      "f": "@clay",
+      "len": 30
+     },
+     {
+      "kind": "expr",
+      "f": "@begged",
+      "expr": "worried"
+     }
+    ],
+    "baker": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:baker@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "baker",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "10": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "medium",
+    "subject": "baker",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "baker": {
+     "at": [
+      -11.5,
+      0.0,
+      0.8
+     ],
+     "facing": 0,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      -11.5,
+      0.0,
+      3.2
+     ],
+     "facing": 180,
+     "look": "baker"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "baker": [
+     {
+      "kind": "headShake",
+      "f": "@shook",
+      "len": 30
+     }
+    ],
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@crack",
+      "len": 28
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:baker@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "baker",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "11": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "two_shot",
+    "subject": {
+     "at": [
+      10.25,
+      0.0,
+      3.65
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        8.0,
+        0.0,
+        4.3
+       ],
+       [
+        11.0,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0834
+     },
+     "facing": -90,
+     "look": "cleric"
+    },
+    "cleric": {
+     "at": [
+      12.5,
+      0.0,
+      3.0
+     ],
+     "facing": 115,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "present",
+      "f": "@wick",
+      "len": 28
+     }
+    ],
+    "cleric": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18",
+     "exit:cleric@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     },
+     {
+      "id": "cleric",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "12": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "medium",
+    "subject": "cleric",
+    "headroom": 0.19,
+    "azimuth": 16,
+    "azimuthTo": 10,
+    "blend": 0.22
+   },
+   "figs": {
+    "cleric": {
+     "at": [
+      12.5,
+      0.0,
+      3.0
+     ],
+     "facing": 115,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      11.0,
+      0.0,
+      4.2
+     ],
+     "facing": -70,
+     "look": "cleric"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "cleric": [
+     {
+      "kind": "point",
+      "f": "@crack",
+      "target": [
+       11.0,
+       0.9,
+       4.6
+      ],
+      "len": 26
+     },
+     {
+      "kind": "headShake",
+      "f": "@shook",
+      "len": 26
+     }
+    ],
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@too",
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:cleric@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "cleric",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "13": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "follow_rear",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": 162,
+    "azimuthTo": 172,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        2.0,
+        0.0,
+        4.5
+       ],
+       [
+        10.0,
+        0.0,
+        4.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1379
+     },
+     "facing": -90
+    },
+    "vkid1": {
+     "walk": {
+      "via": [
+       [
+        5.0,
+        0.0,
+        4.3
+       ],
+       [
+        13.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1379
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "vkid2": {
+     "walk": {
+      "via": [
+       [
+        6.5,
+        0.0,
+        4.3
+       ],
+       [
+        14.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1293
+     },
+     "facing": -90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    },
+    {
+     "id": "lantv2",
+     "item": "lantern",
+     "heldBy": "vkid2"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "headDrop",
+      "f": "@dark",
+      "len": 34
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "vkid1",
+      "f": 6,
+      "kind": "joy"
+     },
+     {
+      "actor": "vkid2",
+      "f": 10,
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:kid@0-18",
+     "exit:vkid1@0-18",
+     "exit:vkid2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "14": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      -2.0,
+      0.0,
+      4.2
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "golem": {
+     "walk": {
+      "via": [
+       [
+        -2.0,
+        0.0,
+        4.2
+       ],
+       [
+        5.2,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1565
+     },
+     "facing": -90,
+     "look": "kid"
+    },
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        10.0,
+        0.0,
+        4.4
+       ],
+       [
+        11.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.04
+     },
+     "facing": -90,
+     "look": "golem"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantg",
+     "item": "lantern",
+     "heldBy": "golem"
+    },
+    {
+     "id": "clay",
+     "item": "clay_ball",
+     "heldBy": "golem"
+    }
+   ],
+   "acts": {
+    "golem": [
+     {
+      "kind": "reach",
+      "f": "@back",
+      "target": [
+       11.0,
+       1.0,
+       4.3
+      ],
+      "len": 24
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@back",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:golem@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "golem",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "15": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "medium",
+    "subject": "two:golem,kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "golem": {
+     "at": [
+      9.8,
+      0.0,
+      4.3
+     ],
+     "facing": -80,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      11.0,
+      0.0,
+      4.3
+     ],
+     "facing": 75,
+     "look": "golem"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "clay",
+     "item": "clay_ball",
+     "heldBy": "golem"
+    }
+   ],
+   "acts": {
+    "golem": [
+     {
+      "kind": "place",
+      "f": "@pressed",
+      "target": [
+       11.0,
+       0.9,
+       4.7
+      ],
+      "len": 30
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@took",
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "kid",
+      "f": 48,
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:golem@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "golem",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "16": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      11.0,
+      0.0,
+      4.3
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        11.0,
+        0.0,
+        4.3
+       ],
+       [
+        16.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0962
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "vkid1": {
+     "walk": {
+      "via": [
+       [
+        13.5,
+        0.0,
+        4.3
+       ],
+       [
+        18.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0865
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "vkid2": {
+     "walk": {
+      "via": [
+       [
+        15.0,
+        0.0,
+        4.3
+       ],
+       [
+        19.5,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0865
+     },
+     "facing": -90,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    },
+    {
+     "id": "lantv2",
+     "item": "lantern",
+     "heldBy": "vkid2"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@lit",
+      "expr": "happy_tears"
+     },
+     {
+      "kind": "bounce",
+      "f": "@glowing",
+      "n": 2,
+      "every": 13,
+      "hop": 0.22
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "bounce",
+      "f": "@glowing",
+      "n": 2,
+      "every": 13,
+      "hop": 0.22
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "kid",
+      "f": "@glowing",
+      "kind": "joy"
+     },
+     {
+      "actor": "vkid1",
+      "f": "@glowing",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:kid@0-18",
+     "exit:vkid1@0-18",
+     "exit:vkid2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "17": {
+   "set": "town-night",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      2.0,
+      0.0,
+      3.5
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -18,
+    "azimuthTo": -12
+   },
+   "figs": {
+    "golem": {
+     "walk": {
+      "via": [
+       [
+        2.0,
+        0.0,
+        3.5
+       ],
+       [
+        8.0,
+        0.0,
+        3.6
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1305
+     },
+     "facing": -90,
+     "look": "z1"
+    },
+    "z1": {
+     "walk": {
+      "via": [
+       [
+        14.0,
+        0.0,
+        3.4
+       ],
+       [
+        9.5,
+        0.0,
+        3.5
+       ]
+      ],
+      "start": 12,
+      "speed": 0.1125
+     },
+     "facing": 90,
+     "look": "golem"
+    },
+    "z2": {
+     "walk": {
+      "via": [
+       [
+        15.0,
+        0.0,
+        4.4
+       ],
+       [
+        10.5,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 18,
+      "speed": 0.1185
+     },
+     "facing": 90,
+     "look": "golem"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "golem": [
+     {
+      "kind": "expr",
+      "f": "@bell",
+      "expr": "angry"
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "golem",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "18": {
+   "set": "town-night",
+   "cam": {
+    "shot": "medium",
+    "subject": "golem-low",
+    "headroom": 0.19,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "golem-low": {
+     "at": [
+      8.0,
+      0.0,
+      3.6
+     ],
+     "facing": -90,
+     "look": "z1"
+    },
+    "z1": {
+     "keys": [
+      {
+       "f": 0,
+       "at": [
+        10.0,
+        0.0,
+        3.5
+       ],
+       "facing": 90
+      },
+      {
+       "f": "@swinging",
+       "at": [
+        9.4,
+        0.0,
+        3.5
+       ],
+       "facing": 90
+      },
+      {
+       "f": "@swinging + 16",
+       "at": [
+        12.5,
+        2.6,
+        3.2
+       ],
+       "facing": 90,
+       "tilt": [
+        -38,
+        18
+       ]
+      },
+      {
+       "f": "end",
+       "at": [
+        15.0,
+        0.0,
+        1.6
+       ],
+       "facing": 90,
+       "tilt": [
+        -72,
+        24
+       ]
+      }
+     ],
+     "at": [
+      10.0,
+      0.0,
+      3.5
+     ],
+     "facing": 90
+    },
+    "z2": {
+     "keys": [
+      {
+       "f": 0,
+       "at": [
+        11.0,
+        0.0,
+        4.3
+       ],
+       "facing": 90
+      },
+      {
+       "f": 52,
+       "at": [
+        9.6,
+        0.0,
+        4.2
+       ],
+       "facing": 90
+      },
+      {
+       "f": 74,
+       "at": [
+        12.8,
+        2.7,
+        4.6
+       ],
+       "facing": 90,
+       "tilt": [
+        -32,
+        -20
+       ]
+      },
+      {
+       "f": "end",
+       "at": [
+        15.5,
+        0.0,
+        4.8
+       ],
+       "facing": 90,
+       "tilt": [
+        -70,
+        -18
+       ]
+      }
+     ],
+     "at": [
+      11.0,
+      0.0,
+      4.3
+     ],
+     "facing": 90
+    }
+   },
+   "acts": {
+    "golem-low": [
+     {
+      "kind": "golemSmash",
+      "f": "@swinging",
+      "target": [
+       9.6,
+       1.1,
+       3.6
+      ],
+      "n": 3,
+      "every": 24,
+      "amt": 1.1
+     }
+    ],
+    "z1": [
+     {
+      "kind": "hurt",
+      "f": "@swinging"
+     }
+    ]
+   },
+   "raw": {
+    "bursts": [
+     {
+      "f": "@swinging",
+      "at": [
+       9.6,
+       1.2,
+       3.6
+      ],
+      "colors": [
+       "#ffffff",
+       "#d8e0e8",
+       "#74a852"
+      ],
+      "n": 14,
+      "speed": 3.2,
+      "size": 0.12
+     }
+    ],
+    "tags": [
+     "lead:golem-low",
+     "airborne:z1@40-end",
+     "airborne:z2@60-end",
+     "ignore:z1",
+     "ignore:z2",
+     "exit:golem-low@0-18",
+     "exit:z1@0-18",
+     "exit:z2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "golem-low",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "19": {
+   "set": "town-night",
+   "cam": {
+    "shot": "two_shot",
+    "subject": {
+     "at": [
+      13.4,
+      0.0,
+      4.2
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        10.0,
+        0.0,
+        4.4
+       ],
+       [
+        15.2,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1183
+     },
+     "facing": -90,
+     "look": "vkid1"
+    },
+    "vkid1": {
+     "at": [
+      16.8,
+      0.0,
+      4.0
+     ],
+     "facing": 100,
+     "look": "kid"
+    },
+    "vkid2": {
+     "at": [
+      17.6,
+      0.0,
+      4.4
+     ],
+     "facing": 85,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "vkid1": [
+     {
+      "kind": "headGrab",
+      "f": "@crying",
+      "len": 30
+     },
+     {
+      "kind": "expr",
+      "f": 6,
+      "expr": "worried"
+     }
+    ],
+    "vkid2": [
+     {
+      "kind": "headGrab",
+      "f": "@crying",
+      "len": 30
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@found",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "kid",
+      "f": "@found",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:kid@0-18",
+     "exit:vkid1@0-18",
+     "exit:vkid2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     },
+     {
+      "id": "vkid1",
+      "f": [
+       10,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "20": {
+   "set": "town-night",
+   "cam": {
+    "shot": "medium",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": -16,
+    "azimuthTo": -10,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      15.2,
+      0.0,
+      4.2
+     ],
+     "facing": -75,
+     "look": "vkid1"
+    },
+    "vkid1": {
+     "at": [
+      16.8,
+      0.0,
+      4.0
+     ],
+     "facing": 95,
+     "look": "kid"
+    },
+    "vkid2": {
+     "at": [
+      17.6,
+      0.0,
+      4.4
+     ],
+     "facing": 85,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@gave",
+      "target": [
+       16.8,
+       0.9,
+       4.0
+      ],
+      "len": 34
+     },
+     {
+      "kind": "expr",
+      "f": "@gave",
+      "expr": "happy"
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "reach",
+      "f": "@gave",
+      "target": [
+       15.4,
+       0.9,
+       4.1
+      ],
+      "len": 26
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "kid": [
+      {
+       "f": 0,
+       "item": "lantkid"
+      },
+      {
+       "f": "@gave",
+       "item": null
+      }
+     ],
+     "vkid1": [
+      {
+       "f": 0,
+       "item": null
+      },
+      {
+       "f": "@gave",
+       "item": "lantv1"
+      }
+     ]
+    },
+    "glints": [
+     {
+      "actor": "vkid1",
+      "f": "@gave",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:kid@0-18",
+     "exit:vkid1@0-18",
+     "exit:vkid2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "21": {
+   "set": "town-night",
+   "cam": {
+    "shot": "follow_rear",
+    "subject": "kid",
+    "headroom": 0.19,
+    "azimuth": 164,
+    "azimuthTo": 174,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        15.2,
+        0.0,
+        4.2
+       ],
+       [
+        21.0,
+        0.0,
+        4.0
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1036
+     },
+     "facing": -90,
+     "look": "vkid1"
+    },
+    "vkid1": {
+     "walk": {
+      "via": [
+       [
+        16.8,
+        0.0,
+        4.0
+       ],
+       [
+        22.0,
+        0.0,
+        3.9
+       ]
+      ],
+      "start": 4,
+      "speed": 0.0963
+     },
+     "facing": -90,
+     "look": "kid"
+    },
+    "vkid2": {
+     "walk": {
+      "via": [
+       [
+        17.5,
+        0.0,
+        4.4
+       ],
+       [
+        21.5,
+        0.0,
+        4.5
+       ]
+      ],
+      "start": 8,
+      "speed": 0.0769
+     },
+     "facing": -90,
+     "look": "kid"
+    },
+    "z1": {
+     "walk": {
+      "via": [
+       [
+        16.0,
+        0.0,
+        2.2
+       ],
+       [
+        22.0,
+        0.0,
+        2.0
+       ]
+      ],
+      "start": 6,
+      "speed": 0.1154
+     },
+     "facing": -90,
+     "look": "kid"
+    },
+    "z2": {
+     "walk": {
+      "via": [
+       [
+        15.0,
+        0.0,
+        5.9
+       ],
+       [
+        21.0,
+        0.0,
+        6.1
+       ]
+      ],
+      "start": 10,
+      "speed": 0.1251
+     },
+     "facing": -90,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": 8,
+      "target": [
+       16.8,
+       0.8,
+       4.0
+      ],
+      "len": 34
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "expr",
+      "f": 8,
+      "expr": "worried"
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "vkid1",
+      "f": 10,
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "ignore:z1",
+     "ignore:z2",
+     "exit:kid@0-18",
+     "exit:vkid1@0-18",
+     "exit:vkid2@0-18",
+     "exit:z1@0-18",
+     "exit:z2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "22": {
+   "set": "town-night",
+   "cam": {
+    "shot": "medium",
+    "subject": "golem-med",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -8
+   },
+   "figs": {
+    "golem-med": {
+     "at": [
+      8.0,
+      0.0,
+      3.6
+     ],
+     "facing": -90,
+     "look": "z1"
+    },
+    "z1": {
+     "keys": [
+      {
+       "f": 0,
+       "at": [
+        10.2,
+        0.0,
+        3.5
+       ],
+       "facing": 90
+      },
+      {
+       "f": "@alone",
+       "at": [
+        9.6,
+        0.0,
+        3.5
+       ],
+       "facing": 90
+      },
+      {
+       "f": "@alone + 16",
+       "at": [
+        12.8,
+        2.5,
+        3.2
+       ],
+       "facing": 90,
+       "tilt": [
+        -36,
+        16
+       ]
+      },
+      {
+       "f": "end",
+       "at": [
+        15.0,
+        0.0,
+        1.8
+       ],
+       "facing": 90,
+       "tilt": [
+        -70,
+        22
+       ]
+      }
+     ],
+     "at": [
+      10.2,
+      0.0,
+      3.5
+     ],
+     "facing": 90
+    },
+    "z2": {
+     "at": [
+      11.5,
+      0.0,
+      4.4
+     ],
+     "facing": 90,
+     "look": "golem-med"
+    }
+   },
+   "cut": true,
+   "acts": {
+    "golem-med": [
+     {
+      "kind": "golemSmash",
+      "f": "@alone",
+      "target": [
+       9.8,
+       1.1,
+       3.6
+      ],
+      "n": 2,
+      "every": 26,
+      "amt": 1.0
+     }
+    ],
+    "z1": [
+     {
+      "kind": "hurt",
+      "f": "@alone"
+     }
+    ]
+   },
+   "raw": {
+    "bursts": [
+     {
+      "f": "@alone",
+      "at": [
+       9.8,
+       1.2,
+       3.6
+      ],
+      "colors": [
+       "#ffffff",
+       "#d8e0e8"
+      ],
+      "n": 12,
+      "speed": 3.0,
+      "size": 0.12
+     }
+    ],
+    "tags": [
+     "lead:golem-med",
+     "airborne:z1@40-end",
+     "ignore:z1",
+     "ignore:z2"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "golem-med",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "23": {
+   "set": "town-night",
+   "cam": {
+    "shot": "wide",
+    "subject": "two:kid,vkid1",
+    "headroom": 0.28,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      20.0,
+      0.0,
+      4.4
+     ],
+     "facing": -60,
+     "look": "vkid1"
+    },
+    "vkid1": {
+     "at": [
+      20.6,
+      0.0,
+      4.1
+     ],
+     "facing": 65,
+     "look": "kid"
+    },
+    "vkid2": {
+     "walk": {
+      "via": [
+       [
+        21.5,
+        0.0,
+        4.5
+       ],
+       [
+        21.5,
+        0.0,
+        2.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.0583
+     },
+     "facing": 180,
+     "look": "cam"
+    }
+   },
+   "props": [
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "sit",
+      "f": 24,
+      "len": 60
+     },
+     {
+      "kind": "headDrop",
+      "f": "@dark",
+      "len": 30
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "sit",
+      "f": 20,
+      "len": 60
+     },
+     {
+      "kind": "expr",
+      "f": 24,
+      "expr": "happy"
+     }
+    ],
+    "vkid2": [
+     {
+      "kind": "point",
+      "f": "@hid",
+      "target": [
+       21,
+       0,
+       0
+      ],
+      "len": 22
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18",
+     "exit:vkid1@0-18",
+     "exit:vkid2@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "24": {
+   "set": "town-night",
+   "cam": {
+    "shot": "face_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      20.0,
+      0.0,
+      4.4
+     ],
+     "facing": 20,
+     "look": "cam"
+    },
+    "golem-high": {
+     "walk": {
+      "via": [
+       [
+        12.0,
+        0.0,
+        4.0
+       ],
+       [
+        17.2,
+        0.0,
+        4.1
+       ]
+      ],
+      "start": 10,
+      "speed": 0.1182
+     },
+     "facing": -90,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantg2",
+     "item": "lantern",
+     "heldBy": "golem-high"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@footsteps",
+      "expr": "shock"
+     },
+     {
+      "kind": "headDrop",
+      "f": "@closed",
+      "len": 34
+     }
+    ]
+   },
+   "raw": {
+    "rim": {
+     "from": [
+      14,
+      4,
+      10
+     ],
+     "color": "#ffd9a8",
+     "i": 0.8
+    },
+    "tags": [
+     "exit:golem-high@0-end",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "25": {
+   "set": "town-night",
+   "cam": {
+    "shot": "reaction_closeup",
+    "subject": "kid",
+    "headroom": 0.19,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      20.0,
+      0.0,
+      4.4
+     ],
+     "facing": 10,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@happened",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "tags": [
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "26": {
+   "set": "town-night",
+   "cam": {
+    "shot": "medium",
+    "subject": "two:golem-high,kid",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "golem-high": {
+     "at": [
+      18.2,
+      0.0,
+      4.2
+     ],
+     "facing": -70,
+     "look": "kid"
+    },
+    "kid": {
+     "at": [
+      20.0,
+      0.0,
+      4.4
+     ],
+     "facing": 65,
+     "look": "golem-high"
+    }
+   },
+   "props": [
+    {
+     "id": "lantg2",
+     "item": "lantern",
+     "heldBy": "golem-high"
+    },
+    {
+     "id": "lantkid2",
+     "item": "lantern",
+     "heldBy": "kid"
+    }
+   ],
+   "acts": {
+    "golem-high": [
+     {
+      "kind": "reach",
+      "f": "@lit",
+      "target": [
+       20.0,
+       0.8,
+       4.6
+      ],
+      "len": 34
+     }
+    ],
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@knelt",
+      "expr": "shock"
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "kid": [
+      {
+       "f": 0,
+       "item": null
+      },
+      {
+       "f": "@lit",
+       "item": "lantkid2"
+      }
+     ],
+     "golem-high": [
+      {
+       "f": 0,
+       "item": "lantg2"
+      },
+      {
+       "f": "@lit",
+       "item": null
+      }
+     ]
+    },
+    "glints": [
+     {
+      "actor": "kid",
+      "f": "@lit",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:golem-high@0-18",
+     "exit:kid@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     },
+     {
+      "id": "golem-high",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "27": {
+   "set": "town-night",
+   "cam": {
+    "shot": "medium",
+    "subject": "two:kid,vkid1",
+    "headroom": 0.19,
+    "azimuth": -12,
+    "azimuthTo": -6,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "at": [
+      20.0,
+      0.0,
+      4.4
+     ],
+     "facing": -30,
+     "look": "vkid1"
+    },
+    "vkid1": {
+     "at": [
+      20.6,
+      0.0,
+      4.1
+     ],
+     "facing": 65,
+     "look": "kid"
+    },
+    "golem-high": {
+     "at": [
+      17.5,
+      0.0,
+      4.0
+     ],
+     "facing": -80,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid2",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "expr",
+      "f": "@opened",
+      "expr": "happy_tears",
+      "len": 60
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "bounce",
+      "f": "@glowing",
+      "n": 3,
+      "every": 12,
+      "hop": 0.24
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "kid",
+      "f": "@glowing",
+      "kind": "joy"
+     },
+     {
+      "actor": "vkid1",
+      "f": "@glowing",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:kid@0-18",
+     "exit:vkid1@0-18",
+     "exit:golem-high@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       4,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "28": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      7.0,
+      0.0,
+      4.3
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 4.2
+    },
+    "headroom": 0.28,
+    "azimuth": 16,
+    "azimuthTo": 10
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        7.0,
+        0.0,
+        4.3
+       ],
+       [
+        -2.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1667
+     },
+     "facing": 90,
+     "look": "vkid1"
+    },
+    "vkid1": {
+     "at": [
+      4.5,
+      0.0,
+      4.2
+     ],
+     "facing": -85,
+     "look": "kid"
+    },
+    "vkid2": {
+     "at": [
+      6.5,
+      0.0,
+      4.3
+     ],
+     "facing": -85,
+     "look": "kid"
+    }
+   },
+   "cut": true,
+   "props": [
+    {
+     "id": "lantkid2",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    },
+    {
+     "id": "lantv2",
+     "item": "lantern",
+     "heldBy": "vkid2"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@every",
+      "target": [
+       4.5,
+       1.0,
+       4.2
+      ],
+      "len": 28
+     },
+     {
+      "kind": "expr",
+      "f": "@lit",
+      "expr": "happy"
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "bounce",
+      "f": "@lit",
+      "n": 2,
+      "every": 12,
+      "hop": 0.24
+     }
+    ],
+    "vkid2": [
+     {
+      "kind": "bounce",
+      "f": 44,
+      "n": 2,
+      "every": 12,
+      "hop": 0.24
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "vkid1": [
+      {
+       "f": 0,
+       "item": null
+      },
+      {
+       "f": "@lit",
+       "item": "lantv1"
+      }
+     ],
+     "vkid2": [
+      {
+       "f": 0,
+       "item": null
+      },
+      {
+       "f": 44,
+       "item": "lantv2"
+      }
+     ]
+    },
+    "glints": [
+     {
+      "actor": "vkid1",
+      "f": "@lit",
+      "kind": "joy"
+     },
+     {
+      "actor": "vkid2",
+      "f": 44,
+      "kind": "joy"
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "29": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "medium",
+    "subject": "two:kid,baker",
+    "headroom": 0.19,
+    "azimuth": -14,
+    "azimuthTo": -8,
+    "blend": 0.22
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -6.0,
+        0.0,
+        4.2
+       ],
+       [
+        -11.5,
+        0.0,
+        3.4
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1389
+     },
+     "facing": 130,
+     "look": "baker"
+    },
+    "baker": {
+     "at": [
+      -11.5,
+      0.0,
+      0.8
+     ],
+     "facing": 0,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid2",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantb",
+     "item": "lantern",
+     "heldBy": "baker"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "reach",
+      "f": "@smiled",
+      "target": [
+       -11.5,
+       0.9,
+       1.2
+      ],
+      "len": 28
+     }
+    ],
+    "baker": [
+     {
+      "kind": "expr",
+      "f": "@smiled",
+      "expr": "happy"
+     },
+     {
+      "kind": "nod",
+      "f": "@smiled",
+      "len": 20
+     }
+    ]
+   },
+   "raw": {
+    "held": {
+     "baker": [
+      {
+       "f": 0,
+       "item": null
+      },
+      {
+       "f": "@smiled",
+       "item": "lantb"
+      }
+     ]
+    },
+    "glints": [
+     {
+      "actor": "baker",
+      "f": "@smiled",
+      "kind": "joy"
+     }
+    ],
+    "tags": [
+     "exit:kid@0-18",
+     "exit:baker@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     },
+     {
+      "id": "baker",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  },
+  "30": {
+   "set": "town-dusk",
+   "cam": {
+    "shot": "wide",
+    "subject": {
+     "at": [
+      2.0,
+      0.7,
+      4.2
+     ],
+     "facing": 0,
+     "h": 2.2,
+     "min_d": 10.0
+    },
+    "headroom": 0.28,
+    "blend": 0.22,
+    "shots": [
+     {
+      "shot": "wide",
+      "move": "hold",
+      "subject": {
+       "at": [
+        2.0,
+        0.7,
+        4.2
+       ],
+       "facing": 0,
+       "h": 2.2,
+       "min_d": 10.0
+      },
+      "start": 0,
+      "end": "end",
+      "size": "wide",
+      "azimuth": -12,
+      "azimuthTo": 8,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.34
+     }
+    ]
+   },
+   "figs": {
+    "kid": {
+     "walk": {
+      "via": [
+       [
+        -2.0,
+        0.0,
+        4.3
+       ],
+       [
+        6.0,
+        0.0,
+        4.2
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1455
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "vkid1": {
+     "walk": {
+      "via": [
+       [
+        -1.0,
+        0.0,
+        4.3
+       ],
+       [
+        7.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1455
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "vkid2": {
+     "walk": {
+      "via": [
+       [
+        0.0,
+        0.0,
+        4.3
+       ],
+       [
+        8.0,
+        0.0,
+        4.3
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1455
+     },
+     "facing": -90,
+     "look": "cam"
+    },
+    "golem": {
+     "walk": {
+      "via": [
+       [
+        -4.5,
+        0.0,
+        4.0
+       ],
+       [
+        3.5,
+        0.0,
+        4.0
+       ]
+      ],
+      "start": 0,
+      "speed": 0.1455
+     },
+     "facing": -90,
+     "look": "kid"
+    },
+    "cleric": {
+     "at": [
+      12.0,
+      0.0,
+      3.0
+     ],
+     "facing": 115,
+     "look": "kid"
+    }
+   },
+   "props": [
+    {
+     "id": "lantkid2",
+     "item": "lantern",
+     "heldBy": "kid"
+    },
+    {
+     "id": "lantv1",
+     "item": "lantern",
+     "heldBy": "vkid1"
+    },
+    {
+     "id": "lantv2",
+     "item": "lantern",
+     "heldBy": "vkid2"
+    },
+    {
+     "id": "lantg",
+     "item": "lantern",
+     "heldBy": "golem"
+    }
+   ],
+   "acts": {
+    "kid": [
+     {
+      "kind": "armsUp",
+      "f": "@too",
+      "len": 34
+     },
+     {
+      "kind": "expr",
+      "f": "@lit",
+      "expr": "happy_tears",
+      "len": 70
+     }
+    ],
+    "vkid1": [
+     {
+      "kind": "bounce",
+      "f": 12,
+      "n": 4,
+      "every": 13,
+      "hop": 0.24
+     }
+    ],
+    "vkid2": [
+     {
+      "kind": "bounce",
+      "f": 20,
+      "n": 4,
+      "every": 13,
+      "hop": 0.24
+     }
+    ],
+    "cleric": [
+     {
+      "kind": "nod",
+      "f": "@town",
+      "len": 24
+     },
+     {
+      "kind": "expr",
+      "f": "@town",
+      "expr": "happy"
+     }
+    ]
+   },
+   "raw": {
+    "glints": [
+     {
+      "actor": "kid",
+      "f": "@lantern",
+      "kind": "joy"
+     },
+     {
+      "actor": "vkid1",
+      "f": 16,
+      "kind": "joy"
+     },
+     {
+      "actor": "vkid2",
+      "f": 26,
+      "kind": "joy"
+     }
+    ],
+    "fadeBlack": [
+     [
+      0,
+      0.0
+     ],
+     [
+      "@home + 24",
+      0.0
+     ],
+     [
+      "end",
+      1.0
+     ]
+    ],
+    "tags": [
+     "exit:kid@0-18",
+     "exit:vkid1@0-18",
+     "exit:vkid2@0-18",
+     "exit:golem@0-18",
+     "exit:cleric@0-18"
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "kid",
+      "f": [
+       6,
+       "end"
+      ]
+     }
+    ],
+    "open": false
+   }
+  }
+ }
+}
