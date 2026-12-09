@@ -244,7 +244,7 @@ def build_autokey(proj_dir: Path) -> None:
         props=[{"id": "powder", "block": "barrel", "heldBy": "kid"},
                {"id": "pkg1", "block": "barrel", "at": [-17.8, 0.0, 2.0], "facing": 0},
                {"id": "pkg2", "block": "barrel", "at": [-17.0, 0.0, 2.6], "facing": 0}],
-        cam_overrides={"shots": [{"shot": "medium", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": "medium", "azimuth": 78, "azimuthTo": 70, "fov": 52, "fovTo": 48}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.32, "sizeTo": 0.36, "azimuth": 78, "azimuthTo": 70, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 04 Heard a meow outside: freeze mid-delivery, head turns east toward the gate.
@@ -284,7 +284,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "headDrop", "f": "@rain", "len": 26}, {"kind": "expr", "f": 6, "expr": "worried"}]},
         raw={**RAIN, "fxProps": CAT(-1, 3)},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-2.1, 0.35, 3.45], "facing": 0, "h": 1.3, "min_d": 6.5}, "azimuth": -6, "azimuthTo": 0, "fov": 54, "fovTo": 50}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-2.4, 0.3, 3.45], "facing": 0, "h": 1.1, "min_d": 5.2}, "azimuth": -4, "azimuthTo": 0, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.05}], "open": False})
 
     # 08 Shivering, fur all wet (cat close in frame right).
@@ -302,6 +302,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=scared of cats, body shaking | Size=medium | Continuity=kid steps back east from the cat",
         figs={"kid": {"walk": {"via": [[-3.2, 0.0, 3.9], [-1.6, 0.0, 4.3]], "frames": [0, 34]}, "facing": -80, "look": "cam"}},
         acts={"kid": [{"kind": "expr", "f": "@scare", "expr": "worried"}, {"kind": "headShake", "f": "@shaking", "len": 28}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-2.0, 0.4, 3.6], "facing": 0, "h": 1.3, "min_d": 5.5}, "azimuth": -6, "azimuthTo": 0, "fov": 52, "fovTo": 48}]},
         raw={**RAIN, "fxProps": CAT(-1, 3)},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -527,6 +528,7 @@ def build_autokey(proj_dir: Path) -> None:
         figs={"mum": {"walk": {"via": [[6.0, 0.0, 3.0], [3.6, 0.0, 2.4]], "frames": [0, 36]}, "facing": 90, "look": "cam"}},
         acts={"mum": [{"kind": "point", "f": "@counting", "target": [2.5, 0.9, 1.3], "len": 24}]},
         props=[{"id": "fish", "item": "cod", "at": [2.7, 0.0, 2.0], "facing": 0}],
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [4.2, 0.7, 2.4], "facing": 0, "h": 1.9, "min_d": 8.0}, "azimuth": -4, "azimuthTo": 2, "fov": 54, "fovTo": 50}]},
         compose={"see": [{"id": "mum", "f": [6, "end"]}], "open": False})
 
     # 31 One was missing.
@@ -1062,7 +1064,7 @@ def build_autokey(proj_dir: Path) -> None:
                         {"kind": "headDrop", "f": "@never", "len": 30},
                         {"kind": "expr", "f": "@never", "expr": "sad"}]},
         raw={"flashback": [[0, 1.0], ["end-14", 1.0], ["end", 0.0]]},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-14.2, 0.7, 3.5], "facing": 0, "h": 2.1, "min_d": 10.5}, "azimuth": -6, "azimuthTo": 2, "fov": 54, "fovTo": 50}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-14.0, 0.7, 3.4], "facing": 0, "h": 2.1, "min_d": 8.5}, "azimuth": -6, "azimuthTo": 2, "fov": 54, "fovTo": 50}]},
         compose={"see": [{"id": "elder", "f": [4, "end"]}], "open": False})
 
     # 77 That's why we hide from cats... and players.
@@ -1215,15 +1217,10 @@ def build_autokey(proj_dir: Path) -> None:
     # 87 Just like the First Fall.
     sb.add_shot("87", set_name=M, subject="elder", shot="dutch", azimuth=-16, azimuth_to=-12,
         card="Purpose=just like the First Fall (dread tilt) | Size=dutch medium | Continuity=elder frozen staring at the player",
-        figs={
-            "elder": {"at": [4.6, 0.0, 1.6], "facing": -90, "look": "playerkid"},
-            "playerkid": {"at": [6.8, 0.0, 1.4], "facing": 170, "look": "elder"},
-            "cat": {"at": [8.3, 0.0, 0.6], "facing": 0, "look": "playerkid"},
-        },
-        acts={"elder": [{"kind": "expr", "f": "@fall", "expr": "worried"}, {"kind": "headDrop", "f": "@fall", "len": 26}], "cat": [{"kind": "sit", "f": 0}]},
+        figs={"elder": {"at": [4.6, 0.0, 1.6], "facing": -90, "look": [6.8, 1.2, 1.4]}},
+        acts={"elder": [{"kind": "expr", "f": "@fall", "expr": "worried"}, {"kind": "headDrop", "f": "@fall", "len": 26}]},
         raw={},
-        cam_overrides={"shots": [{"shot": "dutch", "move": "hold", "subject": {"at": [5.7, 0.7, 1.5], "facing": 0, "h": 2.2, "min_d": 7.0}, "azimuth": -12, "azimuthTo": 8, "fov": 48, "fovTo": 44}]},
-        compose={"see": [{"id": "elder", "f": [4, "end"]}], "open": False})
+                compose={"see": [{"id": "elder", "f": [4, "end"]}], "open": False})
 
     # 88 Everyone froze. Some started backing away.
     sb.add_shot("88", set_name=M, subject="kid", shot="wide",
