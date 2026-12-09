@@ -279,9 +279,9 @@
         4.4
        ],
        [
-        2.0,
+        1.1,
         0.0,
-        4.3
+        4.35
        ]
       ],
       "start": 0,
@@ -326,17 +326,16 @@
         3.0
        ],
        [
-        8.5,
+        6.5,
         0.0,
         2.9
        ]
       ],
       "start": 6,
-      "speed": 0.1659
+      "speed": 0.1515
      },
      "facing": -90,
-     "look": "kid",
-     "gait": "run"
+     "look": "kid"
     }
    },
    "props": [
@@ -424,18 +423,18 @@
      "walk": {
       "via": [
        [
-        2.0,
+        1.1,
         0.0,
-        4.3
+        4.35
        ],
        [
-        9.0,
+        7.5,
         0.0,
-        4.3
+        4.35
        ]
       ],
       "start": 0,
-      "speed": 0.1296
+      "speed": 0.1
      },
      "facing": -90,
      "look": [
@@ -446,9 +445,9 @@
     },
     "adult2": {
      "at": [
-      12.5,
+      8.6,
       0.0,
-      2.8
+      2.9
      ],
      "facing": 68,
      "look": "kid"
@@ -465,9 +464,9 @@
      "id": "pkg1",
      "block": "barrel",
      "at": [
-      11.2,
+      7.6,
       0.0,
-      1.8
+      2.2
      ],
      "facing": 0
     },
@@ -475,9 +474,9 @@
      "id": "pkg2",
      "block": "barrel",
      "at": [
-      11.2,
+      7.6,
       1.0,
-      1.8
+      2.2
      ],
      "facing": 0
     }
@@ -486,11 +485,11 @@
     "kid": [
      {
       "kind": "reach",
-      "f": 40,
+      "f": 44,
       "target": [
-       12.5,
+       8.6,
        0.8,
-       2.8
+       2.9
       ],
       "len": 22
      },
@@ -503,11 +502,11 @@
     "adult2": [
      {
       "kind": "reach",
-      "f": 46,
+      "f": 50,
       "target": [
-       9.5,
+       7.5,
        0.8,
-       4.0
+       4.3
       ],
       "len": 20
      }
@@ -547,9 +546,9 @@
    "figs": {
     "kid": {
      "at": [
-      9.0,
+      7.5,
       0.0,
-      4.3
+      4.35
      ],
      "facing": -90,
      "look": [
@@ -644,9 +643,9 @@
    "figs": {
     "kid": {
      "at": [
-      9.0,
+      7.5,
       0.0,
-      4.3
+      4.35
      ],
      "facing": -80,
      "look": [
@@ -757,9 +756,9 @@
       },
       {
        "at": [
-        1.5,
+        4.2,
         0.0,
-        -2.2
+        -1.6
        ],
        "f": "end",
        "facing": 95,
@@ -844,13 +843,13 @@
       "move": "hold",
       "subject": {
        "at": [
-        1.0,
+        2.9,
         0.5,
-        -2.2
+        -1.9
        ],
        "facing": 0,
        "h": 1.3,
-       "min_d": 5.5
+       "min_d": 7.5
       },
       "start": 0,
       "end": "@rain",
@@ -889,18 +888,18 @@
      "keys": [
       {
        "at": [
-        1.5,
+        4.2,
         0.0,
-        -2.2
+        -1.6
        ],
        "f": 0,
-       "facing": 180
+       "facing": 120
       },
       {
        "at": [
-        1.5,
+        4.2,
         0.0,
-        -2.2
+        -1.6
        ],
        "f": 12,
        "facing": 95,
@@ -908,9 +907,9 @@
       },
       {
        "at": [
-        0.5,
+        1.8,
         0.0,
-        -2.5
+        -2.4
        ],
        "f": "end",
        "facing": 95,
@@ -923,11 +922,11 @@
       -5.5
      ],
      "at": [
-      1.5,
+      4.2,
       0.0,
-      -2.2
+      -1.6
      ],
-     "facing": 180
+     "facing": 120
     },
     "cat": {
      "at": [
@@ -1331,7 +1330,7 @@
       "move": "track",
       "subject": "kid",
       "start": 0,
-      "end": 11,
+      "end": 17,
       "size": 0.4,
       "sizeTo": 0.36,
       "azimuth": 160,
@@ -1353,7 +1352,7 @@
        "h": 1.3,
        "min_d": 8.5
       },
-      "start": 11,
+      "start": 17,
       "size": "medium",
       "azimuth": -8,
       "azimuthTo": 0,
@@ -1380,18 +1379,28 @@
         0.0,
         -5.2
        ],
-       "f": 10,
-       "facing": 95,
+       "f": 8,
+       "facing": 55,
        "gait": "walk"
       },
       {
        "at": [
-        2.5,
+        6.5,
         0.0,
-        -0.5
+        -3.0
        ],
-       "f": 11,
-       "facing": 95,
+       "f": 16,
+       "facing": 80,
+       "gait": "walk"
+      },
+      {
+       "at": [
+        1.5,
+        0.0,
+        -1.0
+       ],
+       "f": 17,
+       "facing": 90,
        "gait": "walk"
       },
       {
@@ -1743,9 +1752,9 @@
       },
       {
        "at": [
-        2.0,
+        1.2,
         0.0,
-        2.6
+        2.2
        ],
        "f": 20,
        "facing": -80,
@@ -1973,7 +1982,7 @@
       "move": "track",
       "subject": "kid",
       "start": 0,
-      "end": 15,
+      "end": 24,
       "size": 0.26,
       "sizeTo": 0.28,
       "azimuth": 78,
@@ -1994,9 +2003,9 @@
        ],
        "facing": 0,
        "h": 2.0,
-       "min_d": 10.0
+       "min_d": 11.0
       },
-      "start": 15,
+      "start": 24,
       "size": "wide",
       "azimuth": -6,
       "azimuthTo": 0,
@@ -2023,9 +2032,9 @@
        "at": [
         7.0,
         0.0,
-        1.6
+        0.2
        ],
-       "f": 14,
+       "f": 23,
        "facing": 90,
        "gait": "run"
       },
@@ -2035,7 +2044,7 @@
         0.0,
         2.8
        ],
-       "f": 15,
+       "f": 24,
        "facing": 95,
        "gait": "run"
       },
@@ -2610,7 +2619,7 @@
        ],
        "f": 0,
        "facing": 90,
-       "gait": "walk"
+       "gait": "run"
       },
       {
        "at": [
@@ -2620,7 +2629,7 @@
        ],
        "f": 18,
        "facing": 90,
-       "gait": "walk"
+       "gait": "run"
       },
       {
        "at": [
@@ -3058,20 +3067,15 @@
      {
       "shot": "medium",
       "move": "hold",
-      "subject": {
-       "at": [
-        -7.2,
-        0.7,
-        4.0
-       ],
-       "facing": 0,
-       "h": 2.0,
-       "min_d": 12.5
-      },
-      "azimuth": -4,
-      "azimuthTo": 4,
-      "fov": 56,
-      "fovTo": 52,
+      "subject": "kid",
+      "start": 0,
+      "end": "end",
+      "size": 0.55,
+      "sizeTo": 0.5,
+      "azimuth": -16,
+      "azimuthTo": -10,
+      "fov": 44,
+      "fovTo": 42,
       "blend": 0.12
      }
     ]
@@ -3151,20 +3155,15 @@
      {
       "shot": "medium",
       "move": "hold",
-      "subject": {
-       "at": [
-        -7.2,
-        0.7,
-        4.0
-       ],
-       "facing": 0,
-       "h": 2.0,
-       "min_d": 12.5
-      },
-      "azimuth": -4,
-      "azimuthTo": 4,
-      "fov": 56,
-      "fovTo": 52,
+      "subject": "elder",
+      "start": 0,
+      "end": "end",
+      "size": 0.55,
+      "sizeTo": 0.5,
+      "azimuth": 16,
+      "azimuthTo": 10,
+      "fov": 44,
+      "fovTo": 42,
       "blend": 0.12
      }
     ]
@@ -3257,18 +3256,21 @@
       "move": "hold",
       "subject": {
        "at": [
-        -7.2,
-        0.7,
-        4.0
+        -9.3,
+        0.6,
+        4.35
        ],
        "facing": 0,
-       "h": 2.0,
-       "min_d": 12.5
+       "h": 1.5,
+       "min_d": 7.5
       },
-      "azimuth": -4,
-      "azimuthTo": 4,
-      "fov": 56,
-      "fovTo": 52,
+      "start": 0,
+      "end": "end",
+      "size": "medium",
+      "azimuth": -8,
+      "azimuthTo": 0,
+      "fov": 48,
+      "fovTo": 44,
       "blend": 0.12
      }
     ]
@@ -5860,8 +5862,7 @@
       "speed": 0.0914
      },
      "facing": -90,
-     "look": "cat",
-     "gait": "run"
+     "look": "cat"
     },
     "mum": {
      "walk": {
@@ -6375,9 +6376,9 @@
       },
       {
        "at": [
-        -0.5,
+        -1.5,
         0.0,
-        3.7
+        3.6
        ],
        "f": 18,
        "facing": -90,
@@ -8819,13 +8820,13 @@
         4.0
        ],
        [
-        -10.0,
+        -8.0,
         0.0,
         3.4
        ]
       ],
       "start": 0,
-      "speed": 0.2612
+      "speed": 0.2178
      },
      "facing": 90,
      "look": "elder",
@@ -9014,25 +9015,21 @@
      "walk": {
       "via": [
        [
-        -10.0,
+        -8.0,
         0.0,
         3.4
        ],
        [
-        -18.0,
+        -16.0,
         0.0,
-        3.0
+        3.1
        ]
       ],
       "start": 0,
-      "speed": 0.2002
+      "speed": 0.2001
      },
      "facing": 90,
-     "look": [
-      -18.0,
-      0.8,
-      3.0
-     ],
+     "look": "elder",
      "gait": "run"
     },
     "elder": {
@@ -10199,7 +10196,8 @@
       "speed": 0.1693
      },
      "facing": -90,
-     "look": "playerkid"
+     "look": "playerkid",
+     "gait": "run"
     },
     "mum": {
      "walk": {
@@ -10219,7 +10217,8 @@
       "speed": 0.1628
      },
      "facing": -90,
-     "look": "playerkid"
+     "look": "playerkid",
+     "gait": "run"
     },
     "adult1": {
      "walk": {
@@ -10244,7 +10243,8 @@
       "speed": 0.1688
      },
      "facing": -90,
-     "look": "playerkid"
+     "look": "playerkid",
+     "gait": "run"
     }
    },
    "props": [
