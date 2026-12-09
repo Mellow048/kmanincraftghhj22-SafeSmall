@@ -145,11 +145,11 @@ def build_autokey(proj_dir: Path) -> None:
         _props0 = list(kw.get("props") or [])
         for _p in _props0:
             if isinstance(_p, dict) and _p.get("heldBy") == "kid" and _p.get("block") == "barrel":
-                _p.setdefault("scale", 3.2)
+                _p.setdefault("scale", 4.0)
             if isinstance(_p, dict) and _p.get("id") == "box" and _p.get("at") is not None:
                 _p.setdefault("scale", 1.25)
         if "elder" in _figs0 and sid not in ("73", "74", "75", "76") and not any(_p.get("id") == "beard" for _p in _props0 if isinstance(_p, dict)):
-            _props0.append({"id": "beard", "block": "white_concrete", "heldBy": "elder", "scale": 1.3})
+            _props0.append({"id": "beard", "block": "white_concrete", "heldBy": "elder", "scale": 2.2})
         if _props0:
             kw["props"] = _props0
         if "azimuth" in kw:
@@ -306,7 +306,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "headDrop", "f": "@rain", "len": 26}, {"kind": "expr", "f": 6, "expr": "worried"}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [0.2, 0.5, -4.8], "facing": 0, "h": 1.8, "min_d": 21.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 68, "fovTo": 66, "headroom": 0.3}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [0.3, 0.5, -4.8], "facing": 0, "h": 1.8, "min_d": 20.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 68, "fovTo": 66, "headroom": 0.3}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.02}], "open": False})
 
     # 08 Shivering, fur all wet: CUT to the cat close under the tree, rain dripping off the canopy.

@@ -97,7 +97,7 @@ def _build_cave(sets_dir: Path) -> dict:
 
 def _build_mouth(sets_dir: Path) -> None:
     st = Stage(sky="sunset", fog_near=30, fog_far=130)
-    st.set_ground(x0=-14, x1=14, z0=-10, z1=12, top="grass_block", path_z=(3, 6), path_block="dirt_path")
+    st.set_ground(x0=-14, x1=14, z0=-10, z1=12, top="dirt", path_z=(3, 6), path_block="dirt_path")
     st.add_trees([-11, -7, 9, 12], z=-8, h=5)
     # Mountain face with the dark cave mouth arch (east) and a smaller side crack. The arch is a real two-deep
     # tunnel so the kid can walk north into the dark (shot 98), with a deepslate plug so the back reads as night.
@@ -116,6 +116,7 @@ def _build_mouth(sets_dir: Path) -> None:
         st.set(rx, ry, -4, rb)
     # No standing water near the actors: the ledge path is wet dirt only.
     st.add_lamp(13, 1, lit=True)
+    st.add_lamp(-9, -1, lit=True)
     Stage.write_variant(sets_dir, "mouth", st.build_voxel("mouth"), backdrop_seed=72)
 
 
