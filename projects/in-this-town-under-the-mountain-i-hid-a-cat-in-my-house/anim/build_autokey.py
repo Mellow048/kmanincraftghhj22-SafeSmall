@@ -1243,7 +1243,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=huge player silhouetted on the arch, cat at the gate below | Size=low-angle wide | Continuity=player on top of the arch, kid small below, cat looking up",
         figs={
             "playerkid": {"at": [7.5, 7.0, -5.0], "facing": 0, "look": "kid"},
-            "kid": {"at": [8.8, 0.0, -1.6], "facing": 175, "look": [7.5, 8.2, -5.0]},
+            "kid": {"at": [9.6, 0.0, -2.2], "facing": 175, "look": [7.5, 8.2, -5.0]},
             "cat": {"at": [8.4, 0.0, -2.6], "facing": 180, "look": [7.5, 7.8, -5.0]},
         },
         acts={
@@ -1259,7 +1259,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("84", set_name=M, subject="kid", shot="wide",
         card="Purpose=creepers spill out of the arch, player leaps down | Size=held wide | Continuity=player lands centre, cat runs to him, crowd rings them",
         figs={
-            "kid": {"at": [8.8, 0.0, -1.6], "facing": 168, "look": "playerkid"},
+            "kid": {"at": [9.6, 0.0, -2.2], "facing": 168, "look": "playerkid"},
             "playerkid": {"keys": [
                 {"at": [7.5, 7.0, -4.6], "f": 0, "facing": 0},
                 {"at": [7.2, 7.0, -3.6], "f": 8, "facing": 0},
@@ -1457,7 +1457,11 @@ def build_autokey(proj_dir: Path) -> None:
     # 98 Fish by the gate just in case; the parting look back, then north into the dark. Fade.
     sb.add_shot("98", set_name=M, subject="kid", shot="wide", azimuth=-16, azimuth_to=-10, fov=58, fov_to=54,
         card="Purpose=leaves a fish by the gate, looks back, walks north into the dark | Size=wide tracking | Continuity=fish onto the bowl, kid enters the arch with a last look at us",
-        figs={"kid": {"walk": {"via": [[7.1, 0.0, 2.2], [7.6, 0.0, -4.6]], "frames": [0, 62]}, "facing": 180, "look": "cam"}},
+        figs={"kid": {"keys": [
+            {"at": [7.1, 0.0, 2.2], "f": 0, "facing": 180, "gait": "walk", "look": [7.6, 0.4, -2.8]},
+            {"at": [7.5, 0.0, -1.5], "f": 47, "facing": 180, "gait": "walk", "look": [7.6, 0.4, -2.8]},
+            {"at": [7.6, 0.0, -4.6], "f": 62, "facing": 180, "look": "cam"},
+        ]}},
         acts={
             "kid": [{"kind": "reach", "f": "@gate", "target": [7.6, 0.4, -2.8], "len": 26},
                     {"kind": "expr", "f": "@back", "expr": "happy_tears"}],
