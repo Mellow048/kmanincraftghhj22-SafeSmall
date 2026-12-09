@@ -145,11 +145,11 @@ def build_autokey(proj_dir: Path) -> None:
         _props0 = list(kw.get("props") or [])
         for _p in _props0:
             if isinstance(_p, dict) and _p.get("heldBy") == "kid" and _p.get("block") == "barrel":
-                _p.setdefault("scale", 4.0)
+                _p.setdefault("scale", 2.4)
             if isinstance(_p, dict) and _p.get("id") == "box" and _p.get("at") is not None:
                 _p.setdefault("scale", 1.25)
         if "elder" in _figs0 and sid not in ("73", "74", "75", "76") and not any(_p.get("id") == "beard" for _p in _props0 if isinstance(_p, dict)):
-            _props0.append({"id": "beard", "block": "white_concrete", "heldBy": "elder", "scale": 2.2})
+            _props0.append({"id": "beard", "block": "white_concrete", "heldBy": "elder", "scale": 1.0})
         if _props0:
             kw["props"] = _props0
         if "azimuth" in kw:
@@ -226,7 +226,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "powder", "block": "barrel", "heldBy": "kid"}],
         cam_overrides={"shots": [
-            {"shot": "closeup", "move": "push", "subject": "kid", "start": 0, "end": "@everyone", "size": "medium", "sizeTo": "medium", "azimuth": -10, "azimuthTo": -6, "fov": 46, "fovTo": 42},
+            {"shot": "closeup", "move": "push", "subject": "kid", "start": 0, "end": "@everyone", "size": "medium", "sizeTo": "medium", "azimuth": -38, "azimuthTo": -30, "fov": 46, "fovTo": 42},
             {"shot": "wide", "move": "hold", "subject": {"at": [-1.8, 0.7, 3.4], "facing": 0, "h": 2.2, "min_d": 12.0}, "start": "@everyone", "size": "wide", "azimuth": -8, "azimuthTo": 0, "fov": 60, "fovTo": 56, "headroom": 0.3, "blend": 0.35}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "mum", "f": ["@everyone", "end"]}, {"id": "elder", "f": ["@everyone", "end"]}], "open": False})
 
@@ -289,8 +289,8 @@ def build_autokey(proj_dir: Path) -> None:
         figs={
             "kid": {"keys": [
                 {"at": [6.0, 0.0, 4.2], "f": 0, "facing": 180, "gait": "walk"},
-                {"at": [6.8, 0.0, 0.5], "f": 24, "facing": 140, "gait": "walk"},
-                {"at": [3.5, 0.0, -1.5], "f": 48, "facing": 95, "gait": "walk"},
+                {"at": [5.5, 0.0, -0.5], "f": 24, "facing": 140, "gait": "walk"},
+                {"at": [1.5, 0.0, -2.2], "f": 48, "facing": 95, "gait": "walk"},
             ], "look": [-7.0, 0.5, -5.5]},
         },
         acts={"kid": [{"kind": "expr", "f": "@curious", "expr": "worried"}]},
@@ -303,14 +303,14 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=OTS reveal: tiny wet cat under the tree across the ledge | Size=over-shoulder medium | Continuity=kid at arch mouth turned west, cat distant under canopy",
         figs={
             "kid": {"keys": [
-                {"at": [3.5, 0.0, -1.5], "f": 0, "facing": 180},
-                {"at": [3.5, 0.0, -1.5], "f": 12, "facing": 95},
-                {"at": [3.5, 0.0, -1.5], "f": "end", "facing": 95},
+                {"at": [1.5, 0.0, -2.2], "f": 0, "facing": 180},
+                {"at": [1.5, 0.0, -2.2], "f": 12, "facing": 95, "gait": "walk"},
+                {"at": [0.5, 0.0, -2.5], "f": "end", "facing": 95, "gait": "walk"},
             ], "look": [-7.0, 0.5, -5.5]},
         },
         acts={"kid": [{"kind": "headDrop", "f": "@rain", "len": 26}, {"kind": "expr", "f": 6, "expr": "worried"}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-1.2, 0.5, -3.2], "facing": 0, "h": 1.8, "min_d": 17.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 66, "fovTo": 64, "headroom": 0.3}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-2.75, 0.5, -3.85], "facing": 0, "h": 1.8, "min_d": 15.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.3}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.02}], "open": False})
 
     # 08 Shivering, fur all wet: CUT to the cat close under the tree, rain dripping off the canopy.
