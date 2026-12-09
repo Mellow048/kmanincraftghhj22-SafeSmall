@@ -28,7 +28,10 @@ def _cave_wall(st: Stage) -> None:
     for x in range(-18, 20, 3):
         st.set(x, 5, -11, "lantern")
     # Cavern ceiling slab + hanging stalactites: the town sits UNDER the mountain, not in a village street.
-    st.fill(-20, 9, -11, 22, 9, -7, "deepslate_bricks")
+    st.fill(-20, 9, -11, 22, 9, 2, "deepslate_bricks")
+    for sx in range(-18, 22, 4):
+        st.set(sx, 8, 0, "deepslate_bricks")
+        st.set(sx, 7, 0, "stone_bricks")
     for sx in range(-18, 22, 4):
         st.set(sx, 8, -6, "stone_bricks")
         st.set(sx, 7, -6, "deepslate_bricks")
@@ -37,8 +40,8 @@ def _cave_wall(st: Stage) -> None:
         st.set(sx, 8, -3, "deepslate_bricks")
         st.set(sx, 7, -3, "stone_bricks")
     # Side rock walls closing the cavern east/west (clear of every actor lane).
-    st.fill(-20, 0, -2, -20, 7, 6, "deepslate_bricks")
-    st.fill(23, 0, -2, 23, 7, 6, "deepslate_bricks")
+    st.fill(-20, 0, -2, -20, 9, 6, "deepslate_bricks")
+    st.fill(23, 0, -2, 23, 9, 6, "deepslate_bricks")
     # Free-standing rock pillars on the north verge between houses.
     for px in (-9, 17):
         st.fill(px, 0, 1, px, 3, 1, "stone_bricks")
@@ -58,6 +61,11 @@ def _build_cave(sets_dir: Path) -> dict:
     mum_house = st.add_house(1, z0=-4, w=6, d=5, wall="bricks", roof="spruce_planks", door="open")
     st.add_house(10, z0=-6, w=6, d=5, wall="dark_oak_planks", roof="spruce_planks", door="open")
     bell = st.add_clock_tower(-1, z0=-9, h=9)
+    # Rock brows jutting over each house front: homes carved INTO the cavern wall.
+    for hx0, hw in ((-15, 6), (-7, 7), (1, 6), (10, 6)):
+        st.fill(hx0, 5, 0, hx0 + hw - 1, 5, 1, "stone_bricks")
+        st.set(hx0 + 1, 4, 1, "deepslate_bricks")
+        st.set(hx0 + hw - 2, 4, 1, "deepslate_bricks")
     # Kid's bed nook at his doorway (visible from the street): a one-row slab + pillow, kept north of the acting lane.
     st.fill(-13, 0, 1, -11, 0, 1, "oak_planks")
     st.set(-12, 1, 1, "bricks")

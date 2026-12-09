@@ -238,7 +238,7 @@ def build_autokey(proj_dir: Path) -> None:
             "adult1": {"at": [-4.5, 0.0, 2.4], "facing": -60, "look": "kid"},
             "mum": {"at": [0.5, 0.0, 2.6], "facing": -100, "look": "kid"},
             "elder": {"at": [-2.0, 0.0, 3.2], "facing": -80, "look": "kid"},
-            "adult2": {"walk": {"via": [[1.2, 0.0, 3.0], [11.5, 0.0, 2.9]], "frames": [10, 48]}, "facing": -90, "look": "kid"},
+            "adult2": {"walk": {"via": [[1.2, 0.0, 3.0], [8.5, 0.0, 2.9]], "frames": [6, 50]}, "facing": -90, "look": "kid", "gait": "run"},
         },
         acts={"kid": [{"kind": "bounce", "f": 14, "n": 2, "every": 13, "hop": 0.15}]},
         props=[{"id": "powder", "block": "barrel", "heldBy": "kid"}],
@@ -289,8 +289,8 @@ def build_autokey(proj_dir: Path) -> None:
         figs={
             "kid": {"keys": [
                 {"at": [6.0, 0.0, 4.2], "f": 0, "facing": 180, "gait": "walk"},
-                {"at": [5.5, 0.0, -0.5], "f": 24, "facing": 140, "gait": "walk"},
-                {"at": [1.5, 0.0, -2.2], "f": 48, "facing": 95, "gait": "walk"},
+                {"at": [5.5, 0.0, -0.5], "f": 30, "facing": 140, "gait": "walk"},
+                {"at": [1.5, 0.0, -2.2], "f": "end", "facing": 95, "gait": "walk"},
             ], "look": [-7.0, 0.5, -5.5]},
         },
         acts={"kid": [{"kind": "expr", "f": "@curious", "expr": "worried"}]},
@@ -378,10 +378,17 @@ def build_autokey(proj_dir: Path) -> None:
     # 14 Runs back to his house in the cave (north into the mouth arch).
     sb.add_shot("14", set_name=M, subject="kid", shot="wide", azimuth=16, azimuth_to=10,
         card="Purpose=runs back inside for a box | Size=wide tracking | Continuity=kid sprints north into the dark arch",
-        figs={"kid": {"walk": {"via": [[-1.0, 0.0, 0.8], [3.5, 0.0, 3.2], [7.2, 0.0, -3.4]], "frames": [0, 46]}, "facing": -90, "look": "cam", "gait": "run"}},
+        figs={"kid": {"keys": [
+            {"at": [-1.0, 0.0, 0.8], "f": 0, "facing": -55, "gait": "run"},
+            {"at": [2.0, 0.0, 2.6], "f": 20, "facing": -80, "gait": "run"},
+            {"at": [6.2, 0.0, 0.5], "f": 21, "facing": -165, "gait": "run"},
+            {"at": [7.2, 0.0, -3.4], "f": "end", "facing": -165, "gait": "run"},
+        ], "look": [7.2, 0.8, -3.4]}},
         acts={"kid": [{"kind": "expr", "f": 6, "expr": "excited"}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [3.2, 0.7, 1.2], "facing": 0, "h": 2.2, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 58, "headroom": 0.3}]},
+        cam_overrides={"shots": [
+            {"shot": "wide", "move": "hold", "subject": {"at": [3.2, 0.7, 1.2], "facing": 0, "h": 2.2, "min_d": 11.0}, "start": 0, "end": 21, "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 58, "headroom": 0.3},
+            {"shot": "wide", "move": "cut", "subject": {"at": [6.8, 0.7, -1.0], "facing": 0, "h": 2.0, "min_d": 10.0}, "start": 21, "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 58, "fovTo": 54, "headroom": 0.3}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 15 Finds a big box at home (cave interior, kid house front).
@@ -396,10 +403,17 @@ def build_autokey(proj_dir: Path) -> None:
     # 16 Runs back outside, rain still falling (out of the arch, then west).
     sb.add_shot("16", set_name=M, subject="kid", shot="wide", azimuth=-16, azimuth_to=-10,
         card="Purpose=runs back outside with the box | Size=wide tracking | Continuity=kid emerges from the arch and turns west",
-        figs={"kid": {"walk": {"via": [[7.2, 0.0, -3.0], [7.0, 0.0, 1.6], [3.5, 0.0, 3.4], [-3.5, 0.0, 0.2]], "frames": [0, 50]}, "facing": 90, "look": "cam", "gait": "run"}},
+        figs={"kid": {"keys": [
+            {"at": [7.2, 0.0, -3.0], "f": 0, "facing": 90, "gait": "run"},
+            {"at": [7.0, 0.0, 1.6], "f": 14, "facing": 90, "gait": "run"},
+            {"at": [1.5, 0.0, 2.8], "f": 15, "facing": 95, "gait": "run"},
+            {"at": [-3.5, 0.0, 0.2], "f": "end", "facing": 95, "gait": "walk"},
+        ], "look": "cam"}},
         acts={"kid": [{"kind": "expr", "f": 8, "expr": "excited"}]},
         props=[{"id": "box", "block": "barrel", "heldBy": "kid"}],
-        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.26, "sizeTo": 0.28, "azimuth": 78, "azimuthTo": 70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [
+            {"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": 15, "size": 0.26, "sizeTo": 0.28, "azimuth": 78, "azimuthTo": 70, "fov": 58, "fovTo": 54, "headroom": 0.32},
+            {"shot": "wide", "move": "cut", "subject": {"at": [-1.0, 0.7, 1.2], "facing": 0, "h": 2.0, "min_d": 10.0}, "start": 15, "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60), "tags": ["ignore:kid@0-4"]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -795,7 +809,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=village panic, adults scatter | Size=held wide | Continuity=cat calm centre, creepers fleeing edges",
         figs={
             "kid": {"at": [3.8, 0.0, 4.2], "facing": -80, "look": "cam"},
-            "adult1": {"walk": {"via": [[6.8, 0.0, 3.4], [-9.0, 0.0, 3.2]], "frames": [0, 44]}, "facing": 90, "look": "cam", "gait": "run"},
+            "adult1": {"walk": {"via": [[6.8, 0.0, 3.4], [-4.0, 0.0, 3.2]], "frames": [0, 44]}, "facing": 90, "look": "cam", "gait": "run"},
             "adult2": {"walk": {"via": [[12.0, 0.0, 3.0], [16.0, 0.0, 3.4]], "frames": [4, 48]}, "facing": -90, "look": "cam", "gait": "run"},
             "mum": {"walk": {"via": [[5.4, 0.0, 2.8], [4.0, 0.0, 2.3]], "frames": [8, 48]}, "facing": 160, "look": "cam", "gait": "run"},
         },
@@ -812,7 +826,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("50", set_name=C, subject="adult1", shot="wide",
         card="Purpose=doors slam, village lockdown | Size=wide held | Continuity=house row doors slamming, adults ducking in",
         figs={
-            "adult1": {"walk": {"via": [[-9.0, 0.0, 3.2], [-12.0, 0.0, 2.3]], "frames": [0, 36]}, "facing": 150, "look": "cam"},
+            "adult1": {"walk": {"via": [[-4.0, 0.0, 3.2], [-12.0, 0.0, 2.3]], "frames": [0, 36]}, "facing": 150, "look": "cam", "gait": "run"},
             "adult2": {"walk": {"via": [[16.0, 0.0, 3.4], [13.0, 0.0, 2.3]], "frames": [4, 40]}, "facing": 170, "look": "cam"},
             "mum": {"at": [4.0, 0.0, 2.3], "facing": 160, "look": "cam"},
         },
@@ -847,12 +861,19 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("52", set_name=C, subject="elder", shot="wide", azimuth=-16, azimuth_to=-10, fov=58, fov_to=54,
         card="Purpose=elder approaches the cat slowly | Size=wide tracking | Continuity=elder east toward cat at barrels",
         figs={
-            "elder": {"walk": {"via": [[-4.0, 0.0, 3.4], [8.0, 0.0, 4.0]], "frames": [0, 52]}, "facing": -90, "look": "cam"},
+            "elder": {"keys": [
+                {"at": [-4.0, 0.0, 3.4], "f": 0, "facing": -90, "gait": "walk"},
+                {"at": [-0.5, 0.0, 3.7], "f": 18, "facing": -90, "gait": "walk"},
+                {"at": [4.5, 0.0, 3.9], "f": 19, "facing": -90, "gait": "walk"},
+                {"at": [8.0, 0.0, 4.0], "f": "end", "facing": -90, "gait": "walk"},
+            ], "look": "cam"},
             "kid": {"walk": {"via": [[3.8, 0.0, 4.2], [3.2, 0.0, 3.1]], "frames": [0, 44]}, "facing": 140, "look": "elder"},
         },
         acts={"elder": [{"kind": "expr", "f": 10, "expr": "worried"}]},
         raw={"fxProps": CAT(10, 4.2, 90), "tags": ["ignore:elder@0-2"]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "elder", "start": 0, "end": "end", "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34}]},
+        cam_overrides={"shots": [
+            {"shot": "wide", "move": "track", "subject": "elder", "start": 0, "end": 19, "size": "wide", "azimuth": -16, "azimuthTo": -10, "fov": 58, "fovTo": 54, "headroom": 0.34},
+            {"shot": "wide", "move": "cut", "subject": "elder", "start": 19, "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 54, "fovTo": 50, "headroom": 0.3}]},
         compose={"see": [{"id": "elder", "f": [6, "end"]}], "open": False})
 
     # 53 Stick nudged forward with his head.
@@ -900,7 +921,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("57", set_name=C, subject="elder", shot="wide", azimuth=16, azimuth_to=10, fov=58, fov_to=54,
         card="Purpose=stick dropped, elder bolts west | Size=wide tracking | Continuity=stick falls at cat's feet",
         figs={
-            "elder": {"walk": {"via": [[8.0, 0.0, 4.0], [-6.0, 0.0, 4.2]], "frames": [0, 46]}, "facing": 90, "look": "cam", "gait": "run"},
+            "elder": {"walk": {"via": [[8.0, 0.0, 4.0], [-2.0, 0.0, 4.2]], "frames": [0, 46]}, "facing": 90, "look": "cam", "gait": "run"},
             "kid": {"at": [3.8, 0.0, 4.2], "facing": -80, "look": "elder"},
         },
         acts={"elder": [{"kind": "expr", "f": "@dropped", "expr": "shock"}]},

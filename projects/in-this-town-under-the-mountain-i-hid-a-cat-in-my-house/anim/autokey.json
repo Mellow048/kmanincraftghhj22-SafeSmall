@@ -326,16 +326,17 @@
         3.0
        ],
        [
-        11.5,
+        8.5,
         0.0,
         2.9
        ]
       ],
-      "start": 10,
-      "speed": 0.2711
+      "start": 6,
+      "speed": 0.1659
      },
      "facing": -90,
-     "look": "kid"
+     "look": "kid",
+     "gait": "run"
     }
    },
    "props": [
@@ -750,7 +751,7 @@
         0.0,
         -0.5
        ],
-       "f": 24,
+       "f": 30,
        "facing": 140,
        "gait": "walk"
       },
@@ -760,7 +761,7 @@
         0.0,
         -2.2
        ],
-       "f": 48,
+       "f": "end",
        "facing": 95,
        "gait": "walk"
       }
@@ -1675,19 +1676,10 @@
    "set": "mouth",
    "cam": {
     "shot": "wide",
-    "subject": {
-     "at": [
-      -1.0,
-      0.0,
-      0.8
-     ],
-     "facing": 0,
-     "h": 2.2,
-     "min_d": 4.2
-    },
+    "subject": "kid",
     "headroom": 0.28,
-    "azimuth": -16,
-    "azimuthTo": -10,
+    "azimuth": 16,
+    "azimuthTo": 10,
     "blend": 0.12,
     "shots": [
      {
@@ -1704,7 +1696,7 @@
        "min_d": 11.0
       },
       "start": 0,
-      "end": "end",
+      "end": 21,
       "size": "wide",
       "azimuth": -6,
       "azimuthTo": 0,
@@ -1712,39 +1704,85 @@
       "fovTo": 58,
       "headroom": 0.3,
       "blend": 0.12
+     },
+     {
+      "shot": "wide",
+      "move": "cut",
+      "subject": {
+       "at": [
+        6.8,
+        0.7,
+        -1.0
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 10.0
+      },
+      "start": 21,
+      "size": "wide",
+      "azimuth": -6,
+      "azimuthTo": 0,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.3
      }
     ]
    },
    "figs": {
     "kid": {
-     "walk": {
-      "via": [
-       [
+     "keys": [
+      {
+       "at": [
         -1.0,
         0.0,
         0.8
        ],
-       [
-        3.5,
+       "f": 0,
+       "facing": -55,
+       "gait": "run"
+      },
+      {
+       "at": [
+        2.0,
         0.0,
-        3.2
+        2.6
        ],
-       [
+       "f": 20,
+       "facing": -80,
+       "gait": "run"
+      },
+      {
+       "at": [
+        6.2,
+        0.0,
+        0.5
+       ],
+       "f": 21,
+       "facing": -165,
+       "gait": "run"
+      },
+      {
+       "at": [
         7.2,
         0.0,
         -3.4
-       ]
-      ],
-      "start": 0,
-      "speed": 0.2754
-     },
-     "facing": -90,
+       ],
+       "f": "end",
+       "facing": -165,
+       "gait": "run"
+      }
+     ],
      "look": [
       7.2,
       0.8,
       -3.4
      ],
-     "gait": "run"
+     "at": [
+      -1.0,
+      0.0,
+      0.8
+     ],
+     "facing": -55
     },
     "cat": {
      "at": [
@@ -1926,8 +1964,8 @@
      "min_d": 4.2
     },
     "headroom": 0.28,
-    "azimuth": 16,
-    "azimuthTo": 10,
+    "azimuth": -16,
+    "azimuthTo": -10,
     "blend": 0.12,
     "shots": [
      {
@@ -1935,7 +1973,7 @@
       "move": "track",
       "subject": "kid",
       "start": 0,
-      "end": "end",
+      "end": 15,
       "size": 0.26,
       "sizeTo": 0.28,
       "azimuth": 78,
@@ -1944,44 +1982,81 @@
       "fovTo": 54,
       "headroom": 0.32,
       "blend": 0.12
+     },
+     {
+      "shot": "wide",
+      "move": "cut",
+      "subject": {
+       "at": [
+        -1.0,
+        0.7,
+        1.2
+       ],
+       "facing": 0,
+       "h": 2.0,
+       "min_d": 10.0
+      },
+      "start": 15,
+      "size": "wide",
+      "azimuth": -6,
+      "azimuthTo": 0,
+      "fov": 58,
+      "fovTo": 54,
+      "headroom": 0.32
      }
     ]
    },
    "figs": {
     "kid": {
-     "walk": {
-      "via": [
-       [
+     "keys": [
+      {
+       "at": [
         7.2,
         0.0,
         -3.0
        ],
-       [
+       "f": 0,
+       "facing": 90,
+       "gait": "run"
+      },
+      {
+       "at": [
         7.0,
         0.0,
         1.6
        ],
-       [
-        3.5,
+       "f": 14,
+       "facing": 90,
+       "gait": "run"
+      },
+      {
+       "at": [
+        1.5,
         0.0,
-        3.4
+        2.8
        ],
-       [
+       "f": 15,
+       "facing": 95,
+       "gait": "run"
+      },
+      {
+       "at": [
         -3.5,
         0.0,
         0.2
-       ]
-      ],
-      "start": 0,
-      "speed": 0.3247
-     },
-     "facing": 90,
-     "look": [
-      -3.5,
-      0.8,
-      0.2
+       ],
+       "f": "end",
+       "facing": 95,
+       "gait": "walk"
+      }
      ],
-     "gait": "run"
+     "look": "cam",
+     "at": [
+      7.2,
+      0.0,
+      -3.0
+     ],
+     "facing": 90
     },
     "cat": {
      "at": [
@@ -5755,13 +5830,13 @@
         3.4
        ],
        [
-        -9.0,
+        -4.0,
         0.0,
         3.2
        ]
       ],
       "start": 0,
-      "speed": 0.3591
+      "speed": 0.2455
      },
      "facing": 90,
      "look": "mum",
@@ -5889,7 +5964,7 @@
     "shot": "wide",
     "subject": {
      "at": [
-      -9.0,
+      -4.0,
       0.0,
       3.2
      ],
@@ -5930,7 +6005,7 @@
      "walk": {
       "via": [
        [
-        -9.0,
+        -4.0,
         0.0,
         3.2
        ],
@@ -5941,14 +6016,15 @@
        ]
       ],
       "start": 0,
-      "speed": 0.087
+      "speed": 0.2236
      },
      "facing": 150,
      "look": [
       -12.0,
       0.8,
       2.3
-     ]
+     ],
+     "gait": "run"
     },
     "adult2": {
      "walk": {
@@ -6260,41 +6336,81 @@
       "move": "track",
       "subject": "elder",
       "start": 0,
-      "end": "end",
+      "end": 19,
       "size": "wide",
-      "azimuth": -80,
-      "azimuthTo": -72,
+      "azimuth": -16,
+      "azimuthTo": -10,
       "fov": 58,
       "fovTo": 54,
       "headroom": 0.34,
       "blend": 0.12
+     },
+     {
+      "shot": "wide",
+      "move": "cut",
+      "subject": "elder",
+      "start": 19,
+      "size": 0.34,
+      "sizeTo": 0.3,
+      "azimuth": -78,
+      "azimuthTo": -70,
+      "fov": 54,
+      "fovTo": 50,
+      "headroom": 0.3
      }
     ]
    },
    "figs": {
     "elder": {
-     "walk": {
-      "via": [
-       [
+     "keys": [
+      {
+       "at": [
         -4.0,
         0.0,
         3.4
        ],
-       [
+       "f": 0,
+       "facing": -90,
+       "gait": "walk"
+      },
+      {
+       "at": [
+        -0.5,
+        0.0,
+        3.7
+       ],
+       "f": 18,
+       "facing": -90,
+       "gait": "walk"
+      },
+      {
+       "at": [
+        4.5,
+        0.0,
+        3.9
+       ],
+       "f": 19,
+       "facing": -90,
+       "gait": "walk"
+      },
+      {
+       "at": [
         8.0,
         0.0,
         4.0
-       ]
-      ],
-      "start": 0,
-      "speed": 0.2311
-     },
-     "facing": -90,
-     "look": [
-      8.0,
-      0.8,
-      4.0
-     ]
+       ],
+       "f": "end",
+       "facing": -90,
+       "gait": "walk"
+      }
+     ],
+     "look": "cam",
+     "at": [
+      -4.0,
+      0.0,
+      3.4
+     ],
+     "facing": -90
     },
     "kid": {
      "walk": {
@@ -6798,13 +6914,13 @@
         4.0
        ],
        [
-        -6.0,
+        -2.0,
         0.0,
         4.2
        ]
       ],
       "start": 0,
-      "speed": 0.3044
+      "speed": 0.2174
      },
      "facing": 90,
      "look": "cat",
