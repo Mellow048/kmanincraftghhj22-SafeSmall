@@ -310,8 +310,10 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "headDrop", "f": "@rain", "len": 26}, {"kind": "expr", "f": 6, "expr": "worried"}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-2.75, 0.5, -3.85], "facing": 0, "h": 1.8, "min_d": 15.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.3}]},
-        compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.02}], "open": False})
+        cam_overrides={"shots": [
+            {"shot": "medium", "move": "hold", "subject": {"at": [1.0, 0.5, -2.2], "facing": 0, "h": 1.3, "min_d": 7.0}, "start": 0, "end": "@rain", "size": "medium", "azimuth": -10, "azimuthTo": -4, "fov": 52, "fovTo": 48},
+            {"shot": "wide", "move": "cut", "subject": {"at": [-6.5, 0.5, -4.5], "facing": 0, "h": 1.6, "min_d": 9.0}, "start": "@rain", "size": "wide", "azimuth": -8, "azimuthTo": 0, "fov": 58, "fovTo": 54, "headroom": 0.3}]},
+        compose={"see": [{"id": "kid", "f": [4, "@rain"]}, {"id": "cat", "f": ["@rain", "end"], "min": 0.05}], "open": False})
 
     # 08 Shivering, fur all wet: CUT to the cat close under the tree, rain dripping off the canopy.
     sb.add_shot("08", set_name=M, subject="cat", shot="three_quarter",
@@ -493,7 +495,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"elder": [{"kind": "point", "f": "@box", "target": [-10.0, 1.0, 4.4], "len": 28}]},
         props=[{"id": "box", "block": "barrel", "heldBy": "kid"}],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-7.2, 0.7, 4.0], "facing": 0, "h": 2.2, "min_d": 10.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-7.0, 0.7, 4.0], "facing": 0, "h": 2.2, "min_d": 11.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 2, "fov": 58, "fovTo": 54, "headroom": 0.34}]},
         compose={"see": [{"id": "elder", "f": [4, "end"]}, {"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 24 "Gunpowder! Lots and lots of gunpowder!"
