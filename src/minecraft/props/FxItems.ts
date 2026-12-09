@@ -73,13 +73,31 @@ const ART: Record<string, string[]> = {
     "................", "................", "................", "................", "................", "......kkkk......",
     ".....kyYYyk.....", "....kyYyyoyk....", "....kyyoyoyk....", "....kyyyooyk....", ".....kyooyk.....", "......kkkk......",
     "................", "................", "................", "................"],
+  cat: [
+    "..k..........k..",
+    ".kok.kkkkkk.kok.",
+    ".kookooooookook.",
+    ".kooooooooooook.",
+    "..kooooooooook..",
+    "..kokooooookok..",
+    "..kooowkwwoook..",
+    "...koowwwwookk..",
+    "....koowwookook.",
+    "...kooowwoooook.",
+    "..koooowwoooook.",
+    "..koooowwoooook.",
+    "..koooowwoooook.",
+    "...kooooooooook.",
+    "....kkooookkkk..",
+    "......kkkk......",
+  ],
 };
 
 /** fx item name -> the internal item name Actors' grip rules read (see the file comment) */
 export const FX_ITEM: Record<string, string> = {
   pouch: "fx_pouch", pouch_half: "fx_pouch_half", megaphone: "fx_megaphone", sandwich: "fx_sandwich", bread: "fx_bread",
   rod: "fx_fishing_rod", torch: "fx_torch", lantern: "fx_lantern_bucket", chisel: "fx_chisel_stick", hammer: "fx_hammer_stick",
-  chalk: "fx_chalk", cap: "fx_cap", coin: "fx_coin",
+  chalk: "fx_chalk", cap: "fx_cap", coin: "fx_coin", cat: "fx_cat",
 };
 export const FX_NAMES = Object.keys(ART);
 

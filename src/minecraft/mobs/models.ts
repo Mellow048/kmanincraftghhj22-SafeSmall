@@ -26,7 +26,7 @@ export type MobModel = {
   scale?: number;
   /** an extra idle on top of the rig's (Mob.tsx poseMob): "witch" = nose wiggle, head bob, robe sway, hat drag;
    *  "chicken" = head bob + pecks, wing ruffles, flapping on a run */
-  idle?: "witch" | "chicken" | "piglin";
+  idle?: "witch" | "chicken" | "piglin" | "cat";
   /** recolour the skin's red pixels to this colour (keeps their shading): red belongs to one character in a short */
   noRed?: string;
   /** legs' walk swing factor for a villager rig (default 0.5; the witch 0.28 so the legs stay inside the robe) */
@@ -77,6 +77,28 @@ const SHEEP: MobModel = {
     { name: "head", at: [0, 6, -8], cubes: [c(0, 0, [-3, -4, -6], [6, 6, 8]), c(0, 0, [-3, -4, -4], [6, 6, 6], { g: 0.6, layer: 1 })] },
     { name: "body", at: [0, 5, 2], rot: [PI / 2, 0, 0], cubes: [c(28, 8, [-4, -10, -7], [8, 16, 6]), c(28, 8, [-4, -10, -7], [8, 16, 6], { g: 1.75, layer: 1 })] },
     ...legs4([0, 16], [4, 12, 4], [-2, 0, -2], 12, 3, 7, -5).map((p) => ({ ...p, cubes: [...p.cubes, { ...p.cubes[0], s: [4, 6, 4] as V3, g: 0.5, layer: 1 }] })),
+  ],
+};
+
+/** OcelotModel / CatModel (1.21, 64x32): the cat's own skeleton (`head` with ears, `body` turned 90 deg, two tail
+ *  segments, four slim legs). `idle: "cat"` in Mob.tsx adds the tail sway, ear flicks, a shiver when it is wet and the
+ *  CatModel sitting pose (read from a `sit` act on the cat). Renderer scale 1; the cat stands about 0.75 blocks. */
+const CAT: MobModel = {
+  tex: [64, 32], rig: "quadruped", head: "head", defaultTexture: "entity/cat/red", idle: "cat",
+  textures: (t) => /^entity\/cat\/(white|black|red|siamese|british_shorthair|calico|persian|ragdoll|tabby|jellie|all_black)$/.test(t),
+  parts: [
+    { name: "head", at: [0, 15, -9], cubes: [c(0, 0, [-2.5, -2, -3], [5, 4, 5]), c(0, 24, [-1.5, -0.001, -4], [3, 2, 2])], kids: [
+      { name: "ear1", at: [-2, -2, 0], cubes: [c(0, 10, [0, -1, 0], [1, 1, 2])] },
+      { name: "ear2", at: [1, -2, 0], cubes: [c(6, 10, [0, -1, 0], [1, 1, 2])] },
+    ] },
+    { name: "body", at: [0, 12, -10], rot: [PI / 2, 0, 0], cubes: [c(20, 0, [-2, 3, -8], [4, 16, 6])] },
+    { name: "tail1", at: [0, 15, 8], rot: [0.9, 0, 0], cubes: [c(0, 15, [-0.5, 0, 0], [1, 8, 1])], kids: [
+      { name: "tail2", at: [0, 8, 0], rot: [0.8278761, 0, 0], cubes: [c(4, 15, [-0.5, 0, 0], [1, 8, 1])] },
+    ] },
+    { name: "left_hind_leg", at: [1.1, 18, 5], cubes: [c(8, 13, [-1, 0, 1], [2, 6, 2])] },
+    { name: "right_hind_leg", at: [-1.1, 18, 5], cubes: [c(8, 13, [-1, 0, 1], [2, 6, 2])] },
+    { name: "left_front_leg", at: [1.2, 14.1, -5], cubes: [c(40, 0, [-1, 0, 0], [2, 10, 2])] },
+    { name: "right_front_leg", at: [-1.2, 14.1, -5], cubes: [c(40, 0, [-1, 0, 0], [2, 10, 2])] },
   ],
 };
 
@@ -364,7 +386,7 @@ const IRON_GOLEM: MobModel = {
 
 /** mob id -> model; player picks wide/slim from the texture path */
 export const MOB_MODELS: Record<string, MobModel> = {
-  cow: COW, pig: PIG, sheep: SHEEP, horse: HORSE, creeper: CREEPER, zombie: ZOMBIE, skeleton: SKELETON, villager: VILLAGER, player: PLAYER_WIDE,
+  cow: COW, pig: PIG, sheep: SHEEP, horse: HORSE, creeper: CREEPER, zombie: ZOMBIE, skeleton: SKELETON, villager: VILLAGER, player: PLAYER_WIDE, cat: CAT,
   witch: WITCH, chicken: CHICKEN, pillager: PILLAGER, vindicator: VINDICATOR, evoker: EVOKER, ravager: RAVAGER, vex: VEX,
   zombified_piglin: ZOMBIFIED_PIGLIN, piglin: PIGLIN, piglin_brute: PIGLIN_BRUTE, zombie_villager: ZOMBIE_VILLAGER, iron_golem: IRON_GOLEM,
 };

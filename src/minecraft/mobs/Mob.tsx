@@ -301,6 +301,87 @@ export const poseMob = (model: MobModel, parts: Map<string, THREE.Group>, at: TH
   if (model.idle === "witch") witchIdle(model, parts, at, yawRad, pose);
   if (model.idle === "chicken") chickenIdle(parts, pose);
   if (model.idle === "piglin") piglinIdle(parts, pose);
+  if (model.idle === "cat") catIdle(parts, pose, model);
+};
+
+/** the cat's own idle: a slow tail sway and an ear flick; a rapid shiver while a `twitch` act is running (the wet cat
+ *  in the rain), and the CatModel sitting pose when a `sit` act is keyed (rear down, front legs straight, tail curled
+ *  round). Sits blend in over `ein` frames and rise after `len` when the act gives an `eout`. */
+const catIdle = (parts: Map<string, THREE.Group>, pose: MobPose, model: MobModel) => {
+  const { age: a, seed: s } = pose, frame = pose.frame ?? 0;
+  const sm = (x: number) => { const t = Math.max(0, Math.min(1, x)); return t * t * (3 - 2 * t); };
+  const body = parts.get("body"), head = parts.get(model.head), t1 = parts.get("tail1"), t2 = parts.get("tail2");
+  const ear1 = parts.get("ear1"), ear2 = parts.get("ear2");
+  const lf = parts.get("left_front_leg"), rf = parts.get("right_front_leg");
+  const lh = parts.get("left_hind_leg"), rh = parts.get("right_hind_leg");
+  // how much the cat is sitting this frame (CatModel.prepareMobModel's sitting pose, blended)
+  let sit = 0;
+  for (const act of pose.acts ?? []) {
+    if (act.kind !== "sit") continue;
+    const ein = act.ein ?? 14, len = act.len ?? 0, t = frame - act.f;
+    if (t < -ein) continue;
+    const up = act.eout !== undefined && len ? sm((t - len) / act.eout) : 0;
+    const k = (t < 0 ? sm((t + ein) / ein) : 1) * (1 - up);
+    sit = Math.max(sit, k);
+  }
+  // the wet shiver: a 3 px tremble on the whole front of the body while the twitch runs
+  let shiver = 0;
+  for (const act of pose.acts ?? []) {
+    if (act.kind !== "twitch") continue;
+    const u = (frame - act.f) / (act.len ?? 20);
+    if (u >= 0 && u <= 1) shiver = Math.max(shiver, Math.sin(u * Math.PI));
+  }
+  // a nose-down nibble: a `sniff` act puts the muzzle to the fish on the ground in three little bites
+  let eat = 0, eatT = 0;
+  for (const act of pose.acts ?? []) {
+    if (act.kind !== "sniff") continue;
+    const len = act.len ?? 36, t = frame - act.f;
+    if (t < -6 || t > len + 8) continue;
+    eat = Math.max(eat, sm((t + 6) / 6) * (1 - sm((t - len) / 8)));
+    eatT = t;
+  }
+  // tail: a lazy side sway and a small lift; sitting curls it round the paws (the game's 1.7278 / 2.6704 rad)
+  if (t1) {
+    t1.rotation.y += Math.sin(a * 0.052 + s * 2) * 0.22 * (1 - 0.5 * sit);
+    t1.rotation.x += Math.sin(a * 0.071 + s) * 0.05 + 0.8278761 * sit;
+  }
+  if (t2) {
+    t2.rotation.y += Math.sin(a * 0.052 + s * 2 + 0.5) * 0.18 * (1 - 0.5 * sit);
+    t2.rotation.x += Math.sin(a * 0.063 + s * 1.7) * 0.08 + 0.1146018 * sit;
+  }
+  // ears: one quick flick every ~4 s, the two ears slightly out of phase
+  const flick = (off: number) => { const u = (a + Math.abs(s) * 53 + off) % 113; return u < 7 ? Math.sin((u / 7) * Math.PI) * 0.38 : 0; };
+  if (ear1) ear1.rotation.z += flick(0) * (1 - 0.6 * sit);
+  if (ear2) ear2.rotation.z -= flick(31) * (1 - 0.6 * sit);
+  if (body && sit > 0.001) {
+    body.rotation.x += (Math.PI / 4 - Math.PI / 2) * sit;
+    body.position.y += -4 * sit;
+    body.position.z += 5 * sit;
+  }
+  if (head && sit > 0.001) {
+    head.position.y += -3.3 * sit;
+    head.position.z += 1 * sit;
+  }
+  if (head && eat > 0.001) {
+    const bite = 0.5 + 0.5 * Math.sin(Math.max(0, eatT) * 0.62);
+    head.rotation.x += (0.48 + 0.16 * bite) * eat;
+  }
+  if (t1 && sit > 0.001) { t1.position.y += 8 * sit; t1.position.z += -2 * sit; }
+  // front legs stand upright, hind legs fold forward under the haunches
+  if (lf) lf.rotation.x = lf.rotation.x * (1 - sit) + (-Math.PI / 20) * sit;
+  if (rf) rf.rotation.x = rf.rotation.x * (1 - sit) + (-Math.PI / 20) * sit;
+  if (lf) { lf.position.y += 2 * sit; lf.position.z += -2 * sit; }
+  if (rf) { rf.position.y += 2 * sit; rf.position.z += -2 * sit; }
+  if (lh) lh.rotation.x = lh.rotation.x * (1 - sit) + (-Math.PI / 2) * sit;
+  if (rh) rh.rotation.x = rh.rotation.x * (1 - sit) + (-Math.PI / 2) * sit;
+  if (lh) { lh.position.y += 3 * sit; lh.position.z += -4 * sit; }
+  if (rh) { rh.position.y += 3 * sit; rh.position.z += -4 * sit; }
+  if (shiver > 0.001) {
+    const w = shiver * (1 - 0.4 * sit);
+    if (body) body.position.x += Math.sin(a * 1.9 + s) * 0.22 * w;
+    if (head) { head.position.x += Math.sin(a * 2.1 + s + 1) * 0.18 * w; head.rotation.z += Math.sin(a * 2.3 + s) * 0.025 * w; }
+    if (t2) t2.rotation.y += Math.sin(a * 2.4 + s) * 0.08 * w;
+  }
 };
 
 /** a chicken's idle on the quadruped rig: a quick head bob, a peck at the ground now and then (seeded), a wing ruffle,

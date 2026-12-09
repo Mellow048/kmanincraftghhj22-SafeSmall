@@ -117,7 +117,7 @@
       "cue": "09",
       "word": "scare",
       "sfx": "sting",
-      "trim": -2
+      "trim": -6
     },
     {
       "cue": "10",
@@ -329,7 +329,7 @@
     },
     {
       "cue": "43",
-      "word": "Then\u2014",
+      "word": "Then—",
       "sfx": "riser",
       "trim": -6
     },

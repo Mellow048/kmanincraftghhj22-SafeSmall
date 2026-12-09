@@ -39,37 +39,33 @@ def _build_cave(sets_dir: Path) -> dict:
     mum_house = st.add_house(1, z0=-4, w=6, d=5, wall="bricks", roof="spruce_planks", door="open")
     st.add_house(10, z0=-6, w=6, d=5, wall="dark_oak_planks", roof="spruce_planks", door="open")
     bell = st.add_clock_tower(-1, z0=-9, h=9)
-    # Kid's bed nook at his doorway (visible from the street): bed slab + pillow.
-    st.fill(-13, 0, 1, -11, 0, 2, "oak_planks")
+    # Kid's bed nook at his doorway (visible from the street): a one-row slab + pillow, kept north of the acting lane.
+    st.fill(-13, 0, 1, -11, 0, 1, "oak_planks")
     st.set(-12, 1, 1, "bricks")
-    st.set(-12, 1, 2, "white_concrete")
-    # Fish barrel + trap crate at Mum's house front.
-    st.set(3, 0, 1, "barrel")
-    st.set(4, 1, 1, "barrel")
-    # Trap crate frame: four posts + top slab propped at Mum's front yard (fish under it in anim).
-    for cx, cz in ((5, 1), (7, 1), (5, 3), (7, 3)):
+    # Fish barrel + trap crate at Mum's house front. Keep both on the north verge (z <= 1): no y=0 furniture in the lane.
+    st.set(2, 0, 1, "barrel")
+    st.set(2, 1, 1, "barrel")
+    for cx, cz in ((5, 0), (8, 0), (5, 1), (8, 1)):
         st.set(cx, 0, cz, "oak_log")
         st.set(cx, 1, cz, "oak_log")
-    st.fill(5, 2, 1, 7, 2, 3, "oak_planks")
-    # Gunpowder stall west end (kid's delivery depot) + powder barrels in the square centre-east.
+    st.fill(5, 2, 0, 8, 2, 1, "oak_planks")
+    # Gunpowder stall west end (kid's delivery depot) + powder barrels on the east north verge.
     st.fill(-18, 0, 1, -15, 0, 1, "oak_planks")
     st.set(-17, 1, 1, "barrel")
-    for bx, bz in ((8, 2), (9, 2), (8, 3), (10, 1)):
+    for bx, bz in ((12, 1), (13, 1), (14, 1)):
         st.set(bx, 0, bz, "barrel")
-    # Coal cart spot mid-street (cart body as a low planks platform on wheels).
-    st.fill(-4, 0, 2, -2, 0, 3, "oak_planks")
-    st.set(-4, 1, 2, "obsidian")
-    st.set(-3, 1, 3, "obsidian")
+    # Coal cart spot on the north verge (low planks platform + coal lumps), clear of every actor path.
+    st.fill(-4, 0, 1, -2, 0, 1, "oak_planks")
+    st.set(-4, 1, 1, "obsidian")
+    st.set(-3, 1, 1, "obsidian")
     # Gate arch at the east end: stone wall with a dark tunnel gap + lamp posts.
     st.fill(20, 0, -6, 21, 5, -6, "stone_bricks")
     st.set(20, 0, -4, "oak_log"); st.set(20, 1, -4, "oak_log"); st.set(20, 2, -4, "oak_log"); st.set(20, 3, -4, "lantern")
     st.set(21, 0, -2, "oak_log"); st.set(21, 1, -2, "oak_log"); st.set(21, 2, -2, "oak_log"); st.set(21, 3, -2, "lantern")
     st.fill(20, 4, -6, 21, 5, -2, "stone_bricks")
     for lx in (-16, -10, -4, 2, 8, 14, 18):
-        st.add_lamp(lx, 2, lit=True)
-    # South-side low dressing (crates/barrels at z=7, below the camera corridor sightline).
-    for cx, cz in ((-12, 7), (-2, 7), (6, 7), (14, 7)):
-        st.set(cx, 0, cz, "barrel")
+        st.add_lamp(lx, 1, lit=True)
+    # The south camera corridor stays completely clear: no z=7 furniture between lens and actors.
     Stage.write_variant(sets_dir, "cave", st.build_voxel("cave"), backdrop_seed=71)
     return {"bell_at": bell["bell_at"], "kid_door": kid_house["door_at"], "mum_door": mum_house["door_at"]}
 
@@ -78,22 +74,23 @@ def _build_mouth(sets_dir: Path) -> None:
     st = Stage(sky="sunset", fog_near=22, fog_far=80)
     st.set_ground(x0=-14, x1=14, z0=-10, z1=12, top="grass_block", path_z=(3, 6), path_block="dirt_path")
     st.add_trees([-11, -7, 9, 12], z=-8, h=5)
-    # Mountain face with the dark cave mouth arch (east) and a smaller side crack.
+    # Mountain face with the dark cave mouth arch (east) and a smaller side crack. The arch is a real two-deep
+    # tunnel so the kid can walk north into the dark (shot 98), with a deepslate plug so the back reads as night.
     st.fill(2, 0, -6, 13, 6, -5, "stone_bricks")
     for x in range(5, 11):
         for y in range(0, 4):
             st.pop(x, y, -5)
+            st.pop(x, y, -6)
+    st.fill(4, 0, -7, 11, 4, -7, "deepslate_bricks")
     st.fill(5, 4, -5, 10, 5, -5, "stone_bricks")
     st.set(5, 0, -4, "oak_log"); st.set(5, 1, -4, "oak_log"); st.set(5, 2, -4, "oak_log"); st.set(5, 3, -4, "lantern")
     st.set(10, 0, -4, "oak_log"); st.set(10, 1, -4, "oak_log"); st.set(10, 2, -4, "oak_log"); st.set(10, 3, -4, "lantern")
-    # Rain puddles (water at y=-1 in stone rims) + wet rocks where the cat sits.
+    # Rain puddles (water at y=-1 in stone rims) + a wet rock beside where the cat sits.
     for px, pz in ((-6, 2), (-2, 5), (2, 2), (6, 5)):
         st.set(px, 0, pz, "water")
         st.set(px + 1, 0, pz, "water")
-    st.set(-1, 0, 3, "cobblestone")
-    st.set(-2, 0, 4, "cobblestone")
-    st.add_lamp(4, 0, lit=True)
-    st.add_lamp(11, 0, lit=True)
+    st.add_lamp(2, 1, lit=True)
+    st.add_lamp(13, 1, lit=True)
     Stage.write_variant(sets_dir, "mouth", st.build_voxel("mouth"), backdrop_seed=72)
 
 
@@ -118,7 +115,7 @@ def main() -> None:
         "kid_door": meta["kid_door"],
         "mum_door": meta["mum_door"],
         "bed_at": [-12.0, 0.0, 1.5],
-        "trap_at": [6.0, 0.0, 2.0],
+        "trap_at": [6.0, 0.0, 0.5],
         "fish_barrel": [3.0, 0.0, 1.0],
         "cart_at": [-3.0, 0.0, 2.5],
         "gate_at": [8.0, 0.0, 3.5],

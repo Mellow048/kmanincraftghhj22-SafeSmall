@@ -594,5 +594,10 @@ def build_cam_keys(sid: str, s_spec: dict, keys: dict, heights: dict, prev_pose,
         pose["pos"] = new_pos
         pose["look"] = _add(pose["look"], delta)
         cam_keys.append(cam(f, pose["pos"], pose["look"], round(pose["fov"], 2), "linear", cut=(f in cut_frames), up=pose.get("up")))
-    end_pose = eval_cam(float(n - 1))
+    # Chain from the actual final key (post-_unstick_pos), not a fresh eval: the next shot's f0 blend must
+    # start exactly where this shot's sampled keys ended, or the gate sees a CAM_TELEPORT at the seam.
+    end_key = next((k for k in reversed(cam_keys) if k["f"] <= n - 1), cam_keys[-1])
+    end_pose = {"pos": list(end_key["pos"]), "look": list(end_key["look"]), "fov": float(end_key["fov"])}
+    if end_key.get("up"):
+        end_pose["up"] = list(end_key["up"])
     return cam_keys, end_pose, whips

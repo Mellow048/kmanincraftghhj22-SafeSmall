@@ -1,0 +1,120 @@
+{
+  "tool": "scripts/sound.py v1",
+  "film": "in-this-town-under-the-mountain-i-hid-a-cat-in-my-house",
+  "mix": "projects/in-this-town-under-the-mountain-i-hid-a-cat-in-my-house/audio/mix.mp3",
+  "seconds": 174.8,
+  "built_from": {
+    "timing.json": "9b7230d5d47e9c5a7defac59036c2eb928f21dae",
+    "sound.json": "06146354c589351e358d54a7c9a7edfa8e57ca87",
+    "narration.mp3": "1e2ffe9a26c87cf46a2963fbfbc961eb4e7df83a"
+  },
+  "mix_sha1": "e456912beb64d275477ce89518eb8d214289a9b9",
+  "music_sections": [
+    {
+      "from": "01",
+      "mood": "town",
+      "at": 0.0,
+      "track": "assets/music/InThisTownMusic.aac"
+    },
+    {
+      "from": "06",
+      "mood": "curious",
+      "at": 9.77
+    },
+    {
+      "from": "20",
+      "mood": "sad",
+      "at": 35.63,
+      "track": "assets/music/in_this_town_sad.m4a"
+    },
+    {
+      "from": "28",
+      "mood": "town",
+      "at": 53.37,
+      "track": "assets/music/InThisTownMusic.aac"
+    }
+  ],
+  "music_file": {
+    "path": "assets/music/InThisTownMusic.aac",
+    "sha1": "ac78c0596b68de45928fe2e3eb7d6179c70a8b8d"
+  },
+  "music_files": [
+    {
+      "path": "assets/music/InThisTownMusic.aac",
+      "sha1": "ac78c0596b68de45928fe2e3eb7d6179c70a8b8d"
+    },
+    {
+      "path": "assets/music/in_this_town_sad.m4a",
+      "sha1": "d42b4f65bcd6b5ce4a72f8229e28f531f6d767f4"
+    }
+  ],
+  "beds": 4,
+  "measured": {
+    "musicUnderVoiceDb": 17.3,
+    "secondsWithoutMusic": 0.4,
+    "bedsUnderVoiceDb": 24.1,
+    "sfx": 117,
+    "sfxPerMinute": 40.2,
+    "sfxKinds": 25,
+    "longestGapSeconds": 4.4,
+    "longestGapAt": 161.3,
+    "sfxBuried": 13,
+    "voiceOverRestMedianDb": 15.5,
+    "voiceOverRestWorstDb": 4.9,
+    "voiceOverRestWorst": [
+      {
+        "db": 4.9,
+        "t": 16.3,
+        "cue": "09",
+        "sounding": [
+          "sting"
+        ]
+      },
+      {
+        "db": 5.1,
+        "t": 0.7,
+        "cue": "01",
+        "sounding": [
+          "sting"
+        ]
+      },
+      {
+        "db": 6.5,
+        "t": 64.1,
+        "cue": "33",
+        "sounding": [
+          "sting"
+        ]
+      },
+      {
+        "db": 6.6,
+        "t": 3.4,
+        "cue": "02",
+        "sounding": [
+          "sparkle"
+        ]
+      },
+      {
+        "db": 8.2,
+        "t": 0.0,
+        "cue": "01",
+        "sounding": [
+          "pop",
+          "sting"
+        ]
+      },
+      {
+        "db": 8.6,
+        "t": 115.7,
+        "cue": "66",
+        "sounding": [
+          "chime"
+        ]
+      }
+    ],
+    "lufs": -14.8,
+    "truePeakDb": -2.2,
+    "limiterMaxDb": 0.9
+  },
+  "failures": []
+}

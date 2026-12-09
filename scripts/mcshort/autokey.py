@@ -272,6 +272,8 @@ def _figs(sid, s, base=None):
             m = {"id": fid, "mob": cf["mob"], "at": at, "facing": k[0]["facing"], "action": "idle"}
             if cf.get("baby"):
                 m["baby"] = True
+            if cf.get("variant"):
+                m["variant"] = cf["variant"]
             if cf.get("overlays"):
                 m["overlays"] = cf["overlays"]
         else:
@@ -671,7 +673,7 @@ def auto(sid, prefix=None):
     props = w_props + list(s.get("props") or [])         # e.g. [{"id": "pick", "item": "netherite_pickaxe", "heldBy": "griefer"}]: a held item
     if mobs or props:
         from mcshort.waves import cast_set
-        props = [{"at": None, "facing": 0, **p} for p in props]
+        props = [{"at": None, "heldBy": None, "facing": 0, **p} for p in props]
         env = cast_set(base, f"{prefix or SPEC.get('prefix', 'a')}{sid}", mobs=mobs, props=props)
         cells = _solid(env)
     note = "sketch ok" if use_sketch else "no fit"
