@@ -287,11 +287,15 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("06", set_name=M, cut=True, subject="kid", shot="wide", fov=58, fov_to=54,
         card="Purpose=curious, exits the cave mouth to the arch entrance | Size=wide follow-rear | Continuity=kid south-to-north into the arch, gaze west",
         figs={
-            "kid": {"walk": {"via": [[6.0, 0.0, 4.2], [6.8, 0.0, 0.5], [6.8, 0.0, -4.2]], "frames": [0, 48]}, "facing": 180, "look": [-7.0, 0.5, -5.5]},
+            "kid": {"keys": [
+                {"at": [6.0, 0.0, 4.2], "f": 0, "facing": 180, "gait": "walk"},
+                {"at": [6.8, 0.0, 0.5], "f": 24, "facing": 140, "gait": "walk"},
+                {"at": [3.5, 0.0, -1.5], "f": 48, "facing": 95, "gait": "walk"},
+            ], "look": [-7.0, 0.5, -5.5]},
         },
         acts={"kid": [{"kind": "expr", "f": "@curious", "expr": "worried"}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": 175, "azimuthTo": 165, "fov": 58, "fovTo": 54, "headroom": 0.3}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": 120, "azimuthTo": 100, "fov": 58, "fovTo": 54, "headroom": 0.3}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 07 Tiny cat under the tree in the rain: OTS from behind the kid at the arch reveals her.
@@ -299,14 +303,14 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=OTS reveal: tiny wet cat under the tree across the ledge | Size=over-shoulder medium | Continuity=kid at arch mouth turned west, cat distant under canopy",
         figs={
             "kid": {"keys": [
-                {"at": [6.8, 0.0, -4.2], "f": 0, "facing": 180},
-                {"at": [6.8, 0.0, -4.2], "f": 12, "facing": 90},
-                {"at": [6.8, 0.0, -4.2], "f": "end", "facing": 90},
+                {"at": [3.5, 0.0, -1.5], "f": 0, "facing": 180},
+                {"at": [3.5, 0.0, -1.5], "f": 12, "facing": 95},
+                {"at": [3.5, 0.0, -1.5], "f": "end", "facing": 95},
             ], "look": [-7.0, 0.5, -5.5]},
         },
         acts={"kid": [{"kind": "headDrop", "f": "@rain", "len": 26}, {"kind": "expr", "f": 6, "expr": "worried"}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [0.3, 0.5, -4.8], "facing": 0, "h": 1.8, "min_d": 20.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 68, "fovTo": 66, "headroom": 0.3}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-1.2, 0.5, -3.2], "facing": 0, "h": 1.8, "min_d": 17.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 66, "fovTo": 64, "headroom": 0.3}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.02}], "open": False})
 
     # 08 Shivering, fur all wet: CUT to the cat close under the tree, rain dripping off the canopy.

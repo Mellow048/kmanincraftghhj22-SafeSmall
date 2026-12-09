@@ -41,7 +41,7 @@ const NONE: Prop[] = [];
 const propObject = (p: Prop, lw: LoadedWorld, unit: number, held: boolean, hand = 0.85): THREE.Object3D | null => {
   const s = p.scale ?? 1;
   if (p.sprite) return itemMesh(lw.textures[p.sprite], unit * s * (held ? hand : 0.5), held ? [-6, 2] : [0, 8]);
-  if (p.model) { const g = blockObject(p.model, lw.textures); g.scale.setScalar(unit * s * (held ? 0.4 : 1)); return g; }
+  if (p.model) { const g = blockObject(p.model, lw.textures); g.scale.setScalar(unit * s * (held ? 0.4 : 1)); const w = new THREE.Group(); w.add(g); return w; }
   return null;
 };
 
