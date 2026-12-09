@@ -15435,8 +15435,8 @@
   ],
   "sky": {
     "preset": "sunset",
-    "fogNear": 22,
-    "fogFar": 80
+    "fogNear": 30,
+    "fogFar": 130
   },
   "mobs": [],
   "props": [],

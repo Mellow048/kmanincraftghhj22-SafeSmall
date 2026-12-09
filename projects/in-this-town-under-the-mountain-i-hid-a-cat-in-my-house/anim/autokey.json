@@ -181,13 +181,13 @@
      "id": "powder",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -342,13 +342,13 @@
      "id": "powder",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -457,7 +457,7 @@
      "id": "powder",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "pkg1",
@@ -562,7 +562,7 @@
      "id": "powder",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     }
    ],
    "acts": {
@@ -659,7 +659,7 @@
      "id": "powder",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     }
    ],
    "acts": {
@@ -791,11 +791,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     }
@@ -924,11 +924,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -1019,11 +1019,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -1061,11 +1061,11 @@
        "at": [
         6.8,
         0.5,
-        -4.4
+        -5.1
        ],
        "facing": 0,
        "h": 1.2,
-       "min_d": 5.5
+       "min_d": 4.6
       },
       "start": 0,
       "end": "end",
@@ -1083,7 +1083,7 @@
      "at": [
       6.8,
       0.0,
-      -4.2
+      -5.3
      ],
      "facing": 90,
      "look": [
@@ -1134,11 +1134,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -1175,11 +1175,11 @@
        "at": [
         6.8,
         0.5,
-        -4.4
+        -5.1
        ],
        "facing": 0,
        "h": 1.2,
-       "min_d": 5.5
+       "min_d": 4.6
       },
       "start": 0,
       "end": "end",
@@ -1199,7 +1199,7 @@
        [
         6.8,
         0.0,
-        -4.2
+        -5.3
        ],
        [
         7.6,
@@ -1208,7 +1208,7 @@
        ]
       ],
       "start": 0,
-      "speed": 0.0504
+      "speed": 0.04
      },
      "facing": 180,
      "look": [
@@ -1252,11 +1252,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -1417,11 +1417,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -1456,21 +1456,21 @@
       "move": "hold",
       "subject": {
        "at": [
-        -3.4,
+        -3.2,
         0.5,
-        -1.8
+        -1.6
        ],
        "facing": 0,
        "h": 1.4,
-       "min_d": 12.5
+       "min_d": 10.5
       },
       "start": 0,
       "end": "end",
       "size": "wide",
       "azimuth": -6,
       "azimuthTo": 0,
-      "fov": 60,
-      "fovTo": 56,
+      "fov": 62,
+      "fovTo": 58,
       "blend": 0.12
      }
     ]
@@ -1534,11 +1534,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -1607,11 +1607,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -1737,11 +1737,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -1959,7 +1959,7 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     }
    ],
    "acts": {
@@ -1982,11 +1982,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -2028,15 +2028,15 @@
        ],
        "facing": 0,
        "h": 1.4,
-       "min_d": 9.5
+       "min_d": 8.0
       },
       "start": 0,
       "end": "end",
       "size": "wide",
       "azimuth": -4,
       "azimuthTo": 0,
-      "fov": 56,
-      "fovTo": 52,
+      "fov": 60,
+      "fovTo": 56,
       "blend": 0.12
      }
     ]
@@ -2108,11 +2108,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -2153,15 +2153,15 @@
        ],
        "facing": 0,
        "h": 1.4,
-       "min_d": 9.5
+       "min_d": 8.0
       },
       "start": 0,
       "end": "end",
       "size": "wide",
       "azimuth": -4,
       "azimuthTo": 0,
-      "fov": 56,
-      "fovTo": 52,
+      "fov": 60,
+      "fovTo": 56,
       "blend": 0.12
      }
     ]
@@ -2241,11 +2241,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -2267,7 +2267,7 @@
       "id": "cat",
       "f": [
        4,
-       "end"
+       34
       ],
       "min": 0.04
      }
@@ -2294,15 +2294,15 @@
        ],
        "facing": 0,
        "h": 1.4,
-       "min_d": 9.5
+       "min_d": 8.0
       },
       "start": 0,
       "end": "end",
       "size": "wide",
       "azimuth": -4,
       "azimuthTo": 0,
-      "fov": 56,
-      "fovTo": 52,
+      "fov": 60,
+      "fovTo": 56,
       "blend": 0.12
      }
     ]
@@ -2359,11 +2359,11 @@
      "keys": [
       [
        0,
-       1.0
+       0.55
       ],
       [
        "end",
-       0.9
+       0.45
       ]
      ]
     },
@@ -2516,13 +2516,13 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -2610,13 +2610,13 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -2733,13 +2733,13 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -2845,13 +2845,13 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -2950,13 +2950,13 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -3043,13 +3043,13 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -3147,13 +3147,13 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -3270,13 +3270,13 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     },
     {
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -3394,7 +3394,7 @@
      "id": "box",
      "block": "barrel",
      "heldBy": "kid",
-     "scale": 2.1
+     "scale": 3.2
     }
    ],
    "acts": {
@@ -6177,7 +6177,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -6290,7 +6290,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -6408,7 +6408,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -6511,7 +6511,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -6581,7 +6581,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -6706,7 +6706,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -8037,7 +8037,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -8126,7 +8126,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -8246,7 +8246,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -8337,7 +8337,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -9054,7 +9054,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -9189,7 +9189,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -9327,7 +9327,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -10009,7 +10009,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -10130,7 +10130,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -10302,7 +10302,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -10462,7 +10462,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {
@@ -11251,7 +11251,7 @@
      "id": "beard",
      "block": "white_concrete",
      "heldBy": "elder",
-     "scale": 0.9
+     "scale": 1.3
     }
    ],
    "acts": {

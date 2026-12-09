@@ -39,7 +39,7 @@ CAST = {
     "cat": {"mob": "cat", "variant": "entity/cat/red", "h": 0.62},
 }
 
-RAIN = {"storm": {"keys": [[0, 1.0], ["end", 0.9]]}}
+RAIN = {"storm": {"keys": [[0, 0.55], ["end", 0.45]]}}
 CAT = lambda x, z, f=0: {"cat": {"item": "fx:cat", "at": [x, 0, z], "facing": f, "scale": 1.7}}
 FLASH = {"flashback": [[0, 1.0], ["end", 1.0]]}
 
@@ -145,11 +145,11 @@ def build_autokey(proj_dir: Path) -> None:
         _props0 = list(kw.get("props") or [])
         for _p in _props0:
             if isinstance(_p, dict) and _p.get("heldBy") == "kid" and _p.get("block") == "barrel":
-                _p.setdefault("scale", 2.1)
+                _p.setdefault("scale", 3.2)
             if isinstance(_p, dict) and _p.get("id") == "box" and _p.get("at") is not None:
                 _p.setdefault("scale", 1.25)
         if "elder" in _figs0 and sid not in ("73", "74", "75", "76") and not any(_p.get("id") == "beard" for _p in _props0 if isinstance(_p, dict)):
-            _props0.append({"id": "beard", "block": "white_concrete", "heldBy": "elder", "scale": 0.9})
+            _props0.append({"id": "beard", "block": "white_concrete", "heldBy": "elder", "scale": 1.3})
         if _props0:
             kw["props"] = _props0
         if "azimuth" in kw:
@@ -321,18 +321,18 @@ def build_autokey(proj_dir: Path) -> None:
     # 09 Cats scare creepers: kid dry under the arch lintel, WHOLE BODY trembling at the sight.
     sb.add_shot("09", set_name=M, subject="kid", shot="medium",
         card="Purpose=scared of cats, whole body shaking under the arch | Size=medium | Continuity=kid at arch mouth, cat distant west",
-        figs={"kid": {"at": [6.8, 0.0, -4.2], "facing": 90, "look": [-7.0, 0.5, -5.5]}},
+        figs={"kid": {"at": [6.8, 0.0, -5.3], "facing": 90, "look": [-7.0, 0.5, -5.5]}},
         acts={"kid": [{"kind": "expr", "f": "@scare", "expr": "worried"}, {"kind": "headShake", "f": "@shaking", "len": 28}, {"kind": "bounce", "f": "@shaking", "n": 6, "every": 5, "hop": 0.035}]},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [6.8, 0.5, -4.4], "facing": 0, "h": 1.2, "min_d": 5.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 0, "fov": 52, "fovTo": 48}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [6.8, 0.5, -5.1], "facing": 0, "h": 1.2, "min_d": 4.6}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 0, "fov": 52, "fovTo": 48}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 10 Wanted to run back inside: kid backs north into the tunnel shadow, glancing at her.
     sb.add_shot("10", set_name=M, subject="kid", shot="three_quarter",
         card="Purpose=wants to run back inside | Size=medium | Continuity=kid retreats into the arch dark, stops",
-        figs={"kid": {"walk": {"via": [[6.8, 0.0, -4.2], [7.6, 0.0, -5.6]], "frames": [0, 32]}, "facing": 180, "look": [-7.0, 0.5, -5.5]}},
+        figs={"kid": {"walk": {"via": [[6.8, 0.0, -5.3], [7.6, 0.0, -5.6]], "frames": [0, 32]}, "facing": 180, "look": [-7.0, 0.5, -5.5]}},
         acts={"kid": [{"kind": "headDrop", "f": "@inside", "len": 26}, {"kind": "expr", "f": 6, "expr": "worried"}]},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [6.8, 0.5, -4.4], "facing": 0, "h": 1.2, "min_d": 5.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 0, "fov": 52, "fovTo": 48}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [6.8, 0.5, -5.1], "facing": 0, "h": 1.2, "min_d": 4.6}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 0, "fov": 52, "fovTo": 48}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -358,7 +358,7 @@ def build_autokey(proj_dir: Path) -> None:
         figs={"kid": {"at": [-1.0, 0.0, 0.8], "facing": 135, "look": [-7.0, 0.5, -5.5]}},
         acts={"kid": [{"kind": "reach", "f": "@close", "target": [-7.0, 0.5, -5.5], "len": 36}, {"kind": "headShake", "f": "@scared", "len": 22}, {"kind": "expr", "f": "@scared", "expr": "worried"}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-3.4, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 12.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 60, "fovTo": 56}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-3.2, 0.5, -1.6], "facing": 0, "h": 1.4, "min_d": 10.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 58}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.04}], "open": False})
 
     # 13 Idea! (excited spark)
@@ -402,7 +402,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=box placed beside the tree, kid retreats to wait | Size=medium | Continuity=box down SE of cat, kid east of it",
         figs={"kid": {"at": [-3.5, 0.0, 0.2], "facing": 145, "look": [-7.0, 0.5, -5.5]}},
         acts={"kid": [{"kind": "place", "f": "@side", "target": [-5.8, 0.5, -3.2], "len": 26}, {"kind": "expr", "f": "@side", "expr": "worried"}]},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 9.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 56, "fovTo": 52}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 60, "fovTo": 56}]},
         props=[{"id": "box", "block": "barrel", "at": [-5.8, 0.0, -3.2], "facing": 90}],
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
@@ -418,15 +418,15 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "box", "block": "barrel", "at": [-5.8, 0.0, -3.2], "facing": 90}],
         raw={**RAIN},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 9.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 56, "fovTo": 52}]},
-        compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.04}], "open": False})
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 60, "fovTo": 56}]},
+        compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, 34], "min": 0.04}], "open": False})
 
     # 19 Kid nudges the lid shut from the east side; the box never moves, cat hidden inside.
     sb.add_shot("19", set_name=M, subject="kid", shot="medium",
         card="Purpose=lid nudged shut, box stays put with cat inside | Size=medium | Continuity=kid east reaching to box top",
         figs={"kid": {"at": [-3.5, 0.0, 0.2], "facing": 145, "look": [-5.8, 0.8, -3.2]}},
         acts={"kid": [{"kind": "reach", "f": "@shut", "target": [-5.8, 1.0, -3.2], "len": 28}, {"kind": "expr", "f": "@shut", "expr": "worried"}]},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 9.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 56, "fovTo": 52}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 60, "fovTo": 56}]},
         props=[{"id": "box", "block": "barrel", "at": [-5.8, 0.0, -3.2], "facing": 90}],
         raw=RAIN,
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})

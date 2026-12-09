@@ -96,7 +96,7 @@ def _build_cave(sets_dir: Path) -> dict:
 
 
 def _build_mouth(sets_dir: Path) -> None:
-    st = Stage(sky="sunset", fog_near=22, fog_far=80)
+    st = Stage(sky="sunset", fog_near=30, fog_far=130)
     st.set_ground(x0=-14, x1=14, z0=-10, z1=12, top="grass_block", path_z=(3, 6), path_block="dirt_path")
     st.add_trees([-11, -7, 9, 12], z=-8, h=5)
     # Mountain face with the dark cave mouth arch (east) and a smaller side crack. The arch is a real two-deep
