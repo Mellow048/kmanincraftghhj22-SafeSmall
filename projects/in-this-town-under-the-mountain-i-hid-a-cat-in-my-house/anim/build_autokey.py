@@ -27,7 +27,7 @@ from safecraft import ShotBuilder  # noqa: E402
 CAST = {
     "kid": {"mob": "creeper", "baby": True, "h": 0.9},
     "mum": {"mob": "creeper", "h": 1.9},
-    "elder": {"mob": "creeper", "h": 2.2},
+    "elder": {"mob": "creeper", "h": 2.2, "scale": 1.18},
     "adult1": {"mob": "creeper", "h": 1.9},
     "adult2": {"mob": "creeper", "h": 1.9},
     "adult3": {"mob": "creeper", "h": 2.1},
@@ -148,8 +148,8 @@ def build_autokey(proj_dir: Path) -> None:
                 _p.setdefault("scale", 2.4)
             if isinstance(_p, dict) and _p.get("id") == "box" and _p.get("at") is not None:
                 _p.setdefault("scale", 1.25)
-        if "elder" in _figs0 and sid not in ("73", "74", "75", "76") and not any(_p.get("id") == "beard" for _p in _props0 if isinstance(_p, dict)):
-            _props0.append({"id": "beard", "block": "white_concrete", "heldBy": "elder", "scale": 1.0})
+        if "elder" in _figs0 and sid not in ("73", "74", "75", "76") and not any(_p.get("heldBy") == "elder" for _p in _props0 if isinstance(_p, dict)):
+            _props0.append({"id": "elderstick", "item": "stick", "scale": 1.7, "heldBy": "elder"})
         if _props0:
             kw["props"] = _props0
         if "azimuth" in kw:
@@ -349,7 +349,7 @@ def build_autokey(proj_dir: Path) -> None:
             {"at": [7.6, 0.0, -5.6], "f": 0, "facing": 180},
             {"at": [7.4, 0.0, -5.2], "f": 10, "facing": 95, "gait": "walk"},
             {"at": [2.5, 0.0, -0.5], "f": 11, "facing": 95, "gait": "walk"},
-            {"at": [-1.0, 0.0, 0.8], "f": 34, "facing": 100, "gait": "walk"},
+            {"at": [-1.0, 0.0, 0.8], "f": "end", "facing": 100, "gait": "walk"},
         ], "look": [-7.0, 0.5, -5.5]}},
         acts={"kid": [{"kind": "reach", "f": "@help", "target": [-7.0, 0.5, -5.5], "len": 28}, {"kind": "expr", "f": "@cold", "expr": "worried"}]},
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
@@ -424,13 +424,17 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "box", "block": "barrel", "at": [-5.8, 0.0, -3.2], "facing": 90}],
         raw={**RAIN},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 60, "fovTo": 56}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 60, "fovTo": 56, "shake": [{"f": "@love", "amp": 0.35, "len": 8}]}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, 34], "min": 0.04}], "open": False})
 
     # 19 Kid nudges the lid shut from the east side; the box never moves, cat hidden inside.
     sb.add_shot("19", set_name=M, subject="kid", shot="medium",
         card="Purpose=lid nudged shut, box stays put with cat inside | Size=medium | Continuity=kid east reaching to box top",
-        figs={"kid": {"at": [-3.5, 0.0, 0.2], "facing": 145, "look": [-5.8, 0.8, -3.2]}},
+        figs={"kid": {"keys": [
+            {"at": [-3.5, 0.0, 0.2], "f": 0, "facing": 145},
+            {"at": [-4.6, 0.0, -1.6], "f": 20, "facing": 150, "gait": "walk"},
+            {"at": [-4.6, 0.0, -1.6], "f": "end", "facing": 150},
+        ], "look": [-5.8, 0.8, -3.2]}},
         acts={"kid": [{"kind": "reach", "f": "@shut", "target": [-5.8, 1.0, -3.2], "len": 28}, {"kind": "expr", "f": "@shut", "expr": "worried"}]},
         cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 60, "fovTo": 56}]},
         props=[{"id": "box", "block": "barrel", "at": [-5.8, 0.0, -3.2], "facing": 90}],
@@ -565,10 +569,18 @@ def build_autokey(proj_dir: Path) -> None:
     # 29 Lid nudged open; cat curled up beside him.
     sb.add_shot("29", set_name=C, subject="kid", shot="medium", azimuth=-14, azimuth_to=-10,
         card="Purpose=lid open, cat curled beside him | Size=medium | Continuity=bed nook at kishouse front",
-        figs={"kid": {"at": [-12.8, 0.0, 3.0], "facing": 90, "look": "cam"}},
-        acts={"kid": [{"kind": "reach", "f": "@open", "target": [-14.0, 0.8, 3.0], "len": 28}, {"kind": "expr", "f": "@curled", "expr": "happy"}]},
+        figs={
+            "kid": {"at": [-12.8, 0.0, 3.0], "facing": 90, "look": "cam"},
+            "cat": {"keys": [
+                {"at": [-13.6, 0.0, 2.2], "f": 0, "facing": 0},
+                {"at": [-12.9, 0.75, 2.4], "f": 7, "facing": 0},
+                {"at": [-12.2, 0.0, 2.6], "f": 14, "facing": 0},
+            ], "look": "kid"},
+        },
+        acts={"kid": [{"kind": "reach", "f": "@open", "target": [-14.0, 0.8, 3.0], "len": 28}, {"kind": "expr", "f": "@curled", "expr": "happy"}],
+              "cat": [{"kind": "sit", "f": 16}]},
         props=[{"id": "box", "block": "barrel", "at": [-14.0, 0.0, 3.0], "facing": 0}],
-        raw={"fxProps": CAT(-12.2, 2.6)},
+        raw={"tags": ["airborne:cat@0-14"]},
         cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-13.2, 0.4, 2.7], "facing": 0, "h": 1.2, "min_d": 5.2}, "azimuth": -12, "azimuthTo": 8, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -710,7 +722,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("43", set_name=C, subject="mum", shot="reaction_closeup",
         card="Purpose=held breath before the reveal | Size=reaction close-up | Continuity=mum solo frozen",
         figs={"mum": {"at": [9.5, 0.0, 3.8], "facing": 20, "look": "cam"}},
-        acts={"mum": [{"kind": "expr", "f": "@then", "expr": "shock"}]},
+        acts={"mum": [{"kind": "expr", "f": "@then", "expr": "shock"}, {"kind": "headDrop", "f": "@then", "len": 20}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 44 Cat shot out of the trap, bolted through the doorway.
@@ -878,7 +890,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("56", set_name=C, subject="elder", shot="reaction_closeup",
         card="Purpose=MEOW! elder reaction | Size=reaction close-up | Continuity=solo elder face",
         figs={"elder": {"at": [8.0, 0.0, 4.0], "facing": 5, "look": "cam"}},
-        acts={"elder": [{"kind": "expr", "f": "@meow", "expr": "shock"}]},
+        acts={"elder": [{"kind": "expr", "f": "@meow", "expr": "shock"}, {"kind": "armsUp", "f": "@meow", "len": 20}]},
         raw={"fxProps": CAT(10, 4.2, 0)},
         compose={"see": [{"id": "elder", "f": [4, "end"]}], "open": False})
 

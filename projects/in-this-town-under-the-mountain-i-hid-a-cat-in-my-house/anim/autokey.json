@@ -22,7 +22,8 @@
   },
   "elder": {
    "mob": "creeper",
-   "h": 2.2
+   "h": 2.2,
+   "scale": 1.18
   },
   "adult1": {
    "mob": "creeper",
@@ -184,10 +185,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -345,10 +346,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -1398,7 +1399,7 @@
         0.0,
         0.8
        ],
-       "f": 34,
+       "f": "end",
        "facing": 100,
        "gait": "walk"
       }
@@ -2200,6 +2201,13 @@
       "azimuthTo": 0,
       "fov": 60,
       "fovTo": 56,
+      "shake": [
+       {
+        "f": "@love",
+        "amp": 0.35,
+        "len": 8
+       }
+      ],
       "blend": 0.12
      }
     ]
@@ -2347,17 +2355,47 @@
    },
    "figs": {
     "kid": {
+     "keys": [
+      {
+       "at": [
+        -3.5,
+        0.0,
+        0.2
+       ],
+       "f": 0,
+       "facing": 145
+      },
+      {
+       "at": [
+        -4.6,
+        0.0,
+        -1.6
+       ],
+       "f": 20,
+       "facing": 150,
+       "gait": "walk"
+      },
+      {
+       "at": [
+        -4.6,
+        0.0,
+        -1.6
+       ],
+       "f": "end",
+       "facing": 150
+      }
+     ],
+     "look": [
+      -5.8,
+      0.8,
+      -3.2
+     ],
      "at": [
       -3.5,
       0.0,
       0.2
      ],
-     "facing": 145,
-     "look": [
-      -5.8,
-      0.8,
-      -3.2
-     ]
+     "facing": 145
     }
    },
    "props": [
@@ -2557,10 +2595,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -2651,10 +2689,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -2774,10 +2812,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -2886,10 +2924,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -2991,10 +3029,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -3084,10 +3122,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -3188,10 +3226,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -3311,10 +3349,10 @@
      "scale": 2.4
     },
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -3520,13 +3558,42 @@
      ]
     },
     "cat": {
-     "at": [
-      -12.2,
-      0.0,
-      2.6
+     "keys": [
+      {
+       "at": [
+        -13.6,
+        0.0,
+        2.2
+       ],
+       "f": 0,
+       "facing": 0
+      },
+      {
+       "at": [
+        -12.9,
+        0.75,
+        2.4
+       ],
+       "f": 7,
+       "facing": 0
+      },
+      {
+       "at": [
+        -12.2,
+        0.0,
+        2.6
+       ],
+       "f": 14,
+       "facing": 0
+      }
      ],
-     "facing": 0.0,
-     "look": "kid"
+     "look": "kid",
+     "at": [
+      -13.6,
+      0.0,
+      2.2
+     ],
+     "facing": 0
     }
    },
    "props": [
@@ -3563,12 +3630,13 @@
     "cat": [
      {
       "kind": "sit",
-      "f": 0
+      "f": 16
      }
     ]
    },
    "raw": {
     "tags": [
+     "airborne:cat@0-14",
      "exit:kid@0-18",
      "exit:cat@0-18"
     ]
@@ -4926,6 +4994,11 @@
       "kind": "expr",
       "f": "@then",
       "expr": "shock"
+     },
+     {
+      "kind": "headDrop",
+      "f": "@then",
+      "len": 20
      }
     ]
    },
@@ -6212,10 +6285,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -6323,12 +6396,6 @@
      "id": "stick",
      "item": "stick",
      "heldBy": "elder"
-    },
-    {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
     }
    ],
    "acts": {
@@ -6441,12 +6508,6 @@
      "id": "stick",
      "item": "stick",
      "heldBy": "elder"
-    },
-    {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
     }
    ],
    "acts": {
@@ -6544,12 +6605,6 @@
      "id": "stick",
      "item": "stick",
      "heldBy": "elder"
-    },
-    {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
     }
    ],
    "acts": {
@@ -6616,10 +6671,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -6628,6 +6683,11 @@
       "kind": "expr",
       "f": "@meow",
       "expr": "shock"
+     },
+     {
+      "kind": "armsUp",
+      "f": "@meow",
+      "len": 20
      }
     ],
     "cat": [
@@ -6739,12 +6799,6 @@
      "id": "stick",
      "item": "stick",
      "heldBy": "elder"
-    },
-    {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
     }
    ],
    "acts": {
@@ -8072,10 +8126,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -8161,10 +8215,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -8281,10 +8335,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -8372,10 +8426,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -9089,10 +9143,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -9224,10 +9278,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -9362,10 +9416,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -10044,10 +10098,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -10165,10 +10219,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -10337,10 +10391,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -10497,10 +10551,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
@@ -11286,10 +11340,10 @@
    },
    "props": [
     {
-     "id": "beard",
-     "block": "white_concrete",
-     "heldBy": "elder",
-     "scale": 1.0
+     "id": "elderstick",
+     "item": "stick",
+     "scale": 1.7,
+     "heldBy": "elder"
     }
    ],
    "acts": {
