@@ -1,53 +1,53 @@
 {
  "film": "in-this-town-under-the-mountain-i-hid-a-cat-in-my-house",
  "fps": 30,
- "duration": 174.8,
+ "duration": 176.5657,
  "estimated": false,
  "wordTiming": "aligned",
  "tempo": 1.4123,
- "wordsPerMinute": 254.4,
+ "wordsPerMinute": 251.9,
  "audio": "projects/in-this-town-under-the-mountain-i-hid-a-cat-in-my-house/audio/narration.mp3",
  "clips": [
   {
    "name": "01-intro-box",
    "at": 0.0,
-   "seconds": 57.94,
+   "seconds": 58.5253,
    "timing": "aligned"
   },
   {
    "name": "03-trap",
-   "at": 58.04,
-   "seconds": 21.516,
+   "at": 58.6263,
+   "seconds": 21.7333,
    "timing": "aligned"
   },
   {
    "name": "04-chase",
-   "at": 79.656,
-   "seconds": 21.772,
+   "at": 80.4606,
+   "seconds": 21.9919,
    "timing": "aligned"
   },
   {
    "name": "05-peek",
-   "at": 101.529,
-   "seconds": 17.964,
+   "at": 102.5545,
+   "seconds": 18.1455,
    "timing": "aligned"
   },
   {
    "name": "06-fallstory",
-   "at": 119.593,
-   "seconds": 18.229,
+   "at": 120.801,
+   "seconds": 18.4131,
    "timing": "aligned"
   },
   {
    "name": "07-gate",
-   "at": 137.922,
-   "seconds": 28.025,
+   "at": 139.3152,
+   "seconds": 28.3081,
    "timing": "aligned"
   },
   {
    "name": "08-fishgate",
-   "at": 166.046,
-   "seconds": 8.253,
+   "at": 167.7232,
+   "seconds": 8.3364,
    "timing": "aligned"
   }
  ],
@@ -308,7 +308,7 @@
    "id": "43",
    "start": 77.6,
    "end": 77.8667,
-   "text": "Then—"
+   "text": "Then\u2014"
   },
   {
    "id": "44",

@@ -23,15 +23,34 @@ from safecraft import Stage  # noqa: E402
 
 def _cave_wall(st: Stage) -> None:
     # Back cave wall behind the houses + side walls, so the street reads enclosed.
-    st.fill(-20, 0, -12, 22, 7, -11, "stone_bricks")
+    st.fill(-20, 0, -12, 22, 8, -11, "stone_bricks")
     st.fill(-20, 0, -11, 22, 0, -11, "deepslate_bricks")
     for x in range(-18, 20, 3):
         st.set(x, 5, -11, "lantern")
+    # Cavern ceiling slab + hanging stalactites: the town sits UNDER the mountain, not in a village street.
+    st.fill(-20, 9, -11, 22, 9, -7, "deepslate_bricks")
+    for sx in range(-18, 22, 4):
+        st.set(sx, 8, -6, "stone_bricks")
+        st.set(sx, 7, -6, "deepslate_bricks")
+        st.set(sx, 6, -6, "stone_bricks")
+    for sx in range(-16, 22, 6):
+        st.set(sx, 8, -3, "deepslate_bricks")
+        st.set(sx, 7, -3, "stone_bricks")
+    # Side rock walls closing the cavern east/west (clear of every actor lane).
+    st.fill(-20, 0, -2, -20, 7, 6, "deepslate_bricks")
+    st.fill(23, 0, -2, 23, 7, 6, "deepslate_bricks")
+    # Free-standing rock pillars on the north verge between houses.
+    for px in (-9, 17):
+        st.fill(px, 0, 1, px, 3, 1, "stone_bricks")
+        st.set(px, 4, 1, "deepslate_bricks")
+    # Stalagmites at the cavern edges.
+    st.set(-19, 0, 1, "stone_bricks"); st.set(-19, 1, 1, "deepslate_bricks")
+    st.set(21, 0, 2, "stone_bricks"); st.set(21, 1, 2, "deepslate_bricks")
 
 
 def _build_cave(sets_dir: Path) -> dict:
-    st = Stage(sky="night", fog_near=20, fog_far=70)
-    st.set_ground(x0=-20, x1=24, z0=-11, z1=13, top="grass_block", path_z=(3, 6), path_block="stone_bricks")
+    st = Stage(sky="night", fog_near=16, fog_far=52)
+    st.set_ground(x0=-20, x1=24, z0=-11, z1=13, top="stone_bricks", path_z=(3, 6), path_block="deepslate_bricks")
     _cave_wall(st)
     # North house row (doorways face the street / camera).
     kid_house = st.add_house(-15, z0=-4, w=6, d=5, wall="oak_planks", roof="spruce_planks", door="open")
@@ -85,6 +104,10 @@ def _build_mouth(sets_dir: Path) -> None:
     st.fill(5, 4, -5, 10, 5, -5, "stone_bricks")
     st.set(5, 0, -4, "oak_log"); st.set(5, 1, -4, "oak_log"); st.set(5, 2, -4, "oak_log"); st.set(5, 3, -4, "lantern")
     st.set(10, 0, -4, "oak_log"); st.set(10, 1, -4, "oak_log"); st.set(10, 2, -4, "oak_log"); st.set(10, 3, -4, "lantern")
+    # Irregular rock teeth on the mountain face either side of the arch opening.
+    for rx, ry, rb in ((2, 5, "deepslate_bricks"), (3, 3, "stone_bricks"), (4, 6, "stone_bricks"),
+                       (11, 6, "deepslate_bricks"), (12, 4, "stone_bricks"), (13, 2, "deepslate_bricks")):
+        st.set(rx, ry, -4, rb)
     # Rain puddles (water at y=-1 in stone rims) + a wet rock beside where the cat sits.
     for px, pz in ((-6, 2), (-2, 5), (2, 2), (6, 5)):
         st.set(px, 0, pz, "water")

@@ -8273,6 +8273,15 @@
       "op": "block",
       "at": [
         2,
+        5,
+        -4
+      ],
+      "block": "deepslate_bricks"
+    },
+    {
+      "op": "block",
+      "at": [
+        2,
         6,
         -6
       ],
@@ -8786,6 +8795,15 @@
       "op": "block",
       "at": [
         3,
+        3,
+        -4
+      ],
+      "block": "stone_bricks"
+    },
+    {
+      "op": "block",
+      "at": [
+        3,
         4,
         -6
       ],
@@ -9418,6 +9436,15 @@
         4,
         6,
         -5
+      ],
+      "block": "stone_bricks"
+    },
+    {
+      "op": "block",
+      "at": [
+        4,
+        6,
+        -4
       ],
       "block": "stone_bricks"
     },
@@ -13636,6 +13663,15 @@
     {
       "op": "block",
       "at": [
+        11,
+        6,
+        -4
+      ],
+      "block": "deepslate_bricks"
+    },
+    {
+      "op": "block",
+      "at": [
         12,
         -2,
         -10
@@ -14206,6 +14242,15 @@
         12,
         4,
         -5
+      ],
+      "block": "stone_bricks"
+    },
+    {
+      "op": "block",
+      "at": [
+        12,
+        4,
+        -4
       ],
       "block": "stone_bricks"
     },
@@ -14793,6 +14838,15 @@
         -5
       ],
       "block": "stone_bricks"
+    },
+    {
+      "op": "block",
+      "at": [
+        13,
+        2,
+        -4
+      ],
+      "block": "deepslate_bricks"
     },
     {
       "op": "block",

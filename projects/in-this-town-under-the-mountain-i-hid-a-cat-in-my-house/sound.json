@@ -2,31 +2,57 @@
   "film": "in-this-town-under-the-mountain-i-hid-a-cat-in-my-house",
   "music": {
     "track": "assets/music/InThisTownMusic.aac",
-    "gain": -16,
+    "gain": -12,
     "sections": [
       {
         "from": "01",
         "mood": "town",
         "track": "assets/music/InThisTownMusic.aac",
-        "gain": 0
+        "gain": 1
       },
       {
         "from": "06",
         "mood": "curious",
-        "gain": -1.5
+        "gain": 0
       },
       {
         "from": "20",
         "mood": "sad",
         "track": "assets/music/in_this_town_sad.m4a",
         "loop": false,
-        "gain": -1
+        "gain": 0
       },
       {
         "from": "28",
         "mood": "town",
         "track": "assets/music/InThisTownMusic.aac",
+        "gain": 1
+      },
+      {
+        "from": "35",
+        "mood": "sad",
+        "track": "assets/music/in_this_town_sad.m4a",
+        "loop": false,
         "gain": 0
+      },
+      {
+        "from": "44",
+        "mood": "town",
+        "track": "assets/music/InThisTownMusic.aac",
+        "gain": 1
+      },
+      {
+        "from": "69",
+        "mood": "sad",
+        "track": "assets/music/in_this_town_sad.m4a",
+        "loop": false,
+        "gain": 0
+      },
+      {
+        "from": "96",
+        "mood": "town",
+        "track": "assets/music/InThisTownMusic.aac",
+        "gain": 1
       }
     ]
   },
@@ -228,14 +254,6 @@
       "trim": -4
     },
     {
-      "cue": "27",
-      "word": "away.",
-      "sfx": "whoosh",
-      "repeat": 2,
-      "every": 0.4,
-      "trim": -2
-    },
-    {
       "cue": "28",
       "word": "rushed",
       "sfx": "step_grass",
@@ -329,7 +347,7 @@
     },
     {
       "cue": "43",
-      "word": "Then—",
+      "word": "Then\u2014",
       "sfx": "riser",
       "trim": -6
     },
@@ -411,7 +429,8 @@
       "cue": "55",
       "word": "turned",
       "sfx": "sting",
-      "trim": -3
+      "trim": -3,
+      "gain": -20
     },
     {
       "cue": "56",
