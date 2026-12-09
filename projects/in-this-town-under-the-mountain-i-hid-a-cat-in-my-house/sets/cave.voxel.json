@@ -22321,7 +22321,7 @@
         -1,
         0
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -22330,7 +22330,7 @@
         -1,
         1
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -22519,7 +22519,7 @@
         1,
         0
       ],
-      "block": "oak_log"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -23149,7 +23149,7 @@
         -1,
         0
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -23158,7 +23158,7 @@
         -1,
         1
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -23329,7 +23329,7 @@
         0,
         0
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -23392,7 +23392,7 @@
         1,
         0
       ],
-      "block": "bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -23464,7 +23464,7 @@
         2,
         1
       ],
-      "block": "oak_planks"
+      "block": "spruce_planks"
     },
     {
       "op": "block",
@@ -24067,7 +24067,7 @@
         -1,
         0
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -24076,7 +24076,7 @@
         -1,
         1
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -24208,6 +24208,15 @@
       "op": "block",
       "at": [
         7,
+        0,
+        0
+      ],
+      "block": "oak_planks"
+    },
+    {
+      "op": "block",
+      "at": [
+        7,
         1,
         -12
       ],
@@ -24221,6 +24230,15 @@
         -11
       ],
       "block": "stone_bricks"
+    },
+    {
+      "op": "block",
+      "at": [
+        7,
+        1,
+        0
+      ],
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -24256,7 +24274,7 @@
         2,
         1
       ],
-      "block": "oak_planks"
+      "block": "spruce_planks"
     },
     {
       "op": "block",
@@ -24742,7 +24760,7 @@
         -1,
         0
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -24751,7 +24769,7 @@
         -1,
         1
       ],
-      "block": "stone_bricks"
+      "block": "oak_planks"
     },
     {
       "op": "block",
@@ -24922,7 +24940,7 @@
         1,
         0
       ],
-      "block": "oak_log"
+      "block": "oak_planks"
     },
     {
       "op": "block",

@@ -68,6 +68,12 @@ def _build_cave(sets_dir: Path) -> dict:
         st.set(cx, 0, cz, "oak_log")
         st.set(cx, 1, cz, "oak_log")
     st.fill(5, 2, 0, 8, 2, 1, "oak_planks")
+    # Crate body: plank floor, back wall and side cheeks (south front stays open so fish/cat read from camera).
+    st.fill(5, -1, 0, 8, -1, 1, "oak_planks")
+    for bx in (6, 7):
+        st.set(bx, 0, 0, "oak_planks"); st.set(bx, 1, 0, "oak_planks")
+    st.set(5, 1, 0, "oak_planks"); st.set(8, 1, 0, "oak_planks")
+    st.set(6, 2, 1, "spruce_planks"); st.set(7, 2, 1, "spruce_planks")
     # Gunpowder stall west end (kid's delivery depot) + powder barrels on the east north verge.
     st.fill(-18, 0, 1, -15, 0, 1, "oak_planks")
     st.set(-17, 1, 1, "barrel")
@@ -108,11 +114,7 @@ def _build_mouth(sets_dir: Path) -> None:
     for rx, ry, rb in ((2, 5, "deepslate_bricks"), (3, 3, "stone_bricks"), (4, 6, "stone_bricks"),
                        (11, 6, "deepslate_bricks"), (12, 4, "stone_bricks"), (13, 2, "deepslate_bricks")):
         st.set(rx, ry, -4, rb)
-    # Rain puddles (water at y=-1 in stone rims) + a wet rock beside where the cat sits.
-    for px, pz in ((-6, 2), (-2, 5), (2, 2), (6, 5)):
-        st.set(px, 0, pz, "water")
-        st.set(px + 1, 0, pz, "water")
-    st.add_lamp(2, 1, lit=True)
+    # No standing water near the actors: the ledge path is wet dirt only.
     st.add_lamp(13, 1, lit=True)
     Stage.write_variant(sets_dir, "mouth", st.build_voxel("mouth"), backdrop_seed=72)
 

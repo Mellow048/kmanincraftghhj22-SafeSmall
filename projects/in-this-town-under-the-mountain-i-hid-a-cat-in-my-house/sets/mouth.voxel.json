@@ -12,8 +12,7 @@
     "lantern": "lantern",
     "oak_leaves": "oak_leaves",
     "oak_log": "oak_log",
-    "stone_bricks": "stone_bricks",
-    "water": "water"
+    "stone_bricks": "stone_bricks"
   },
   "ops": [
     {
@@ -4583,15 +4582,6 @@
       "op": "block",
       "at": [
         -6,
-        0,
-        2
-      ],
-      "block": "water"
-    },
-    {
-      "op": "block",
-      "at": [
-        -6,
         4,
         -10
       ],
@@ -5123,15 +5113,6 @@
       "op": "block",
       "at": [
         -5,
-        0,
-        2
-      ],
-      "block": "water"
-    },
-    {
-      "op": "block",
-      "at": [
-        -5,
         4,
         -10
       ],
@@ -6463,15 +6444,6 @@
     {
       "op": "block",
       "at": [
-        -2,
-        0,
-        5
-      ],
-      "block": "water"
-    },
-    {
-      "op": "block",
-      "at": [
         -1,
         -2,
         -10
@@ -6882,15 +6854,6 @@
         12
       ],
       "block": "grass_block"
-    },
-    {
-      "op": "block",
-      "at": [
-        -1,
-        0,
-        5
-      ],
-      "block": "water"
     },
     {
       "op": "block",
@@ -8156,24 +8119,6 @@
       "op": "block",
       "at": [
         2,
-        0,
-        1
-      ],
-      "block": "oak_log"
-    },
-    {
-      "op": "block",
-      "at": [
-        2,
-        0,
-        2
-      ],
-      "block": "water"
-    },
-    {
-      "op": "block",
-      "at": [
-        2,
         1,
         -6
       ],
@@ -8187,15 +8132,6 @@
         -5
       ],
       "block": "stone_bricks"
-    },
-    {
-      "op": "block",
-      "at": [
-        2,
-        1,
-        1
-      ],
-      "block": "lantern"
     },
     {
       "op": "block",
@@ -8727,15 +8663,6 @@
         -5
       ],
       "block": "stone_bricks"
-    },
-    {
-      "op": "block",
-      "at": [
-        3,
-        0,
-        2
-      ],
-      "block": "water"
     },
     {
       "op": "block",
@@ -10424,15 +10351,6 @@
       "op": "block",
       "at": [
         6,
-        0,
-        5
-      ],
-      "block": "water"
-    },
-    {
-      "op": "block",
-      "at": [
-        6,
         1,
         -7
       ],
@@ -10941,15 +10859,6 @@
         -7
       ],
       "block": "deepslate_bricks"
-    },
-    {
-      "op": "block",
-      "at": [
-        7,
-        0,
-        5
-      ],
-      "block": "water"
     },
     {
       "op": "block",

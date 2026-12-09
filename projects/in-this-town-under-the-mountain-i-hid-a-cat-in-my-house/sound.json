@@ -16,33 +16,22 @@
         "gain": 0
       },
       {
-        "from": "20",
-        "mood": "sad",
-        "track": "assets/music/in_this_town_sad.m4a",
-        "loop": false,
-        "gain": 0
-      },
-      {
-        "from": "28",
-        "mood": "town",
-        "track": "assets/music/InThisTownMusic.aac",
-        "gain": 1
-      },
-      {
         "from": "35",
-        "mood": "sad",
-        "track": "assets/music/in_this_town_sad.m4a",
-        "loop": false,
-        "gain": 0
+        "mood": "town",
+        "gain": -2
       },
       {
         "from": "44",
         "mood": "town",
-        "track": "assets/music/InThisTownMusic.aac",
-        "gain": 1
+        "gain": 0
       },
       {
         "from": "69",
+        "mood": "town",
+        "gain": -2
+      },
+      {
+        "from": "93",
         "mood": "sad",
         "track": "assets/music/in_this_town_sad.m4a",
         "loop": false,
