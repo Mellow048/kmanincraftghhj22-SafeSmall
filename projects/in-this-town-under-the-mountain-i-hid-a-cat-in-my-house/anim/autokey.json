@@ -3688,7 +3688,7 @@
     "kid": [
      {
       "kind": "reach",
-      "f": "@open",
+      "f": "@opened",
       "target": [
        -14.0,
        0.8,
@@ -11500,14 +11500,14 @@
     "elder": [
      {
       "kind": "headDrop",
-      "f": "@sigh",
+      "f": "@sighed",
       "len": 28
      }
     ],
     "mum": [
      {
       "kind": "headDrop",
-      "f": "@sigh",
+      "f": "@sighed",
       "len": 24
      }
     ],

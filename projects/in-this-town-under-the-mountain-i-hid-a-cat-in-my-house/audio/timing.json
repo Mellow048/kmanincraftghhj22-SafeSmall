@@ -1,53 +1,53 @@
 {
  "film": "in-this-town-under-the-mountain-i-hid-a-cat-in-my-house",
  "fps": 30,
- "duration": 176.5657,
+ "duration": 172.0333,
  "estimated": false,
  "wordTiming": "aligned",
- "tempo": 1.4123,
- "wordsPerMinute": 251.9,
+ "tempo": 1.4077,
+ "wordsPerMinute": 243.1,
  "audio": "projects/in-this-town-under-the-mountain-i-hid-a-cat-in-my-house/audio/narration.mp3",
  "clips": [
   {
    "name": "01-intro-box",
    "at": 0.0,
-   "seconds": 58.5253,
+   "seconds": 56.849,
    "timing": "aligned"
   },
   {
    "name": "03-trap",
-   "at": 58.6263,
-   "seconds": 21.7333,
+   "at": 56.909,
+   "seconds": 20.8,
    "timing": "aligned"
   },
   {
    "name": "04-chase",
-   "at": 80.4606,
-   "seconds": 21.9919,
+   "at": 77.769,
+   "seconds": 22.098,
    "timing": "aligned"
   },
   {
    "name": "05-peek",
-   "at": 102.5545,
-   "seconds": 18.1455,
+   "at": 99.926,
+   "seconds": 17.7,
    "timing": "aligned"
   },
   {
    "name": "06-fallstory",
-   "at": 120.801,
-   "seconds": 18.4131,
+   "at": 117.686,
+   "seconds": 17.94,
    "timing": "aligned"
   },
   {
    "name": "07-gate",
-   "at": 139.3152,
-   "seconds": 28.3081,
+   "at": 135.686,
+   "seconds": 27.592,
    "timing": "aligned"
   },
   {
    "name": "08-fishgate",
-   "at": 167.7232,
-   "seconds": 8.3364,
+   "at": 163.338,
+   "seconds": 8.226,
    "timing": "aligned"
   }
  ],
@@ -55,4287 +55,4067 @@
   {
    "id": "01",
    "start": 0.0,
-   "end": 2.6,
+   "end": 2.6667,
    "text": "In this town, I'm a creeper. Everyone here is a creeper."
   },
   {
    "id": "02",
-   "start": 2.6,
-   "end": 3.9333,
+   "start": 2.6667,
+   "end": 4.0333,
    "text": "We all live under the mountain."
   },
   {
    "id": "03",
-   "start": 3.9333,
-   "end": 5.9667,
+   "start": 4.0333,
+   "end": 6.1667,
    "text": "Every day I deliver gunpowder packages in the cave."
   },
   {
    "id": "04",
-   "start": 5.9667,
-   "end": 7.5,
+   "start": 6.1667,
+   "end": 7.7667,
    "text": "One day I heard a meow outside."
   },
   {
    "id": "05",
-   "start": 7.5,
-   "end": 9.7667,
+   "start": 7.7667,
+   "end": 10.1,
    "text": "Meow. Meow. Meow."
   },
   {
    "id": "06",
-   "start": 9.7667,
-   "end": 11.9667,
-   "text": "I got curious. So I went to check it out."
+   "start": 10.1,
+   "end": 11.5667,
+   "text": "I got curious and went to check."
   },
   {
    "id": "07",
-   "start": 11.9667,
-   "end": 13.5333,
+   "start": 11.5667,
+   "end": 13.2,
    "text": "A tiny cat was sitting in the rain."
   },
   {
    "id": "08",
-   "start": 13.5333,
-   "end": 15.7333,
+   "start": 13.2,
+   "end": 15.4333,
    "text": "She was shivering. Her fur was all wet."
   },
   {
    "id": "09",
-   "start": 15.7333,
-   "end": 18.3,
+   "start": 15.4333,
+   "end": 18.1,
    "text": "Cats scare creepers. My whole body started shaking."
   },
   {
    "id": "10",
-   "start": 18.3,
-   "end": 19.6667,
+   "start": 18.1,
+   "end": 19.4667,
    "text": "I wanted to run back inside."
   },
   {
    "id": "11",
-   "start": 19.6667,
-   "end": 21.8667,
+   "start": 19.4667,
+   "end": 21.7333,
    "text": "But she was cold and wet. She needed help."
   },
   {
    "id": "12",
-   "start": 21.8667,
-   "end": 23.9,
+   "start": 21.7333,
+   "end": 23.8667,
    "text": "I wanted to help her, but I was too scared to get close."
   },
   {
    "id": "13",
-   "start": 23.9,
+   "start": 23.8667,
    "end": 25.0667,
    "text": "Then I had an idea."
   },
   {
    "id": "14",
    "start": 25.0667,
-   "end": 26.5333,
+   "end": 26.5667,
    "text": "I ran back to my house in the cave."
   },
   {
    "id": "15",
-   "start": 26.5333,
-   "end": 27.7,
+   "start": 26.5667,
+   "end": 27.7667,
    "text": "I found a big box."
   },
   {
    "id": "16",
-   "start": 27.7,
-   "end": 30.1,
-   "text": "I ran back outside. The rain was still falling."
+   "start": 27.7667,
+   "end": 29.3667,
+   "text": "I ran back outside into the rain."
   },
   {
    "id": "17",
-   "start": 30.1,
-   "end": 31.6,
+   "start": 29.3667,
+   "end": 30.9,
    "text": "I pushed the box onto its side."
   },
   {
    "id": "18",
-   "start": 31.6,
-   "end": 33.9,
+   "start": 30.9,
+   "end": 33.2667,
    "text": "The cat just walked in. Cats love boxes."
   },
   {
    "id": "19",
-   "start": 33.9,
-   "end": 35.6333,
+   "start": 33.2667,
+   "end": 35.0667,
    "text": "I nudged the lid shut before she could get out."
   },
   {
    "id": "20",
-   "start": 35.6333,
-   "end": 36.8667,
-   "text": "I pushed the box home."
+   "start": 35.0667,
+   "end": 36.3667,
+   "text": "I carried the box home."
   },
   {
    "id": "21",
-   "start": 36.8667,
-   "end": 39.8667,
-   "text": "Something inside went meow. Faint. Very faint."
+   "start": 36.3667,
+   "end": 38.5,
+   "text": "Something inside went meow. Faint."
   },
   {
    "id": "22",
-   "start": 39.8667,
-   "end": 43.0,
+   "start": 38.5,
+   "end": 41.7,
    "text": "Elder Hiss turned around. He saw me. He saw the box."
   },
   {
    "id": "23",
-   "start": 43.0,
-   "end": 44.4,
+   "start": 41.7,
+   "end": 43.1333,
    "text": "\"What's in the box?\" he asked."
   },
   {
    "id": "24",
-   "start": 44.4,
-   "end": 47.4333,
+   "start": 43.1333,
+   "end": 46.2333,
    "text": "\"Gunpowder!\" I said. \"Lots and lots of gunpowder!\""
   },
   {
    "id": "25",
-   "start": 47.4333,
-   "end": 48.7333,
+   "start": 46.2333,
+   "end": 47.6,
    "text": "\"Gunpowder doesn't meow.\""
   },
   {
    "id": "26",
-   "start": 48.7333,
-   "end": 51.1667,
+   "start": 47.6,
+   "end": 50.1,
    "text": "\"It's the wind,\" I said. \"Going through the air holes.\""
   },
   {
    "id": "27",
-   "start": 51.1667,
-   "end": 53.3667,
+   "start": 50.1,
+   "end": 52.4,
    "text": "He stared at me. Then slowly walked away."
   },
   {
    "id": "28",
-   "start": 53.3667,
-   "end": 55.1333,
+   "start": 52.4,
+   "end": 54.2,
    "text": "I rushed home and pushed the box under my bed."
   },
   {
    "id": "29",
-   "start": 55.1333,
-   "end": 58.0,
-   "text": "That night, I nudged the lid open. She jumped out and curled up beside me."
+   "start": 54.2,
+   "end": 56.8667,
+   "text": "That night I opened the lid. She jumped out and curled up beside me."
   },
   {
    "id": "30",
-   "start": 58.0,
-   "end": 60.1,
+   "start": 56.8667,
+   "end": 59.0333,
    "text": "The next morning, Mum was counting the fish for breakfast."
   },
   {
    "id": "31",
-   "start": 60.1,
-   "end": 61.0667,
+   "start": 59.0333,
+   "end": 60.0667,
    "text": "One was missing."
   },
   {
    "id": "32",
-   "start": 61.0667,
-   "end": 62.8,
-   "text": "The next morning, another fish was gone."
+   "start": 60.0667,
+   "end": 61.8,
+   "text": "Next morning, another fish was gone."
   },
   {
    "id": "33",
-   "start": 62.8,
-   "end": 64.8,
-   "text": "And the day after that, another one disappeared."
+   "start": 61.8,
+   "end": 63.1,
+   "text": "Another one disappeared."
   },
   {
    "id": "34",
-   "start": 64.8,
-   "end": 66.2667,
+   "start": 63.1,
+   "end": 64.6,
    "text": "Mum started getting suspicious."
   },
   {
    "id": "35",
-   "start": 66.2667,
-   "end": 68.1667,
-   "text": "That night, she set a trap beside the fish barrel."
+   "start": 64.6,
+   "end": 66.3667,
+   "text": "That night she set a trap by the fish barrel."
   },
   {
    "id": "36",
-   "start": 68.1667,
-   "end": 70.2333,
-   "text": "She placed a fish under a raised wooden crate and waited."
+   "start": 66.3667,
+   "end": 68.1,
+   "text": "She placed a fish under a crate and waited."
   },
   {
    "id": "37",
-   "start": 70.2333,
-   "end": 70.9667,
+   "start": 68.1,
+   "end": 68.8333,
    "text": "CLANG!"
   },
   {
    "id": "38",
-   "start": 70.9667,
-   "end": 72.2333,
+   "start": 68.8333,
+   "end": 70.1333,
    "text": "The loud noise woke me up."
   },
   {
    "id": "39",
-   "start": 72.2333,
-   "end": 73.7,
+   "start": 70.1333,
+   "end": 71.6667,
    "text": "Mum was standing beside the trap."
   },
   {
    "id": "40",
-   "start": 73.7,
-   "end": 74.9667,
+   "start": 71.6667,
+   "end": 72.9667,
    "text": "The crate started shaking."
   },
   {
    "id": "41",
-   "start": 74.9667,
-   "end": 76.0,
+   "start": 72.9667,
+   "end": 74.0,
    "text": "Mum backed away."
   },
   {
    "id": "42",
-   "start": 76.0,
-   "end": 77.6,
+   "start": 74.0,
+   "end": 75.7,
    "text": "Something small was scratching underneath."
   },
   {
    "id": "43",
-   "start": 77.6,
-   "end": 77.8667,
-   "text": "Then\u2014"
+   "start": 75.7,
+   "end": 75.9333,
+   "text": "Then—"
   },
   {
    "id": "44",
-   "start": 77.8667,
-   "end": 79.6,
+   "start": 75.9333,
+   "end": 77.7333,
    "text": "The cat shot out of the trap and bolted through the doorway!"
   },
   {
    "id": "45",
-   "start": 79.6,
-   "end": 81.1333,
+   "start": 77.7333,
+   "end": 79.2667,
    "text": "I chased after her through the tunnels."
   },
   {
    "id": "46",
-   "start": 81.1333,
-   "end": 82.7333,
+   "start": 79.2667,
+   "end": 80.9667,
    "text": "She ran straight into the village square."
   },
   {
    "id": "47",
-   "start": 82.7333,
-   "end": 84.0,
+   "start": 80.9667,
+   "end": 82.2667,
    "text": "One creeper spotted her."
   },
   {
    "id": "48",
-   "start": 84.0,
-   "end": 84.8333,
+   "start": 82.2667,
+   "end": 83.1,
    "text": "Then another."
   },
   {
    "id": "49",
-   "start": 84.8333,
-   "end": 86.6333,
+   "start": 83.1,
+   "end": 84.9667,
    "text": "Suddenly, the whole village went into panic!"
   },
   {
    "id": "50",
-   "start": 86.6333,
-   "end": 90.0333,
+   "start": 84.9667,
+   "end": 88.4333,
    "text": "Doors slammed. Windows closed. Every house went into lockdown!"
   },
   {
    "id": "51",
-   "start": 90.0333,
-   "end": 91.5667,
+   "start": 88.4333,
+   "end": 90.0333,
    "text": "Even the biggest creepers were hiding!"
   },
   {
    "id": "52",
-   "start": 91.5667,
-   "end": 92.9667,
+   "start": 90.0333,
+   "end": 91.5,
    "text": "But Elder Hiss slowly approached."
   },
   {
    "id": "53",
-   "start": 92.9667,
-   "end": 94.9,
-   "text": "He nudged a long wooden stick forward with his head."
+   "start": 91.5,
+   "end": 93.1333,
+   "text": "He nudged a stick forward with his head."
   },
   {
    "id": "54",
-   "start": 94.9,
-   "end": 96.6667,
+   "start": 93.1333,
+   "end": 94.9333,
    "text": "He tried to poke the cat from a safe distance."
   },
   {
    "id": "55",
-   "start": 96.6667,
-   "end": 97.8,
+   "start": 94.9333,
+   "end": 96.1333,
    "text": "The cat turned around."
   },
   {
    "id": "56",
-   "start": 97.8,
-   "end": 98.6,
+   "start": 96.1333,
+   "end": 96.9333,
    "text": "MEOW!"
   },
   {
    "id": "57",
-   "start": 98.6,
-   "end": 100.1,
+   "start": 96.9333,
+   "end": 98.4667,
    "text": "Elder Hiss dropped the stick and ran!"
   },
   {
    "id": "58",
-   "start": 100.1,
-   "end": 101.4667,
+   "start": 98.4667,
+   "end": 99.9,
    "text": "The cat just sat there, licking her paw."
   },
   {
    "id": "59",
-   "start": 101.4667,
-   "end": 103.2,
+   "start": 99.9,
+   "end": 101.6667,
    "text": "Every creeper was watching from their windows."
   },
   {
    "id": "60",
-   "start": 103.2,
-   "end": 105.7667,
+   "start": 101.6667,
+   "end": 104.3,
    "text": "I was scared too. But I knew she wouldn't hurt anyone."
   },
   {
    "id": "61",
-   "start": 105.7667,
-   "end": 107.0333,
+   "start": 104.3,
+   "end": 105.6333,
    "text": "I slowly walked toward her."
   },
   {
    "id": "62",
-   "start": 107.0333,
-   "end": 109.1,
+   "start": 105.6333,
+   "end": 107.8,
    "text": "My legs were shaking, but I nudged a fish onto the ground."
   },
   {
    "id": "63",
-   "start": 109.1,
-   "end": 110.6,
+   "start": 107.8,
+   "end": 109.3,
    "text": "She walked over and started eating."
   },
   {
    "id": "64",
-   "start": 110.6,
-   "end": 112.7333,
-   "text": "When she finished, she rubbed her little head against my side."
+   "start": 109.3,
+   "end": 111.0,
+   "text": "She rubbed her little head against my side."
   },
   {
    "id": "65",
-   "start": 112.7333,
-   "end": 114.2333,
+   "start": 111.0,
+   "end": 112.5333,
    "text": "Then she curled up beside my feet."
   },
   {
    "id": "66",
-   "start": 114.2333,
-   "end": 116.2333,
+   "start": 112.5333,
+   "end": 114.6,
    "text": "I didn't run. I just stood there."
   },
   {
    "id": "67",
-   "start": 116.2333,
-   "end": 118.3,
-   "text": "One by one, the creepers started peeking outside."
+   "start": 114.6,
+   "end": 116.3667,
+   "text": "One by one, creepers peeked outside."
   },
   {
    "id": "68",
-   "start": 118.3,
-   "end": 119.5333,
+   "start": 116.3667,
+   "end": 117.6333,
    "text": "Some even stepped out of their houses!"
   },
   {
    "id": "69",
-   "start": 119.5333,
-   "end": 121.0333,
+   "start": 117.6333,
+   "end": 119.1667,
    "text": "But Elder Hiss wasn't convinced."
   },
   {
    "id": "70",
-   "start": 121.0333,
-   "end": 122.1333,
+   "start": 119.1667,
+   "end": 120.3333,
    "text": "He rang the big bell."
   },
   {
    "id": "71",
-   "start": 122.1333,
-   "end": 124.4,
-   "text": "Everyone gathered around, keeping their distance from the cat."
+   "start": 120.3333,
+   "end": 122.3333,
+   "text": "Everyone gathered, keeping distance from the cat."
   },
   {
    "id": "72",
-   "start": 124.4,
-   "end": 125.9,
+   "start": 122.3333,
+   "end": 123.9,
    "text": "Then he told us about the First Fall."
   },
   {
    "id": "73",
-   "start": 125.9,
-   "end": 127.8,
+   "start": 123.9,
+   "end": 125.8667,
    "text": "A player once came down from the mountain with his cat."
   },
   {
    "id": "74",
-   "start": 127.8,
-   "end": 130.2,
+   "start": 125.8667,
+   "end": 128.3333,
    "text": "All the creepers ran. Elder Hiss ran too."
   },
   {
    "id": "75",
-   "start": 130.2,
-   "end": 131.7667,
+   "start": 128.3333,
+   "end": 129.9333,
    "text": "His big brother was the first to run."
   },
   {
    "id": "76",
-   "start": 131.7667,
-   "end": 132.9,
+   "start": 129.9333,
+   "end": 131.1333,
    "text": "But he never came back."
   },
   {
    "id": "77",
-   "start": 132.9,
-   "end": 135.7,
+   "start": 131.1333,
+   "end": 134.0,
    "text": "That's why we hide from cats. And that's why we hide from players."
   },
   {
    "id": "78",
-   "start": 135.7,
-   "end": 137.8667,
-   "text": "Nobody said anything. The whole village went quiet."
+   "start": 134.0,
+   "end": 135.6333,
+   "text": "Nobody said anything. Quiet."
   },
   {
    "id": "79",
-   "start": 137.8667,
-   "end": 139.5,
+   "start": 135.6333,
+   "end": 137.3333,
    "text": "Then we heard scratching at the village gate."
   },
   {
    "id": "80",
-   "start": 139.5,
-   "end": 140.8333,
+   "start": 137.3333,
+   "end": 138.7,
    "text": "My cat turned toward the sound."
   },
   {
    "id": "81",
-   "start": 140.8333,
-   "end": 142.6333,
+   "start": 138.7,
+   "end": 140.6,
    "text": "Before I could stop her, she ran toward the gate."
   },
   {
    "id": "82",
-   "start": 142.6333,
-   "end": 143.7333,
+   "start": 140.6,
+   "end": 141.6667,
    "text": "I chased after her."
   },
   {
    "id": "83",
-   "start": 143.7333,
-   "end": 145.6,
+   "start": 141.6667,
+   "end": 143.6333,
    "text": "And standing above the gate was a HUGE player!"
   },
   {
    "id": "84",
-   "start": 145.6,
-   "end": 147.4667,
-   "text": "The other creepers followed to see what was happening."
+   "start": 143.6333,
+   "end": 144.9333,
+   "text": "The other creepers followed."
   },
   {
    "id": "85",
-   "start": 147.4667,
-   "end": 148.4667,
+   "start": 144.9333,
+   "end": 145.9333,
    "text": "Then they saw him."
   },
   {
    "id": "86",
-   "start": 148.4667,
-   "end": 150.2,
+   "start": 145.9333,
+   "end": 147.7,
    "text": "One player. One cat."
   },
   {
    "id": "87",
-   "start": 150.2,
-   "end": 151.4333,
+   "start": 147.7,
+   "end": 148.9667,
    "text": "Just like the First Fall."
   },
   {
    "id": "88",
-   "start": 151.4333,
-   "end": 153.8333,
+   "start": 148.9667,
+   "end": 151.4333,
    "text": "Everyone froze. Some started backing away."
   },
   {
    "id": "89",
-   "start": 153.8333,
-   "end": 154.9,
+   "start": 151.4333,
+   "end": 152.5,
    "text": "I couldn't move either."
   },
   {
    "id": "90",
-   "start": 154.9,
-   "end": 156.2333,
+   "start": 152.5,
+   "end": 153.9,
    "text": "The player looked at all of us."
   },
   {
    "id": "91",
-   "start": 156.2333,
-   "end": 157.5,
+   "start": 153.9,
+   "end": 155.2333,
    "text": "Then he looked down at the cat."
   },
   {
    "id": "92",
-   "start": 157.5,
-   "end": 158.7333,
+   "start": 155.2333,
+   "end": 156.4667,
    "text": "He carefully picked her up."
   },
   {
    "id": "93",
-   "start": 158.7333,
-   "end": 160.8333,
+   "start": 156.4667,
+   "end": 158.6667,
    "text": "She didn't struggle. She just stayed with him."
   },
   {
    "id": "94",
-   "start": 160.8333,
-   "end": 162.5,
+   "start": 158.6667,
+   "end": 160.3667,
    "text": "He turned and walked away, carrying her."
   },
   {
    "id": "95",
-   "start": 162.5,
-   "end": 166.0,
-   "text": "We watched until he disappeared above the mountain. Then the whole village let out a huge sigh of relief."
+   "start": 160.3667,
+   "end": 163.3,
+   "text": "We watched him disappear above the mountain. Then everyone sighed with relief."
   },
   {
    "id": "96",
-   "start": 166.0,
-   "end": 168.9333,
-   "text": "And for the first time, I conquered my fear. I was proud of myself."
+   "start": 163.3,
+   "end": 165.9667,
+   "text": "For the first time, I conquered my fear. I was proud."
   },
   {
    "id": "97",
-   "start": 168.9333,
-   "end": 171.2333,
+   "start": 165.9667,
+   "end": 168.3667,
    "text": "I wonder if everything we were taught about cats and players was wrong."
   },
   {
    "id": "98",
-   "start": 171.2333,
-   "end": 174.8,
+   "start": 168.3667,
+   "end": 172.0333,
    "text": "Now, every morning, I still leave a fish by the gate. Just in case she comes back."
   }
  ],
  "words": [
   {
    "w": "In",
-   "s": 0.007,
-   "e": 0.106
+   "s": 0.014,
+   "e": 0.121
   },
   {
    "w": "this",
-   "s": 0.106,
-   "e": 0.212
+   "s": 0.121,
+   "e": 0.234
   },
   {
    "w": "town,",
-   "s": 0.212,
-   "e": 0.446
+   "s": 0.234,
+   "e": 0.469
   },
   {
    "w": "I'm",
-   "s": 0.531,
-   "e": 0.63
+   "s": 0.568,
+   "e": 0.668
   },
   {
    "w": "a",
-   "s": 0.63,
-   "e": 0.666
+   "s": 0.668,
+   "e": 0.71
   },
   {
    "w": "creeper.",
-   "s": 0.666,
-   "e": 0.999
+   "s": 0.71,
+   "e": 1.065
   },
   {
    "w": "Everyone",
-   "s": 1.388,
-   "e": 1.657
+   "s": 1.435,
+   "e": 1.712
   },
   {
    "w": "here",
-   "s": 1.657,
-   "e": 1.834
+   "s": 1.712,
+   "e": 1.896
   },
   {
    "w": "is",
-   "s": 1.834,
-   "e": 1.919
+   "s": 1.896,
+   "e": 1.996
   },
   {
    "w": "a",
-   "s": 1.919,
-   "e": 1.955
+   "s": 1.996,
+   "e": 2.031
   },
   {
    "w": "creeper.",
-   "s": 1.955,
-   "e": 2.28
+   "s": 2.031,
+   "e": 2.372
   },
   {
    "w": "We",
-   "s": 2.663,
-   "e": 2.755
+   "s": 2.742,
+   "e": 2.848
   },
   {
    "w": "all",
-   "s": 2.755,
-   "e": 2.897
+   "s": 2.848,
+   "e": 3.004
   },
   {
    "w": "live",
-   "s": 2.897,
-   "e": 3.052
+   "s": 3.004,
+   "e": 3.153
   },
   {
    "w": "under",
-   "s": 3.052,
-   "e": 3.194
+   "s": 3.153,
+   "e": 3.303
   },
   {
    "w": "the",
-   "s": 3.194,
-   "e": 3.265
+   "s": 3.303,
+   "e": 3.374
   },
   {
    "w": "mountain.",
-   "s": 3.265,
-   "e": 3.569
+   "s": 3.374,
+   "e": 3.7
   },
   {
    "w": "Every",
-   "s": 3.98,
-   "e": 4.136
+   "s": 4.098,
+   "e": 4.261
   },
   {
    "w": "day",
-   "s": 4.136,
-   "e": 4.277
+   "s": 4.261,
+   "e": 4.411
   },
   {
    "w": "I",
-   "s": 4.277,
-   "e": 4.348
+   "s": 4.411,
+   "e": 4.489
   },
   {
    "w": "deliver",
-   "s": 4.348,
-   "e": 4.582
+   "s": 4.489,
+   "e": 4.723
   },
   {
    "w": "gunpowder",
-   "s": 4.582,
-   "e": 4.915
+   "s": 4.723,
+   "e": 5.078
   },
   {
    "w": "packages",
-   "s": 4.915,
-   "e": 5.262
+   "s": 5.078,
+   "e": 5.44
   },
   {
    "w": "in",
-   "s": 5.262,
-   "e": 5.311
+   "s": 5.44,
+   "e": 5.497
   },
   {
    "w": "the",
-   "s": 5.311,
-   "e": 5.361
+   "s": 5.497,
+   "e": 5.547
   },
   {
    "w": "cave.",
-   "s": 5.361,
-   "e": 5.637
+   "s": 5.547,
+   "e": 5.824
   },
   {
    "w": "One",
-   "s": 6.034,
-   "e": 6.183
+   "s": 6.236,
+   "e": 6.392
   },
   {
    "w": "day",
-   "s": 6.183,
-   "e": 6.331
+   "s": 6.392,
+   "e": 6.548
   },
   {
    "w": "I",
-   "s": 6.331,
-   "e": 6.416
+   "s": 6.548,
+   "e": 6.641
   },
   {
    "w": "heard",
-   "s": 6.416,
-   "e": 6.558
+   "s": 6.641,
+   "e": 6.79
   },
   {
    "w": "a",
-   "s": 6.558,
-   "e": 6.593
+   "s": 6.79,
+   "e": 6.818
   },
   {
    "w": "meow",
-   "s": 6.593,
-   "e": 6.813
+   "s": 6.818,
+   "e": 7.06
   },
   {
    "w": "outside.",
-   "s": 6.813,
-   "e": 7.146
+   "s": 7.06,
+   "e": 7.401
   },
   {
    "w": "Meow.",
-   "s": 7.556,
-   "e": 7.903
+   "s": 7.813,
+   "e": 8.175
   },
   {
    "w": "Meow.",
-   "s": 8.314,
-   "e": 8.668
+   "s": 8.601,
+   "e": 8.956
   },
   {
    "w": "Meow.",
-   "s": 9.072,
-   "e": 9.419
+   "s": 9.375,
+   "e": 9.745
   },
   {
    "w": "I",
-   "s": 9.823,
-   "e": 9.893
+   "s": 10.149,
+   "e": 10.22
   },
   {
    "w": "got",
-   "s": 9.893,
-   "e": 10.049
+   "s": 10.22,
+   "e": 10.362
   },
   {
-   "w": "curious.",
-   "s": 10.049,
-   "e": 10.432
+   "w": "curious",
+   "s": 10.362,
+   "e": 10.703
   },
   {
-   "w": "So",
-   "s": 10.835,
-   "e": 10.963
-  },
-  {
-   "w": "I",
-   "s": 10.963,
-   "e": 10.991
+   "w": "and",
+   "s": 10.703,
+   "e": 10.782
   },
   {
    "w": "went",
-   "s": 10.991,
-   "e": 11.14
+   "s": 10.782,
+   "e": 10.909
   },
   {
    "w": "to",
-   "s": 11.14,
-   "e": 11.189
+   "s": 10.909,
+   "e": 10.959
   },
   {
-   "w": "check",
-   "s": 11.189,
-   "e": 11.352
-  },
-  {
-   "w": "it",
-   "s": 11.352,
-   "e": 11.423
-  },
-  {
-   "w": "out.",
-   "s": 11.423,
-   "e": 11.629
+   "w": "check.",
+   "s": 10.959,
+   "e": 11.208
   },
   {
    "w": "A",
-   "s": 12.039,
-   "e": 12.089
+   "s": 11.627,
+   "e": 11.676
   },
   {
    "w": "tiny",
-   "s": 12.089,
-   "e": 12.308
+   "s": 11.676,
+   "e": 11.904
   },
   {
    "w": "cat",
-   "s": 12.308,
-   "e": 12.507
+   "s": 11.904,
+   "e": 12.117
   },
   {
    "w": "was",
-   "s": 12.507,
-   "e": 12.613
+   "s": 12.117,
+   "e": 12.238
   },
   {
    "w": "sitting",
-   "s": 12.613,
-   "e": 12.825
+   "s": 12.238,
+   "e": 12.451
   },
   {
    "w": "in",
-   "s": 12.825,
-   "e": 12.889
+   "s": 12.451,
+   "e": 12.522
   },
   {
    "w": "the",
-   "s": 12.889,
-   "e": 12.939
+   "s": 12.522,
+   "e": 12.564
   },
   {
    "w": "rain.",
-   "s": 12.939,
-   "e": 13.194
+   "s": 12.564,
+   "e": 12.848
   },
   {
    "w": "She",
-   "s": 13.604,
-   "e": 13.732
+   "s": 13.246,
+   "e": 13.374
   },
   {
    "w": "was",
-   "s": 13.732,
-   "e": 13.859
+   "s": 13.374,
+   "e": 13.502
   },
   {
    "w": "shivering.",
-   "s": 13.859,
-   "e": 14.213
+   "s": 13.502,
+   "e": 13.885
   },
   {
    "w": "Her",
-   "s": 14.631,
-   "e": 14.716
+   "s": 14.297,
+   "e": 14.39
   },
   {
    "w": "fur",
-   "s": 14.716,
-   "e": 14.907
+   "s": 14.39,
+   "e": 14.588
   },
   {
    "w": "was",
-   "s": 14.907,
-   "e": 15.056
+   "s": 14.588,
+   "e": 14.731
   },
   {
    "w": "all",
-   "s": 15.056,
-   "e": 15.184
+   "s": 14.731,
+   "e": 14.873
   },
   {
    "w": "wet.",
-   "s": 15.184,
-   "e": 15.403
+   "s": 14.873,
+   "e": 15.107
   },
   {
    "w": "Cats",
-   "s": 15.8,
-   "e": 15.977
+   "s": 15.483,
+   "e": 15.696
   },
   {
    "w": "scare",
-   "s": 15.977,
-   "e": 16.161
+   "s": 15.696,
+   "e": 15.881
   },
   {
    "w": "creepers.",
-   "s": 16.161,
-   "e": 16.522
+   "s": 15.881,
+   "e": 16.286
   },
   {
    "w": "My",
-   "s": 16.926,
-   "e": 17.025
+   "s": 16.662,
+   "e": 16.762
   },
   {
    "w": "whole",
-   "s": 17.025,
-   "e": 17.209
+   "s": 16.762,
+   "e": 16.961
   },
   {
    "w": "body",
-   "s": 17.209,
-   "e": 17.4
+   "s": 16.961,
+   "e": 17.16
   },
   {
    "w": "started",
-   "s": 17.4,
-   "e": 17.634
+   "s": 17.16,
+   "e": 17.408
   },
   {
    "w": "shaking.",
-   "s": 17.634,
-   "e": 17.953
+   "s": 17.408,
+   "e": 17.735
   },
   {
    "w": "I",
-   "s": 18.371,
-   "e": 18.42
+   "s": 18.147,
+   "e": 18.204
   },
   {
    "w": "wanted",
-   "s": 18.42,
-   "e": 18.633
+   "s": 18.204,
+   "e": 18.424
   },
   {
    "w": "to",
-   "s": 18.633,
-   "e": 18.682
+   "s": 18.424,
+   "e": 18.481
   },
   {
    "w": "run",
-   "s": 18.682,
-   "e": 18.838
+   "s": 18.481,
+   "e": 18.644
   },
   {
    "w": "back",
-   "s": 18.838,
-   "e": 19.001
+   "s": 18.644,
+   "e": 18.814
   },
   {
    "w": "inside.",
-   "s": 19.001,
-   "e": 19.327
+   "s": 18.814,
+   "e": 19.162
   },
   {
    "w": "But",
-   "s": 19.723,
-   "e": 19.836
+   "s": 19.539,
+   "e": 19.653
   },
   {
    "w": "she",
-   "s": 19.836,
-   "e": 19.936
+   "s": 19.653,
+   "e": 19.759
   },
   {
    "w": "was",
-   "s": 19.936,
-   "e": 20.056
+   "s": 19.759,
+   "e": 19.887
   },
   {
    "w": "cold",
-   "s": 20.056,
-   "e": 20.261
+   "s": 19.887,
+   "e": 20.114
   },
   {
    "w": "and",
-   "s": 20.261,
-   "e": 20.339
+   "s": 20.114,
+   "e": 20.178
   },
   {
    "w": "wet.",
-   "s": 20.339,
-   "e": 20.559
+   "s": 20.178,
+   "e": 20.427
   },
   {
    "w": "She",
-   "s": 20.927,
-   "e": 21.097
+   "s": 20.789,
+   "e": 20.959
   },
   {
    "w": "needed",
-   "s": 21.097,
-   "e": 21.281
+   "s": 20.959,
+   "e": 21.151
   },
   {
    "w": "help.",
-   "s": 21.281,
-   "e": 21.494
+   "s": 21.151,
+   "e": 21.407
   },
   {
    "w": "I",
-   "s": 21.912,
-   "e": 21.954
+   "s": 21.79,
+   "e": 21.84
   },
   {
    "w": "wanted",
-   "s": 21.954,
-   "e": 22.145
+   "s": 21.84,
+   "e": 22.032
   },
   {
    "w": "to",
-   "s": 22.145,
-   "e": 22.209
+   "s": 22.032,
+   "e": 22.096
   },
   {
    "w": "help",
-   "s": 22.209,
-   "e": 22.336
+   "s": 22.096,
+   "e": 22.231
   },
   {
    "w": "her,",
-   "s": 22.336,
-   "e": 22.471
+   "s": 22.231,
+   "e": 22.373
   },
   {
    "w": "but",
-   "s": 22.471,
-   "e": 22.662
+   "s": 22.373,
+   "e": 22.572
   },
   {
    "w": "I",
-   "s": 22.662,
-   "e": 22.698
+   "s": 22.572,
+   "e": 22.607
   },
   {
    "w": "was",
-   "s": 22.698,
-   "e": 22.811
+   "s": 22.607,
+   "e": 22.728
   },
   {
    "w": "too",
-   "s": 22.811,
-   "e": 22.917
+   "s": 22.728,
+   "e": 22.849
   },
   {
    "w": "scared",
-   "s": 22.917,
-   "e": 23.13
+   "s": 22.849,
+   "e": 23.069
   },
   {
    "w": "to",
-   "s": 23.13,
-   "e": 23.186
+   "s": 23.069,
+   "e": 23.119
   },
   {
    "w": "get",
-   "s": 23.186,
-   "e": 23.3
+   "s": 23.119,
+   "e": 23.232
   },
   {
    "w": "close.",
-   "s": 23.3,
-   "e": 23.576
+   "s": 23.232,
+   "e": 23.538
   },
   {
    "w": "Then",
-   "s": 23.972,
-   "e": 24.1
+   "s": 23.921,
+   "e": 24.063
   },
   {
    "w": "I",
-   "s": 24.1,
-   "e": 24.171
+   "s": 24.063,
+   "e": 24.141
   },
   {
    "w": "had",
-   "s": 24.171,
-   "e": 24.319
+   "s": 24.141,
+   "e": 24.29
   },
   {
    "w": "an",
-   "s": 24.319,
-   "e": 24.383
+   "s": 24.29,
+   "e": 24.361
   },
   {
    "w": "idea.",
-   "s": 24.383,
-   "e": 24.723
+   "s": 24.361,
+   "e": 24.709
   },
   {
    "w": "I",
-   "s": 25.12,
-   "e": 25.169
+   "s": 25.114,
+   "e": 25.164
   },
   {
    "w": "ran",
-   "s": 25.169,
-   "e": 25.332
+   "s": 25.164,
+   "e": 25.334
   },
   {
    "w": "back",
-   "s": 25.332,
-   "e": 25.46
+   "s": 25.334,
+   "e": 25.469
   },
   {
    "w": "to",
-   "s": 25.46,
-   "e": 25.523
+   "s": 25.469,
+   "e": 25.526
   },
   {
    "w": "my",
-   "s": 25.523,
-   "e": 25.622
+   "s": 25.526,
+   "e": 25.633
   },
   {
    "w": "house",
-   "s": 25.622,
-   "e": 25.821
+   "s": 25.633,
+   "e": 25.846
   },
   {
    "w": "in",
-   "s": 25.821,
-   "e": 25.877
+   "s": 25.846,
+   "e": 25.903
   },
   {
    "w": "the",
-   "s": 25.877,
-   "e": 25.927
+   "s": 25.903,
+   "e": 25.952
   },
   {
    "w": "cave.",
-   "s": 25.927,
-   "e": 26.182
+   "s": 25.952,
+   "e": 26.208
   },
   {
    "w": "I",
-   "s": 26.607,
-   "e": 26.685
+   "s": 26.641,
+   "e": 26.719
   },
   {
    "w": "found",
-   "s": 26.685,
-   "e": 26.869
+   "s": 26.719,
+   "e": 26.911
   },
   {
    "w": "a",
-   "s": 26.869,
-   "e": 26.918
+   "s": 26.911,
+   "e": 26.954
   },
   {
    "w": "big",
-   "s": 26.918,
-   "e": 27.074
+   "s": 26.954,
+   "e": 27.131
   },
   {
    "w": "box.",
-   "s": 27.074,
-   "e": 27.35
+   "s": 27.131,
+   "e": 27.416
   },
   {
    "w": "I",
-   "s": 27.754,
-   "e": 27.818
+   "s": 27.82,
+   "e": 27.891
   },
   {
    "w": "ran",
-   "s": 27.818,
-   "e": 28.016
+   "s": 27.891,
+   "e": 28.083
   },
   {
    "w": "back",
-   "s": 28.016,
-   "e": 28.165
+   "s": 28.083,
+   "e": 28.254
   },
   {
-   "w": "outside.",
-   "s": 28.165,
-   "e": 28.512
+   "w": "outside",
+   "s": 28.254,
+   "e": 28.545
   },
   {
-   "w": "The",
-   "s": 28.916,
-   "e": 28.958
-  },
-  {
-   "w": "rain",
-   "s": 28.958,
-   "e": 29.185
-  },
-  {
-   "w": "was",
-   "s": 29.185,
-   "e": 29.27
-  },
-  {
-   "w": "still",
-   "s": 29.27,
-   "e": 29.454
-  },
-  {
-   "w": "falling.",
-   "s": 29.454,
-   "e": 29.765
-  },
-  {
-   "w": "I",
-   "s": 30.176,
-   "e": 30.254
-  },
-  {
-   "w": "pushed",
-   "s": 30.254,
-   "e": 30.445
+   "w": "into",
+   "s": 28.545,
+   "e": 28.673
   },
   {
    "w": "the",
-   "s": 30.445,
-   "e": 30.516
+   "s": 28.673,
+   "e": 28.737
+  },
+  {
+   "w": "rain.",
+   "s": 28.737,
+   "e": 29.014
+  },
+  {
+   "w": "I",
+   "s": 29.418,
+   "e": 29.489
+  },
+  {
+   "w": "pushed",
+   "s": 29.489,
+   "e": 29.695
+  },
+  {
+   "w": "the",
+   "s": 29.695,
+   "e": 29.774
   },
   {
    "w": "box",
-   "s": 30.516,
-   "e": 30.75
+   "s": 29.774,
+   "e": 30.008
   },
   {
    "w": "onto",
-   "s": 30.75,
-   "e": 30.92
+   "s": 30.008,
+   "e": 30.193
   },
   {
    "w": "its",
-   "s": 30.92,
-   "e": 31.005
+   "s": 30.193,
+   "e": 30.278
   },
   {
    "w": "side.",
-   "s": 31.005,
-   "e": 31.26
+   "s": 30.278,
+   "e": 30.548
   },
   {
    "w": "The",
-   "s": 31.656,
-   "e": 31.713
+   "s": 30.945,
+   "e": 30.995
   },
   {
    "w": "cat",
-   "s": 31.713,
-   "e": 31.89
+   "s": 30.995,
+   "e": 31.201
   },
   {
    "w": "just",
-   "s": 31.89,
-   "e": 32.06
+   "s": 31.201,
+   "e": 31.364
   },
   {
    "w": "walked",
-   "s": 32.06,
-   "e": 32.251
+   "s": 31.364,
+   "e": 31.563
   },
   {
    "w": "in.",
-   "s": 32.251,
-   "e": 32.435
+   "s": 31.563,
+   "e": 31.755
   },
   {
    "w": "Cats",
-   "s": 32.839,
-   "e": 33.044
+   "s": 32.16,
+   "e": 32.373
   },
   {
    "w": "love",
-   "s": 33.044,
-   "e": 33.207
+   "s": 32.373,
+   "e": 32.551
   },
   {
    "w": "boxes.",
-   "s": 33.207,
-   "e": 33.561
+   "s": 32.551,
+   "e": 32.92
   },
   {
    "w": "I",
-   "s": 33.958,
-   "e": 34.029
+   "s": 33.325,
+   "e": 33.389
   },
   {
    "w": "nudged",
-   "s": 34.029,
-   "e": 34.241
+   "s": 33.389,
+   "e": 33.616
   },
   {
    "w": "the",
-   "s": 34.241,
-   "e": 34.284
+   "s": 33.616,
+   "e": 33.659
   },
   {
    "w": "lid",
-   "s": 34.284,
-   "e": 34.425
+   "s": 33.659,
+   "e": 33.815
   },
   {
    "w": "shut",
-   "s": 34.425,
-   "e": 34.616
+   "s": 33.815,
+   "e": 34.0
   },
   {
    "w": "before",
-   "s": 34.616,
-   "e": 34.808
+   "s": 34.0,
+   "e": 34.213
   },
   {
    "w": "she",
-   "s": 34.808,
-   "e": 34.907
+   "s": 34.213,
+   "e": 34.312
   },
   {
    "w": "could",
-   "s": 34.907,
-   "e": 34.999
+   "s": 34.312,
+   "e": 34.411
   },
   {
    "w": "get",
-   "s": 34.999,
-   "e": 35.105
+   "s": 34.411,
+   "e": 34.525
   },
   {
    "w": "out.",
-   "s": 35.105,
-   "e": 35.296
+   "s": 34.525,
+   "e": 34.724
   },
   {
    "w": "I",
-   "s": 35.7,
-   "e": 35.771
+   "s": 35.122,
+   "e": 35.214
   },
   {
-   "w": "pushed",
-   "s": 35.771,
-   "e": 35.997
+   "w": "carried",
+   "s": 35.214,
+   "e": 35.477
   },
   {
    "w": "the",
-   "s": 35.997,
-   "e": 36.061
+   "s": 35.477,
+   "e": 35.534
   },
   {
    "w": "box",
-   "s": 36.061,
-   "e": 36.267
+   "s": 35.534,
+   "e": 35.747
   },
   {
    "w": "home.",
-   "s": 36.267,
-   "e": 36.5
+   "s": 35.747,
+   "e": 35.995
   },
   {
    "w": "Something",
-   "s": 36.925,
-   "e": 37.166
+   "s": 36.421,
+   "e": 36.677
   },
   {
    "w": "inside",
-   "s": 37.166,
-   "e": 37.442
+   "s": 36.677,
+   "e": 36.961
   },
   {
    "w": "went",
-   "s": 37.442,
-   "e": 37.57
+   "s": 36.961,
+   "e": 37.103
   },
   {
    "w": "meow.",
-   "s": 37.57,
-   "e": 37.888
+   "s": 37.103,
+   "e": 37.437
   },
   {
    "w": "Faint.",
-   "s": 38.278,
-   "e": 38.597
-  },
-  {
-   "w": "Very",
-   "s": 39.014,
-   "e": 39.227
-  },
-  {
-   "w": "faint.",
-   "s": 39.227,
-   "e": 39.546
+   "s": 37.821,
+   "e": 38.154
   },
   {
    "w": "Elder",
-   "s": 39.928,
-   "e": 40.162
+   "s": 38.545,
+   "e": 38.794
   },
   {
    "w": "Hiss",
-   "s": 40.162,
-   "e": 40.325
+   "s": 38.794,
+   "e": 38.957
   },
   {
    "w": "turned",
-   "s": 40.325,
-   "e": 40.487
+   "s": 38.957,
+   "e": 39.127
   },
   {
    "w": "around.",
-   "s": 40.487,
-   "e": 40.785
+   "s": 39.127,
+   "e": 39.433
   },
   {
    "w": "He",
-   "s": 41.167,
-   "e": 41.259
+   "s": 39.816,
+   "e": 39.916
   },
   {
    "w": "saw",
-   "s": 41.259,
-   "e": 41.443
+   "s": 39.916,
+   "e": 40.101
   },
   {
    "w": "me.",
-   "s": 41.443,
-   "e": 41.706
+   "s": 40.101,
+   "e": 40.335
   },
   {
    "w": "He",
-   "s": 42.031,
-   "e": 42.116
+   "s": 40.711,
+   "e": 40.797
   },
   {
    "w": "saw",
-   "s": 42.116,
-   "e": 42.3
+   "s": 40.797,
+   "e": 40.988
   },
   {
    "w": "the",
-   "s": 42.3,
-   "e": 42.364
+   "s": 40.988,
+   "e": 41.059
   },
   {
    "w": "box.",
-   "s": 42.364,
-   "e": 42.654
+   "s": 41.059,
+   "e": 41.372
   },
   {
    "w": "\"What's",
-   "s": 43.051,
-   "e": 43.207
+   "s": 41.762,
+   "e": 41.926
   },
   {
    "w": "in",
-   "s": 43.207,
-   "e": 43.285
+   "s": 41.926,
+   "e": 42.004
   },
   {
    "w": "the",
-   "s": 43.285,
-   "e": 43.341
+   "s": 42.004,
+   "e": 42.061
   },
   {
    "w": "box?\"",
-   "s": 43.341,
-   "e": 43.688
+   "s": 42.061,
+   "e": 42.352
   },
   {
    "w": "he",
-   "s": 43.688,
-   "e": 43.795
+   "s": 42.423,
+   "e": 42.537
   },
   {
    "w": "asked.",
-   "s": 43.795,
-   "e": 44.071
+   "s": 42.537,
+   "e": 42.807
   },
   {
    "w": "\"Gunpowder!\"",
-   "s": 44.453,
-   "e": 44.942
+   "s": 43.204,
+   "e": 43.73
   },
   {
    "w": "I",
-   "s": 45.324,
-   "e": 45.416
+   "s": 44.085,
+   "e": 44.184
   },
   {
    "w": "said.",
-   "s": 45.416,
-   "e": 45.721
+   "s": 44.184,
+   "e": 44.497
   },
   {
    "w": "\"Lots",
-   "s": 46.132,
-   "e": 46.358
+   "s": 44.902,
+   "e": 45.136
   },
   {
    "w": "and",
-   "s": 46.358,
-   "e": 46.429
+   "s": 45.136,
+   "e": 45.214
   },
   {
    "w": "lots",
-   "s": 46.429,
-   "e": 46.62
+   "s": 45.214,
+   "e": 45.413
   },
   {
    "w": "of",
-   "s": 46.62,
-   "e": 46.691
+   "s": 45.413,
+   "e": 45.47
   },
   {
    "w": "gunpowder!\"",
-   "s": 46.691,
-   "e": 47.095
+   "s": 45.47,
+   "e": 45.932
   },
   {
    "w": "\"Gunpowder",
-   "s": 47.491,
-   "e": 47.831
+   "s": 46.308,
+   "e": 46.67
   },
   {
    "w": "doesn't",
-   "s": 47.831,
-   "e": 48.051
+   "s": 46.67,
+   "e": 46.898
   },
   {
    "w": "meow.\"",
-   "s": 48.051,
-   "e": 48.377
+   "s": 46.898,
+   "e": 47.246
   },
   {
    "w": "\"It's",
-   "s": 48.78,
-   "e": 48.908
+   "s": 47.65,
+   "e": 47.778
   },
   {
    "w": "the",
-   "s": 48.908,
-   "e": 48.972
+   "s": 47.778,
+   "e": 47.842
   },
   {
    "w": "wind,\"",
-   "s": 48.972,
-   "e": 49.276
+   "s": 47.842,
+   "e": 48.169
   },
   {
    "w": "I",
-   "s": 49.276,
-   "e": 49.347
+   "s": 48.169,
+   "e": 48.24
   },
   {
    "w": "said.",
-   "s": 49.347,
-   "e": 49.602
+   "s": 48.24,
+   "e": 48.51
   },
   {
    "w": "\"Going",
-   "s": 49.998,
-   "e": 50.204
+   "s": 48.893,
+   "e": 49.106
   },
   {
    "w": "through",
-   "s": 50.204,
-   "e": 50.331
+   "s": 49.106,
+   "e": 49.241
   },
   {
    "w": "the",
-   "s": 50.331,
-   "e": 50.452
+   "s": 49.241,
+   "e": 49.348
   },
   {
    "w": "air",
-   "s": 50.452,
-   "e": 50.551
+   "s": 49.348,
+   "e": 49.476
   },
   {
    "w": "holes.\"",
-   "s": 50.551,
-   "e": 50.848
+   "s": 49.476,
+   "e": 49.781
   },
   {
    "w": "He",
-   "s": 51.224,
-   "e": 51.316
+   "s": 50.165,
+   "e": 50.257
   },
   {
    "w": "stared",
-   "s": 51.316,
-   "e": 51.542
+   "s": 50.257,
+   "e": 50.499
   },
   {
    "w": "at",
-   "s": 51.542,
-   "e": 51.627
+   "s": 50.499,
+   "e": 50.584
   },
   {
    "w": "me.",
-   "s": 51.627,
-   "e": 51.797
+   "s": 50.584,
+   "e": 50.754
   },
   {
    "w": "Then",
-   "s": 52.18,
-   "e": 52.3
+   "s": 51.159,
+   "e": 51.273
   },
   {
    "w": "slowly",
-   "s": 52.3,
-   "e": 52.59
+   "s": 51.273,
+   "e": 51.571
   },
   {
    "w": "walked",
-   "s": 52.59,
-   "e": 52.775
+   "s": 51.571,
+   "e": 51.77
   },
   {
    "w": "away.",
-   "s": 52.775,
-   "e": 53.051
+   "s": 51.77,
+   "e": 52.047
   },
   {
    "w": "I",
-   "s": 53.433,
-   "e": 53.497
+   "s": 52.445,
+   "e": 52.501
   },
   {
    "w": "rushed",
-   "s": 53.497,
-   "e": 53.695
+   "s": 52.501,
+   "e": 52.715
   },
   {
    "w": "home",
-   "s": 53.695,
-   "e": 53.837
+   "s": 52.715,
+   "e": 52.864
   },
   {
    "w": "and",
-   "s": 53.837,
-   "e": 53.915
+   "s": 52.864,
+   "e": 52.942
   },
   {
    "w": "pushed",
-   "s": 53.915,
-   "e": 54.078
+   "s": 52.942,
+   "e": 53.112
   },
   {
    "w": "the",
-   "s": 54.078,
-   "e": 54.127
+   "s": 53.112,
+   "e": 53.169
   },
   {
    "w": "box",
-   "s": 54.127,
-   "e": 54.347
+   "s": 53.169,
+   "e": 53.396
   },
   {
    "w": "under",
-   "s": 54.347,
-   "e": 54.481
+   "s": 53.396,
+   "e": 53.531
   },
   {
    "w": "my",
-   "s": 54.481,
-   "e": 54.573
+   "s": 53.531,
+   "e": 53.631
   },
   {
    "w": "bed.",
-   "s": 54.573,
-   "e": 54.793
+   "s": 53.631,
+   "e": 53.865
   },
   {
    "w": "That",
-   "s": 55.19,
-   "e": 55.317
+   "s": 54.27,
+   "e": 54.398
   },
   {
-   "w": "night,",
-   "s": 55.317,
-   "e": 55.614
+   "w": "night",
+   "s": 54.398,
+   "e": 54.568
   },
   {
    "w": "I",
-   "s": 55.614,
-   "e": 55.678
+   "s": 54.568,
+   "e": 54.682
   },
   {
-   "w": "nudged",
-   "s": 55.678,
-   "e": 55.891
+   "w": "opened",
+   "s": 54.682,
+   "e": 54.902
   },
   {
    "w": "the",
-   "s": 55.891,
-   "e": 55.947
+   "s": 54.902,
+   "e": 54.952
   },
   {
-   "w": "lid",
-   "s": 55.947,
-   "e": 56.089
-  },
-  {
-   "w": "open.",
-   "s": 56.089,
-   "e": 56.344
+   "w": "lid.",
+   "s": 54.952,
+   "e": 55.186
   },
   {
    "w": "She",
-   "s": 56.733,
-   "e": 56.854
+   "s": 55.598,
+   "e": 55.705
   },
   {
    "w": "jumped",
-   "s": 56.854,
-   "e": 57.052
+   "s": 55.705,
+   "e": 55.911
   },
   {
    "w": "out",
-   "s": 57.052,
-   "e": 57.187
+   "s": 55.911,
+   "e": 56.067
   },
   {
    "w": "and",
-   "s": 57.187,
-   "e": 57.286
+   "s": 56.067,
+   "e": 56.159
   },
   {
    "w": "curled",
-   "s": 57.286,
-   "e": 57.463
+   "s": 56.159,
+   "e": 56.351
   },
   {
    "w": "up",
-   "s": 57.463,
-   "e": 57.548
+   "s": 56.351,
+   "e": 56.429
   },
   {
    "w": "beside",
-   "s": 57.548,
-   "e": 57.789
+   "s": 56.429,
+   "e": 56.685
   },
   {
    "w": "me.",
-   "s": 57.789,
-   "e": 57.916
+   "s": 56.685,
+   "e": 56.813
   },
   {
    "w": "The",
-   "s": 58.047,
-   "e": 58.104
+   "s": 56.916,
+   "e": 56.966
   },
   {
    "w": "next",
-   "s": 58.104,
-   "e": 58.231
+   "s": 56.966,
+   "e": 57.108
   },
   {
    "w": "morning,",
-   "s": 58.231,
-   "e": 58.55
+   "s": 57.108,
+   "e": 57.357
   },
   {
    "w": "Mum",
-   "s": 58.55,
-   "e": 58.72
+   "s": 57.442,
+   "e": 57.62
   },
   {
    "w": "was",
-   "s": 58.72,
-   "e": 58.847
+   "s": 57.62,
+   "e": 57.747
   },
   {
    "w": "counting",
-   "s": 58.847,
-   "e": 59.067
+   "s": 57.747,
+   "e": 57.982
   },
   {
    "w": "the",
-   "s": 59.067,
-   "e": 59.124
+   "s": 57.982,
+   "e": 58.039
   },
   {
    "w": "fish",
-   "s": 59.124,
-   "e": 59.322
+   "s": 58.039,
+   "e": 58.252
   },
   {
    "w": "for",
-   "s": 59.322,
-   "e": 59.414
+   "s": 58.252,
+   "e": 58.344
   },
   {
    "w": "breakfast.",
-   "s": 59.414,
-   "e": 59.754
+   "s": 58.344,
+   "e": 58.7
   },
   {
    "w": "One",
-   "s": 60.144,
-   "e": 60.307
+   "s": 59.091,
+   "e": 59.261
   },
   {
    "w": "was",
-   "s": 60.307,
-   "e": 60.448
+   "s": 59.261,
+   "e": 59.41
   },
   {
    "w": "missing.",
-   "s": 60.448,
-   "e": 60.725
+   "s": 59.41,
+   "e": 59.709
   },
   {
-   "w": "The",
-   "s": 61.142,
-   "e": 61.185
-  },
-  {
-   "w": "next",
-   "s": 61.185,
-   "e": 61.341
+   "w": "Next",
+   "s": 60.128,
+   "e": 60.299
   },
   {
    "w": "morning,",
-   "s": 61.341,
-   "e": 61.66
+   "s": 60.299,
+   "e": 60.554
   },
   {
    "w": "another",
-   "s": 61.66,
-   "e": 61.893
+   "s": 60.661,
+   "e": 60.881
   },
   {
    "w": "fish",
-   "s": 61.893,
-   "e": 62.063
+   "s": 60.881,
+   "e": 61.073
   },
   {
    "w": "was",
-   "s": 62.063,
-   "e": 62.184
+   "s": 61.073,
+   "e": 61.194
   },
   {
    "w": "gone.",
-   "s": 62.184,
-   "e": 62.446
+   "s": 61.194,
+   "e": 61.443
   },
   {
-   "w": "And",
-   "s": 62.85,
-   "e": 62.942
-  },
-  {
-   "w": "the",
-   "s": 62.942,
-   "e": 62.991
-  },
-  {
-   "w": "day",
-   "s": 62.991,
-   "e": 63.133
-  },
-  {
-   "w": "after",
-   "s": 63.133,
-   "e": 63.324
-  },
-  {
-   "w": "that,",
-   "s": 63.324,
-   "e": 63.636
-  },
-  {
-   "w": "another",
-   "s": 63.636,
-   "e": 63.848
+   "w": "Another",
+   "s": 61.869,
+   "e": 62.104
   },
   {
    "w": "one",
-   "s": 63.848,
-   "e": 64.011
+   "s": 62.104,
+   "e": 62.281
   },
   {
    "w": "disappeared.",
-   "s": 64.011,
-   "e": 64.436
+   "s": 62.281,
+   "e": 62.736
   },
   {
    "w": "Mum",
-   "s": 64.847,
-   "e": 65.017
+   "s": 63.155,
+   "e": 63.326
   },
   {
    "w": "started",
-   "s": 65.017,
-   "e": 65.279
+   "s": 63.326,
+   "e": 63.61
   },
   {
    "w": "getting",
-   "s": 65.279,
-   "e": 65.449
+   "s": 63.61,
+   "e": 63.781
   },
   {
    "w": "suspicious.",
-   "s": 65.449,
-   "e": 65.91
+   "s": 63.781,
+   "e": 64.257
   },
   {
    "w": "That",
-   "s": 66.314,
-   "e": 66.434
+   "s": 64.655,
+   "e": 64.783
   },
   {
-   "w": "night,",
-   "s": 66.434,
-   "e": 66.717
+   "w": "night",
+   "s": 64.783,
+   "e": 64.939
   },
   {
    "w": "she",
-   "s": 66.717,
-   "e": 66.824
+   "s": 64.939,
+   "e": 65.031
   },
   {
    "w": "set",
-   "s": 66.824,
-   "e": 66.951
+   "s": 65.031,
+   "e": 65.181
   },
   {
    "w": "a",
-   "s": 66.951,
-   "e": 67.001
+   "s": 65.181,
+   "e": 65.216
   },
   {
    "w": "trap",
-   "s": 67.001,
-   "e": 67.171
+   "s": 65.216,
+   "e": 65.422
   },
   {
-   "w": "beside",
-   "s": 67.171,
-   "e": 67.397
+   "w": "by",
+   "s": 65.422,
+   "e": 65.515
   },
   {
    "w": "the",
-   "s": 67.397,
-   "e": 67.447
+   "s": 65.515,
+   "e": 65.586
   },
   {
    "w": "fish",
-   "s": 67.447,
-   "e": 67.603
+   "s": 65.586,
+   "e": 65.756
   },
   {
    "w": "barrel.",
-   "s": 67.603,
-   "e": 67.865
+   "s": 65.756,
+   "e": 65.991
   },
   {
    "w": "She",
-   "s": 68.233,
-   "e": 68.333
+   "s": 66.417,
+   "e": 66.516
   },
   {
    "w": "placed",
-   "s": 68.333,
-   "e": 68.531
+   "s": 66.516,
+   "e": 66.723
   },
   {
    "w": "a",
-   "s": 68.531,
-   "e": 68.566
+   "s": 66.723,
+   "e": 66.765
   },
   {
    "w": "fish",
-   "s": 68.566,
-   "e": 68.779
+   "s": 66.765,
+   "e": 66.993
   },
   {
    "w": "under",
-   "s": 68.779,
-   "e": 68.97
+   "s": 66.993,
+   "e": 67.184
   },
   {
    "w": "a",
-   "s": 68.97,
-   "e": 68.991
-  },
-  {
-   "w": "raised",
-   "s": 68.991,
-   "e": 69.19
-  },
-  {
-   "w": "wooden",
-   "s": 69.19,
-   "e": 69.409
+   "s": 67.184,
+   "e": 67.206
   },
   {
    "w": "crate",
-   "s": 69.409,
-   "e": 69.608
+   "s": 67.206,
+   "e": 67.433
   },
   {
    "w": "and",
-   "s": 69.608,
-   "e": 69.671
+   "s": 67.433,
+   "e": 67.511
   },
   {
    "w": "waited.",
-   "s": 69.671,
-   "e": 69.912
+   "s": 67.511,
+   "e": 67.774
   },
   {
    "w": "CLANG!",
-   "s": 70.295,
-   "e": 70.621
+   "s": 68.158,
+   "e": 68.492
   },
   {
    "w": "The",
-   "s": 71.024,
-   "e": 71.067
+   "s": 68.883,
+   "e": 68.925
   },
   {
    "w": "loud",
-   "s": 71.067,
-   "e": 71.265
+   "s": 68.925,
+   "e": 69.139
   },
   {
    "w": "noise",
-   "s": 71.265,
-   "e": 71.485
+   "s": 69.139,
+   "e": 69.359
   },
   {
    "w": "woke",
-   "s": 71.485,
-   "e": 71.626
+   "s": 69.359,
+   "e": 69.508
   },
   {
    "w": "me",
-   "s": 71.626,
-   "e": 71.74
+   "s": 69.508,
+   "e": 69.629
   },
   {
    "w": "up.",
-   "s": 71.74,
-   "e": 71.86
+   "s": 69.629,
+   "e": 69.764
   },
   {
    "w": "Mum",
-   "s": 72.285,
-   "e": 72.441
+   "s": 70.183,
+   "e": 70.34
   },
   {
    "w": "was",
-   "s": 72.441,
-   "e": 72.547
+   "s": 70.34,
+   "e": 70.453
   },
   {
    "w": "standing",
-   "s": 72.547,
-   "e": 72.838
+   "s": 70.453,
+   "e": 70.752
   },
   {
    "w": "beside",
-   "s": 72.838,
-   "e": 73.072
+   "s": 70.752,
+   "e": 71.0
   },
   {
    "w": "the",
-   "s": 73.072,
-   "e": 73.121
+   "s": 71.0,
+   "e": 71.05
   },
   {
    "w": "trap.",
-   "s": 73.121,
-   "e": 73.355
+   "s": 71.05,
+   "e": 71.299
   },
   {
    "w": "The",
-   "s": 73.766,
-   "e": 73.83
+   "s": 71.711,
+   "e": 71.775
   },
   {
    "w": "crate",
-   "s": 73.83,
-   "e": 74.028
+   "s": 71.775,
+   "e": 71.981
   },
   {
    "w": "started",
-   "s": 74.028,
-   "e": 74.276
+   "s": 71.981,
+   "e": 72.237
   },
   {
    "w": "shaking.",
-   "s": 74.276,
-   "e": 74.609
+   "s": 72.237,
+   "e": 72.578
   },
   {
    "w": "Mum",
-   "s": 75.034,
-   "e": 75.204
+   "s": 73.019,
+   "e": 73.203
   },
   {
    "w": "backed",
-   "s": 75.204,
-   "e": 75.388
+   "s": 73.203,
+   "e": 73.388
   },
   {
    "w": "away.",
-   "s": 75.388,
-   "e": 75.657
+   "s": 73.388,
+   "e": 73.665
   },
   {
    "w": "Something",
-   "s": 76.054,
-   "e": 76.288
+   "s": 74.063,
+   "e": 74.298
   },
   {
    "w": "small",
-   "s": 76.288,
-   "e": 76.543
+   "s": 74.298,
+   "e": 74.568
   },
   {
    "w": "was",
-   "s": 76.543,
-   "e": 76.628
+   "s": 74.568,
+   "e": 74.646
   },
   {
    "w": "scratching",
-   "s": 76.628,
-   "e": 76.939
+   "s": 74.646,
+   "e": 74.987
   },
   {
    "w": "underneath.",
-   "s": 76.939,
-   "e": 77.251
+   "s": 74.987,
+   "e": 75.364
   },
   {
    "w": "Then",
-   "s": 77.662,
-   "e": 77.874
+   "s": 75.747,
+   "e": 75.946
   },
   {
    "w": "The",
-   "s": 77.874,
-   "e": 77.952
+   "s": 75.946,
+   "e": 76.032
   },
   {
    "w": "cat",
-   "s": 77.952,
-   "e": 78.129
+   "s": 76.032,
+   "e": 76.216
   },
   {
    "w": "shot",
-   "s": 78.129,
-   "e": 78.306
+   "s": 76.216,
+   "e": 76.401
   },
   {
    "w": "out",
-   "s": 78.306,
-   "e": 78.406
+   "s": 76.401,
+   "e": 76.508
   },
   {
    "w": "of",
-   "s": 78.406,
-   "e": 78.462
+   "s": 76.508,
+   "e": 76.565
   },
   {
    "w": "the",
-   "s": 78.462,
-   "e": 78.526
+   "s": 76.565,
+   "e": 76.629
   },
   {
    "w": "trap",
-   "s": 78.526,
-   "e": 78.724
+   "s": 76.629,
+   "e": 76.842
   },
   {
    "w": "and",
-   "s": 78.724,
-   "e": 78.802
+   "s": 76.842,
+   "e": 76.92
   },
   {
    "w": "bolted",
-   "s": 78.802,
-   "e": 79.015
+   "s": 76.92,
+   "e": 77.14
   },
   {
    "w": "through",
-   "s": 79.015,
-   "e": 79.149
+   "s": 77.14,
+   "e": 77.282
   },
   {
    "w": "the",
-   "s": 79.149,
-   "e": 79.199
+   "s": 77.282,
+   "e": 77.339
   },
   {
    "w": "doorway!",
-   "s": 79.199,
-   "e": 79.532
+   "s": 77.339,
+   "e": 77.68
   },
   {
    "w": "I",
-   "s": 79.663,
-   "e": 79.727
+   "s": 77.783,
+   "e": 77.847
   },
   {
    "w": "chased",
-   "s": 79.727,
-   "e": 79.961
+   "s": 77.847,
+   "e": 78.095
   },
   {
    "w": "after",
-   "s": 79.961,
-   "e": 80.159
+   "s": 78.095,
+   "e": 78.302
   },
   {
    "w": "her",
-   "s": 80.159,
-   "e": 80.251
+   "s": 78.302,
+   "e": 78.401
   },
   {
    "w": "through",
-   "s": 80.251,
-   "e": 80.407
+   "s": 78.401,
+   "e": 78.557
   },
   {
    "w": "the",
-   "s": 80.407,
-   "e": 80.471
+   "s": 78.557,
+   "e": 78.621
   },
   {
    "w": "tunnels.",
-   "s": 80.471,
-   "e": 80.818
+   "s": 78.621,
+   "e": 78.962
   },
   {
    "w": "She",
-   "s": 81.18,
-   "e": 81.3
+   "s": 79.339,
+   "e": 79.467
   },
   {
    "w": "ran",
-   "s": 81.3,
-   "e": 81.449
+   "s": 79.467,
+   "e": 79.616
   },
   {
    "w": "straight",
-   "s": 81.449,
-   "e": 81.676
+   "s": 79.616,
+   "e": 79.858
   },
   {
    "w": "into",
-   "s": 81.676,
-   "e": 81.81
+   "s": 79.858,
+   "e": 80.0
   },
   {
    "w": "the",
-   "s": 81.81,
-   "e": 81.888
+   "s": 80.0,
+   "e": 80.078
   },
   {
    "w": "village",
-   "s": 81.888,
-   "e": 82.094
+   "s": 80.078,
+   "e": 80.291
   },
   {
    "w": "square.",
-   "s": 82.094,
-   "e": 82.377
+   "s": 80.291,
+   "e": 80.589
   },
   {
    "w": "One",
-   "s": 82.802,
-   "e": 82.944
+   "s": 81.03,
+   "e": 81.172
   },
   {
    "w": "creeper",
-   "s": 82.944,
-   "e": 83.206
+   "s": 81.172,
+   "e": 81.442
   },
   {
    "w": "spotted",
-   "s": 83.206,
-   "e": 83.461
+   "s": 81.442,
+   "e": 81.712
   },
   {
    "w": "her.",
-   "s": 83.461,
-   "e": 83.674
+   "s": 81.712,
+   "e": 81.904
   },
   {
    "w": "Then",
-   "s": 84.056,
-   "e": 84.205
+   "s": 82.316,
+   "e": 82.465
   },
   {
    "w": "another.",
-   "s": 84.205,
-   "e": 84.495
+   "s": 82.465,
+   "e": 82.771
   },
   {
    "w": "Suddenly,",
-   "s": 84.906,
-   "e": 85.268
+   "s": 83.176,
+   "e": 83.616
   },
   {
    "w": "the",
-   "s": 85.268,
-   "e": 85.395
+   "s": 83.616,
+   "e": 83.687
   },
   {
    "w": "whole",
-   "s": 85.395,
-   "e": 85.551
+   "s": 83.687,
+   "e": 83.858
   },
   {
    "w": "village",
-   "s": 85.551,
-   "e": 85.75
+   "s": 83.858,
+   "e": 84.064
   },
   {
    "w": "went",
-   "s": 85.75,
-   "e": 85.891
+   "s": 84.064,
+   "e": 84.206
   },
   {
    "w": "into",
-   "s": 85.891,
-   "e": 86.019
+   "s": 84.206,
+   "e": 84.341
   },
   {
    "w": "panic!",
-   "s": 86.019,
-   "e": 86.295
+   "s": 84.341,
+   "e": 84.639
   },
   {
    "w": "Doors",
-   "s": 86.699,
-   "e": 86.862
+   "s": 85.03,
+   "e": 85.215
   },
   {
    "w": "slammed.",
-   "s": 86.862,
-   "e": 87.223
+   "s": 85.215,
+   "e": 85.577
   },
   {
    "w": "Windows",
-   "s": 87.62,
-   "e": 87.904
+   "s": 85.975,
+   "e": 86.274
   },
   {
    "w": "closed.",
-   "s": 87.904,
-   "e": 88.251
+   "s": 86.274,
+   "e": 86.622
   },
   {
    "w": "Every",
-   "s": 88.647,
-   "e": 88.832
+   "s": 87.034,
+   "e": 87.226
   },
   {
    "w": "house",
-   "s": 88.832,
-   "e": 89.03
+   "s": 87.226,
+   "e": 87.425
   },
   {
    "w": "went",
-   "s": 89.03,
-   "e": 89.158
+   "s": 87.425,
+   "e": 87.567
   },
   {
    "w": "into",
-   "s": 89.158,
-   "e": 89.278
+   "s": 87.567,
+   "e": 87.687
   },
   {
    "w": "lockdown!",
-   "s": 89.278,
-   "e": 89.689
+   "s": 87.687,
+   "e": 88.121
   },
   {
    "w": "Even",
-   "s": 90.107,
-   "e": 90.277
+   "s": 88.505,
+   "e": 88.711
   },
   {
    "w": "the",
-   "s": 90.277,
-   "e": 90.327
+   "s": 88.711,
+   "e": 88.76
   },
   {
    "w": "biggest",
-   "s": 90.327,
-   "e": 90.596
+   "s": 88.76,
+   "e": 89.037
   },
   {
    "w": "creepers",
-   "s": 90.596,
-   "e": 90.858
+   "s": 89.037,
+   "e": 89.322
   },
   {
    "w": "were",
-   "s": 90.858,
-   "e": 90.957
+   "s": 89.322,
+   "e": 89.421
   },
   {
    "w": "hiding!",
-   "s": 90.957,
-   "e": 91.241
+   "s": 89.421,
+   "e": 89.712
   },
   {
    "w": "But",
-   "s": 91.623,
-   "e": 91.737
+   "s": 90.096,
+   "e": 90.203
   },
   {
    "w": "Elder",
-   "s": 91.737,
-   "e": 91.949
+   "s": 90.203,
+   "e": 90.444
   },
   {
    "w": "Hiss",
-   "s": 91.949,
-   "e": 92.07
+   "s": 90.444,
+   "e": 90.579
   },
   {
    "w": "slowly",
-   "s": 92.07,
-   "e": 92.318
+   "s": 90.579,
+   "e": 90.821
   },
   {
    "w": "approached.",
-   "s": 92.318,
-   "e": 92.651
+   "s": 90.821,
+   "e": 91.176
   },
   {
    "w": "He",
-   "s": 93.04,
-   "e": 93.111
+   "s": 91.546,
+   "e": 91.631
   },
   {
    "w": "nudged",
-   "s": 93.111,
-   "e": 93.317
+   "s": 91.631,
+   "e": 91.865
   },
   {
    "w": "a",
-   "s": 93.317,
-   "e": 93.338
-  },
-  {
-   "w": "long",
-   "s": 93.338,
-   "e": 93.558
-  },
-  {
-   "w": "wooden",
-   "s": 93.558,
-   "e": 93.735
+   "s": 91.865,
+   "e": 91.894
   },
   {
    "w": "stick",
-   "s": 93.735,
-   "e": 93.905
+   "s": 91.894,
+   "e": 92.093
   },
   {
    "w": "forward",
-   "s": 93.905,
-   "e": 94.167
+   "s": 92.093,
+   "e": 92.37
   },
   {
    "w": "with",
-   "s": 94.167,
-   "e": 94.259
+   "s": 92.37,
+   "e": 92.469
   },
   {
    "w": "his",
-   "s": 94.259,
-   "e": 94.365
+   "s": 92.469,
+   "e": 92.576
   },
   {
    "w": "head.",
-   "s": 94.365,
-   "e": 94.578
+   "s": 92.576,
+   "e": 92.796
   },
   {
    "w": "He",
-   "s": 94.968,
-   "e": 95.038
+   "s": 93.187,
+   "e": 93.265
   },
   {
    "w": "tried",
-   "s": 95.038,
-   "e": 95.194
+   "s": 93.265,
+   "e": 93.428
   },
   {
    "w": "to",
-   "s": 95.194,
-   "e": 95.251
+   "s": 93.428,
+   "e": 93.485
   },
   {
    "w": "poke",
-   "s": 95.251,
-   "e": 95.421
+   "s": 93.485,
+   "e": 93.663
   },
   {
    "w": "the",
-   "s": 95.421,
-   "e": 95.485
+   "s": 93.663,
+   "e": 93.734
   },
   {
    "w": "cat",
-   "s": 95.485,
-   "e": 95.69
+   "s": 93.734,
+   "e": 93.947
   },
   {
    "w": "from",
-   "s": 95.69,
-   "e": 95.797
+   "s": 93.947,
+   "e": 94.061
   },
   {
    "w": "a",
-   "s": 95.797,
-   "e": 95.818
+   "s": 94.061,
+   "e": 94.082
   },
   {
    "w": "safe",
-   "s": 95.818,
-   "e": 96.002
+   "s": 94.082,
+   "e": 94.267
   },
   {
    "w": "distance.",
-   "s": 96.002,
-   "e": 96.314
+   "s": 94.267,
+   "e": 94.601
   },
   {
    "w": "The",
-   "s": 96.718,
-   "e": 96.781
+   "s": 95.006,
+   "e": 95.07
   },
   {
    "w": "cat",
-   "s": 96.781,
-   "e": 96.98
+   "s": 95.07,
+   "e": 95.276
   },
   {
    "w": "turned",
-   "s": 96.98,
-   "e": 97.157
+   "s": 95.276,
+   "e": 95.46
   },
   {
    "w": "around.",
-   "s": 97.157,
-   "e": 97.462
+   "s": 95.46,
+   "e": 95.78
   },
   {
    "w": "MEOW!",
-   "s": 97.866,
-   "e": 98.241
+   "s": 96.185,
+   "e": 96.583
   },
   {
    "w": "Elder",
-   "s": 98.659,
-   "e": 98.843
+   "s": 96.995,
+   "e": 97.187
   },
   {
    "w": "Hiss",
-   "s": 98.843,
-   "e": 98.985
+   "s": 97.187,
+   "e": 97.336
   },
   {
    "w": "dropped",
-   "s": 98.985,
-   "e": 99.176
+   "s": 97.336,
+   "e": 97.542
   },
   {
    "w": "the",
-   "s": 99.176,
-   "e": 99.233
+   "s": 97.542,
+   "e": 97.592
   },
   {
    "w": "stick",
-   "s": 99.233,
-   "e": 99.438
+   "s": 97.592,
+   "e": 97.805
   },
   {
    "w": "and",
-   "s": 99.438,
-   "e": 99.509
+   "s": 97.805,
+   "e": 97.883
   },
   {
    "w": "ran!",
-   "s": 99.509,
-   "e": 99.743
+   "s": 97.883,
+   "e": 98.132
   },
   {
    "w": "The",
-   "s": 100.147,
-   "e": 100.211
+   "s": 98.537,
+   "e": 98.587
   },
   {
    "w": "cat",
-   "s": 100.211,
-   "e": 100.367
+   "s": 98.587,
+   "e": 98.764
   },
   {
    "w": "just",
-   "s": 100.367,
-   "e": 100.508
+   "s": 98.764,
+   "e": 98.899
   },
   {
    "w": "sat",
-   "s": 100.508,
-   "e": 100.678
+   "s": 98.899,
+   "e": 99.091
   },
   {
    "w": "there,",
-   "s": 100.678,
-   "e": 100.898
+   "s": 99.091,
+   "e": 99.233
   },
   {
    "w": "licking",
-   "s": 100.898,
-   "e": 101.089
+   "s": 99.311,
+   "e": 99.51
   },
   {
    "w": "her",
-   "s": 101.089,
-   "e": 101.16
+   "s": 99.51,
+   "e": 99.589
   },
   {
    "w": "paw.",
-   "s": 101.16,
-   "e": 101.394
+   "s": 99.589,
+   "e": 99.837
   },
   {
    "w": "Every",
-   "s": 101.536,
-   "e": 101.706
+   "s": 99.94,
+   "e": 100.118
   },
   {
    "w": "creeper",
-   "s": 101.706,
-   "e": 101.932
+   "s": 100.118,
+   "e": 100.359
   },
   {
    "w": "was",
-   "s": 101.932,
-   "e": 102.067
+   "s": 100.359,
+   "e": 100.494
   },
   {
    "w": "watching",
-   "s": 102.067,
-   "e": 102.322
+   "s": 100.494,
+   "e": 100.757
   },
   {
    "w": "from",
-   "s": 102.322,
-   "e": 102.428
+   "s": 100.757,
+   "e": 100.864
   },
   {
    "w": "their",
-   "s": 102.428,
-   "e": 102.513
+   "s": 100.864,
+   "e": 100.956
   },
   {
    "w": "windows.",
-   "s": 102.513,
-   "e": 102.853
+   "s": 100.956,
+   "e": 101.318
   },
   {
    "w": "I",
-   "s": 103.256,
-   "e": 103.327
+   "s": 101.716,
+   "e": 101.794
   },
   {
    "w": "was",
-   "s": 103.327,
-   "e": 103.433
+   "s": 101.794,
+   "e": 101.908
   },
   {
    "w": "scared",
-   "s": 103.433,
-   "e": 103.667
+   "s": 101.908,
+   "e": 102.142
   },
   {
    "w": "too.",
-   "s": 103.667,
-   "e": 103.901
+   "s": 102.142,
+   "e": 102.384
   },
   {
    "w": "But",
-   "s": 104.276,
-   "e": 104.389
+   "s": 102.753,
+   "e": 102.881
   },
   {
    "w": "I",
-   "s": 104.389,
-   "e": 104.446
+   "s": 102.881,
+   "e": 102.938
   },
   {
    "w": "knew",
-   "s": 104.446,
-   "e": 104.63
+   "s": 102.938,
+   "e": 103.137
   },
   {
    "w": "she",
-   "s": 104.63,
-   "e": 104.743
+   "s": 103.137,
+   "e": 103.25
   },
   {
    "w": "wouldn't",
-   "s": 104.743,
-   "e": 104.956
+   "s": 103.25,
+   "e": 103.47
   },
   {
    "w": "hurt",
-   "s": 104.956,
-   "e": 105.09
+   "s": 103.47,
+   "e": 103.634
   },
   {
    "w": "anyone.",
-   "s": 105.09,
-   "e": 105.395
+   "s": 103.634,
+   "e": 103.946
   },
   {
    "w": "I",
-   "s": 105.812,
-   "e": 105.89
+   "s": 104.358,
+   "e": 104.436
   },
   {
    "w": "slowly",
-   "s": 105.89,
-   "e": 106.202
+   "s": 104.436,
+   "e": 104.763
   },
   {
    "w": "walked",
-   "s": 106.202,
-   "e": 106.393
+   "s": 104.763,
+   "e": 104.962
   },
   {
    "w": "toward",
-   "s": 106.393,
-   "e": 106.556
+   "s": 104.962,
+   "e": 105.133
   },
   {
    "w": "her.",
-   "s": 106.556,
-   "e": 106.705
+   "s": 105.133,
+   "e": 105.303
   },
   {
    "w": "My",
-   "s": 107.087,
-   "e": 107.165
+   "s": 105.679,
+   "e": 105.758
   },
   {
    "w": "legs",
-   "s": 107.165,
-   "e": 107.335
+   "s": 105.758,
+   "e": 105.935
   },
   {
    "w": "were",
-   "s": 107.335,
-   "e": 107.392
+   "s": 105.935,
+   "e": 105.992
   },
   {
    "w": "shaking,",
-   "s": 107.392,
-   "e": 107.696
+   "s": 105.992,
+   "e": 106.283
   },
   {
    "w": "but",
-   "s": 107.696,
-   "e": 107.873
+   "s": 106.283,
+   "e": 106.496
   },
   {
    "w": "I",
-   "s": 107.873,
-   "e": 107.908
+   "s": 106.496,
+   "e": 106.539
   },
   {
    "w": "nudged",
-   "s": 107.908,
-   "e": 108.085
+   "s": 106.539,
+   "e": 106.724
   },
   {
    "w": "a",
-   "s": 108.085,
-   "e": 108.121
+   "s": 106.724,
+   "e": 106.759
   },
   {
    "w": "fish",
-   "s": 108.121,
-   "e": 108.319
+   "s": 106.759,
+   "e": 106.965
   },
   {
    "w": "onto",
-   "s": 108.319,
-   "e": 108.44
+   "s": 106.965,
+   "e": 107.1
   },
   {
    "w": "the",
-   "s": 108.44,
-   "e": 108.51
+   "s": 107.1,
+   "e": 107.164
   },
   {
    "w": "ground.",
-   "s": 108.51,
-   "e": 108.772
+   "s": 107.164,
+   "e": 107.434
   },
   {
    "w": "She",
-   "s": 109.176,
-   "e": 109.261
+   "s": 107.846,
+   "e": 107.938
   },
   {
    "w": "walked",
-   "s": 109.261,
-   "e": 109.48
+   "s": 107.938,
+   "e": 108.165
   },
   {
    "w": "over",
-   "s": 109.48,
-   "e": 109.686
+   "s": 108.165,
+   "e": 108.378
   },
   {
    "w": "and",
-   "s": 109.686,
-   "e": 109.764
+   "s": 108.378,
+   "e": 108.457
   },
   {
    "w": "started",
-   "s": 109.764,
-   "e": 109.997
+   "s": 108.457,
+   "e": 108.698
   },
   {
    "w": "eating.",
-   "s": 109.997,
-   "e": 110.238
+   "s": 108.698,
+   "e": 108.954
   },
   {
-   "w": "When",
-   "s": 110.663,
-   "e": 110.741
-  },
-  {
-   "w": "she",
-   "s": 110.741,
-   "e": 110.84
-  },
-  {
-   "w": "finished,",
-   "s": 110.84,
-   "e": 111.13
-  },
-  {
-   "w": "she",
-   "s": 111.201,
-   "e": 111.336
+   "w": "She",
+   "s": 109.359,
+   "e": 109.479
   },
   {
    "w": "rubbed",
-   "s": 111.336,
-   "e": 111.498
+   "s": 109.479,
+   "e": 109.664
   },
   {
    "w": "her",
-   "s": 111.498,
-   "e": 111.569
+   "s": 109.664,
+   "e": 109.735
   },
   {
    "w": "little",
-   "s": 111.569,
-   "e": 111.739
+   "s": 109.735,
+   "e": 109.927
   },
   {
    "w": "head",
-   "s": 111.739,
-   "e": 111.845
+   "s": 109.927,
+   "e": 110.062
   },
   {
    "w": "against",
-   "s": 111.845,
-   "e": 112.044
+   "s": 110.062,
+   "e": 110.282
   },
   {
    "w": "my",
-   "s": 112.044,
-   "e": 112.129
+   "s": 110.282,
+   "e": 110.374
   },
   {
    "w": "side.",
-   "s": 112.129,
-   "e": 112.398
+   "s": 110.374,
+   "e": 110.666
   },
   {
    "w": "Then",
-   "s": 112.808,
-   "e": 112.915
+   "s": 111.07,
+   "e": 111.184
   },
   {
    "w": "she",
-   "s": 112.915,
-   "e": 113.021
+   "s": 111.184,
+   "e": 111.298
   },
   {
    "w": "curled",
-   "s": 113.021,
-   "e": 113.233
+   "s": 111.298,
+   "e": 111.504
   },
   {
    "w": "up",
-   "s": 113.233,
-   "e": 113.318
+   "s": 111.504,
+   "e": 111.596
   },
   {
    "w": "beside",
-   "s": 113.318,
-   "e": 113.545
+   "s": 111.596,
+   "e": 111.838
   },
   {
    "w": "my",
-   "s": 113.545,
-   "e": 113.63
+   "s": 111.838,
+   "e": 111.923
   },
   {
    "w": "feet.",
-   "s": 113.63,
-   "e": 113.892
+   "s": 111.923,
+   "e": 112.193
   },
   {
    "w": "I",
-   "s": 114.281,
-   "e": 114.38
+   "s": 112.598,
+   "e": 112.697
   },
   {
    "w": "didn't",
-   "s": 114.38,
-   "e": 114.564
+   "s": 112.697,
+   "e": 112.889
   },
   {
    "w": "run.",
-   "s": 114.564,
-   "e": 114.841
+   "s": 112.889,
+   "e": 113.187
   },
   {
    "w": "I",
-   "s": 115.258,
-   "e": 115.336
+   "s": 113.606,
+   "e": 113.677
   },
   {
    "w": "just",
-   "s": 115.336,
-   "e": 115.513
+   "s": 113.677,
+   "e": 113.862
   },
   {
    "w": "stood",
-   "s": 115.513,
-   "e": 115.683
+   "s": 113.862,
+   "e": 114.039
   },
   {
    "w": "there.",
-   "s": 115.683,
-   "e": 115.896
+   "s": 114.039,
+   "e": 114.231
   },
   {
    "w": "One",
-   "s": 116.292,
-   "e": 116.406
+   "s": 114.65,
+   "e": 114.778
   },
   {
    "w": "by",
-   "s": 116.406,
-   "e": 116.491
+   "s": 114.778,
+   "e": 114.87
   },
   {
    "w": "one,",
-   "s": 116.491,
-   "e": 116.724
-  },
-  {
-   "w": "the",
-   "s": 116.83,
-   "e": 116.887
+   "s": 114.87,
+   "e": 115.119
   },
   {
    "w": "creepers",
-   "s": 116.887,
-   "e": 117.149
+   "s": 115.219,
+   "e": 115.517
   },
   {
-   "w": "started",
-   "s": 117.149,
-   "e": 117.397
-  },
-  {
-   "w": "peeking",
-   "s": 117.397,
-   "e": 117.595
+   "w": "peeked",
+   "s": 115.517,
+   "e": 115.68
   },
   {
    "w": "outside.",
-   "s": 117.595,
-   "e": 117.949
+   "s": 115.68,
+   "e": 116.042
   },
   {
    "w": "Some",
-   "s": 118.36,
-   "e": 118.501
+   "s": 116.44,
+   "e": 116.589
   },
   {
    "w": "even",
-   "s": 118.501,
-   "e": 118.65
+   "s": 116.589,
+   "e": 116.746
   },
   {
    "w": "stepped",
-   "s": 118.65,
-   "e": 118.884
+   "s": 116.746,
+   "e": 116.987
   },
   {
    "w": "out",
-   "s": 118.884,
-   "e": 118.99
+   "s": 116.987,
+   "e": 117.094
   },
   {
    "w": "of",
-   "s": 118.99,
-   "e": 119.04
+   "s": 117.094,
+   "e": 117.15
   },
   {
    "w": "their",
-   "s": 119.04,
-   "e": 119.139
+   "s": 117.15,
+   "e": 117.257
   },
   {
    "w": "houses!",
-   "s": 119.139,
-   "e": 119.472
+   "s": 117.257,
+   "e": 117.605
   },
   {
    "w": "But",
-   "s": 119.593,
-   "e": 119.685
+   "s": 117.686,
+   "e": 117.785
   },
   {
    "w": "Elder",
-   "s": 119.685,
-   "e": 119.911
+   "s": 117.785,
+   "e": 118.02
   },
   {
    "w": "Hiss",
-   "s": 119.911,
-   "e": 120.067
+   "s": 118.02,
+   "e": 118.176
   },
   {
    "w": "wasn't",
-   "s": 120.067,
-   "e": 120.307
+   "s": 118.176,
+   "e": 118.432
   },
   {
    "w": "convinced.",
-   "s": 120.307,
-   "e": 120.711
+   "s": 118.432,
+   "e": 118.851
   },
   {
    "w": "He",
-   "s": 121.079,
-   "e": 121.171
+   "s": 119.221,
+   "e": 119.32
   },
   {
    "w": "rang",
-   "s": 121.171,
-   "e": 121.341
+   "s": 119.32,
+   "e": 119.505
   },
   {
    "w": "the",
-   "s": 121.341,
-   "e": 121.397
+   "s": 119.505,
+   "e": 119.562
   },
   {
    "w": "big",
-   "s": 121.397,
-   "e": 121.567
+   "s": 119.562,
+   "e": 119.732
   },
   {
    "w": "bell.",
-   "s": 121.567,
-   "e": 121.794
+   "s": 119.732,
+   "e": 119.988
   },
   {
    "w": "Everyone",
-   "s": 122.197,
-   "e": 122.48
+   "s": 120.393,
+   "e": 120.685
   },
   {
-   "w": "gathered",
-   "s": 122.48,
-   "e": 122.678
-  },
-  {
-   "w": "around,",
-   "s": 122.678,
-   "e": 123.075
+   "w": "gathered,",
+   "s": 120.685,
+   "e": 121.047
   },
   {
    "w": "keeping",
-   "s": 123.075,
-   "e": 123.301
-  },
-  {
-   "w": "their",
-   "s": 123.301,
-   "e": 123.379
+   "s": 121.047,
+   "e": 121.296
   },
   {
    "w": "distance",
-   "s": 123.379,
-   "e": 123.662
+   "s": 121.296,
+   "e": 121.573
   },
   {
    "w": "from",
-   "s": 123.662,
-   "e": 123.768
+   "s": 121.573,
+   "e": 121.673
   },
   {
    "w": "the",
-   "s": 123.768,
-   "e": 123.818
+   "s": 121.673,
+   "e": 121.729
   },
   {
    "w": "cat.",
-   "s": 123.818,
-   "e": 124.073
+   "s": 121.729,
+   "e": 121.992
   },
   {
    "w": "Then",
-   "s": 124.462,
-   "e": 124.582
+   "s": 122.39,
+   "e": 122.511
   },
   {
    "w": "he",
-   "s": 124.582,
-   "e": 124.639
+   "s": 122.511,
+   "e": 122.575
   },
   {
    "w": "told",
-   "s": 124.639,
-   "e": 124.809
+   "s": 122.575,
+   "e": 122.753
   },
   {
    "w": "us",
-   "s": 124.809,
-   "e": 124.893
+   "s": 122.753,
+   "e": 122.838
   },
   {
    "w": "about",
-   "s": 124.893,
-   "e": 125.049
+   "s": 122.838,
+   "e": 123.009
   },
   {
    "w": "the",
-   "s": 125.049,
-   "e": 125.106
+   "s": 123.009,
+   "e": 123.073
   },
   {
    "w": "First",
-   "s": 125.106,
-   "e": 125.318
+   "s": 123.073,
+   "e": 123.286
   },
   {
    "w": "Fall.",
-   "s": 125.318,
-   "e": 125.601
+   "s": 123.286,
+   "e": 123.57
   },
   {
    "w": "A",
-   "s": 125.969,
-   "e": 126.012
+   "s": 123.947,
+   "e": 123.996
   },
   {
    "w": "player",
-   "s": 126.012,
-   "e": 126.224
+   "s": 123.996,
+   "e": 124.217
   },
   {
    "w": "once",
-   "s": 126.224,
-   "e": 126.415
+   "s": 124.217,
+   "e": 124.409
   },
   {
    "w": "came",
-   "s": 126.415,
-   "e": 126.557
+   "s": 124.409,
+   "e": 124.565
   },
   {
    "w": "down",
-   "s": 126.557,
-   "e": 126.705
+   "s": 124.565,
+   "e": 124.721
   },
   {
    "w": "from",
-   "s": 126.705,
-   "e": 126.811
+   "s": 124.721,
+   "e": 124.828
   },
   {
    "w": "the",
-   "s": 126.811,
-   "e": 126.861
+   "s": 124.828,
+   "e": 124.878
   },
   {
    "w": "mountain",
-   "s": 126.861,
-   "e": 127.087
+   "s": 124.878,
+   "e": 125.126
   },
   {
    "w": "with",
-   "s": 127.087,
-   "e": 127.194
+   "s": 125.126,
+   "e": 125.233
   },
   {
    "w": "his",
-   "s": 127.194,
-   "e": 127.3
+   "s": 125.233,
+   "e": 125.34
   },
   {
    "w": "cat.",
-   "s": 127.3,
-   "e": 127.533
+   "s": 125.34,
+   "e": 125.588
   },
   {
    "w": "All",
-   "s": 127.852,
-   "e": 128.057
+   "s": 125.929,
+   "e": 126.121
   },
   {
    "w": "the",
-   "s": 128.057,
-   "e": 128.121
+   "s": 126.121,
+   "e": 126.185
   },
   {
    "w": "creepers",
-   "s": 128.121,
-   "e": 128.404
+   "s": 126.185,
+   "e": 126.484
   },
   {
    "w": "ran.",
-   "s": 128.404,
-   "e": 128.666
+   "s": 126.484,
+   "e": 126.761
   },
   {
    "w": "Elder",
-   "s": 129.083,
-   "e": 129.303
+   "s": 127.173,
+   "e": 127.4
   },
   {
    "w": "Hiss",
-   "s": 129.303,
-   "e": 129.451
+   "s": 127.4,
+   "e": 127.55
   },
   {
    "w": "ran",
-   "s": 129.451,
-   "e": 129.628
+   "s": 127.55,
+   "e": 127.742
   },
   {
    "w": "too.",
-   "s": 129.628,
-   "e": 129.869
+   "s": 127.742,
+   "e": 127.997
   },
   {
    "w": "His",
-   "s": 130.265,
-   "e": 130.385
+   "s": 128.388,
+   "e": 128.538
   },
   {
    "w": "big",
-   "s": 130.385,
-   "e": 130.541
+   "s": 128.538,
+   "e": 128.673
   },
   {
    "w": "brother",
-   "s": 130.541,
-   "e": 130.725
+   "s": 128.673,
+   "e": 128.872
   },
   {
    "w": "was",
-   "s": 130.725,
-   "e": 130.867
+   "s": 128.872,
+   "e": 129.021
   },
   {
    "w": "the",
-   "s": 130.867,
-   "e": 130.93
+   "s": 129.021,
+   "e": 129.085
   },
   {
    "w": "first",
-   "s": 130.93,
-   "e": 131.143
+   "s": 129.085,
+   "e": 129.305
   },
   {
    "w": "to",
-   "s": 131.143,
-   "e": 131.192
+   "s": 129.305,
+   "e": 129.355
   },
   {
    "w": "run.",
-   "s": 131.192,
-   "e": 131.433
+   "s": 129.355,
+   "e": 129.611
   },
   {
    "w": "But",
-   "s": 131.815,
-   "e": 131.921
+   "s": 129.994,
+   "e": 130.108
   },
   {
    "w": "he",
-   "s": 131.921,
-   "e": 131.999
+   "s": 130.108,
+   "e": 130.186
   },
   {
    "w": "never",
-   "s": 131.999,
-   "e": 132.176
+   "s": 130.186,
+   "e": 130.378
   },
   {
    "w": "came",
-   "s": 132.176,
-   "e": 132.353
+   "s": 130.378,
+   "e": 130.556
   },
   {
    "w": "back.",
-   "s": 132.353,
-   "e": 132.572
+   "s": 130.556,
+   "e": 130.783
   },
   {
    "w": "That's",
-   "s": 132.969,
-   "e": 133.11
+   "s": 131.188,
+   "e": 131.33
   },
   {
    "w": "why",
-   "s": 133.11,
-   "e": 133.209
+   "s": 131.33,
+   "e": 131.437
   },
   {
    "w": "we",
-   "s": 133.209,
-   "e": 133.308
+   "s": 131.437,
+   "e": 131.551
   },
   {
    "w": "hide",
-   "s": 133.308,
-   "e": 133.485
+   "s": 131.551,
+   "e": 131.736
   },
   {
    "w": "from",
-   "s": 133.485,
-   "e": 133.62
+   "s": 131.736,
+   "e": 131.871
   },
   {
    "w": "cats.",
-   "s": 133.62,
-   "e": 133.917
+   "s": 131.871,
+   "e": 132.169
   },
   {
    "w": "And",
-   "s": 134.306,
-   "e": 134.398
+   "s": 132.567,
+   "e": 132.674
   },
   {
    "w": "that's",
-   "s": 134.398,
-   "e": 134.533
+   "s": 132.674,
+   "e": 132.809
   },
   {
    "w": "why",
-   "s": 134.533,
-   "e": 134.632
+   "s": 132.809,
+   "e": 132.915
   },
   {
    "w": "we",
-   "s": 134.632,
-   "e": 134.731
+   "s": 132.915,
+   "e": 133.022
   },
   {
    "w": "hide",
-   "s": 134.731,
-   "e": 134.922
+   "s": 133.022,
+   "e": 133.214
   },
   {
    "w": "from",
-   "s": 134.922,
-   "e": 135.042
+   "s": 133.214,
+   "e": 133.349
   },
   {
    "w": "players.",
-   "s": 135.042,
-   "e": 135.354
+   "s": 133.349,
+   "e": 133.683
   },
   {
    "w": "Nobody",
-   "s": 135.757,
-   "e": 136.026
+   "s": 134.074,
+   "e": 134.351
   },
   {
    "w": "said",
-   "s": 136.026,
-   "e": 136.182
+   "s": 134.351,
+   "e": 134.521
   },
   {
    "w": "anything.",
-   "s": 136.182,
-   "e": 136.493
+   "s": 134.521,
+   "e": 134.848
   },
   {
-   "w": "The",
-   "s": 136.904,
-   "e": 136.974
-  },
-  {
-   "w": "whole",
-   "s": 136.974,
-   "e": 137.165
-  },
-  {
-   "w": "village",
-   "s": 137.165,
-   "e": 137.385
-  },
-  {
-   "w": "went",
-   "s": 137.385,
-   "e": 137.519
-  },
-  {
-   "w": "quiet.",
-   "s": 137.519,
-   "e": 137.795
+   "w": "Quiet.",
+   "s": 135.253,
+   "e": 135.609
   },
   {
    "w": "Then",
-   "s": 137.929,
-   "e": 138.035
+   "s": 135.686,
+   "e": 135.8
   },
   {
    "w": "we",
-   "s": 138.035,
-   "e": 138.148
+   "s": 135.8,
+   "e": 135.913
   },
   {
    "w": "heard",
-   "s": 138.148,
-   "e": 138.283
+   "s": 135.913,
+   "e": 136.07
   },
   {
    "w": "scratching",
-   "s": 138.283,
-   "e": 138.608
+   "s": 136.07,
+   "e": 136.404
   },
   {
    "w": "at",
-   "s": 138.608,
-   "e": 138.672
+   "s": 136.404,
+   "e": 136.475
   },
   {
    "w": "the",
-   "s": 138.672,
-   "e": 138.736
+   "s": 136.475,
+   "e": 136.546
   },
   {
    "w": "village",
-   "s": 138.736,
-   "e": 138.97
+   "s": 136.546,
+   "e": 136.787
   },
   {
    "w": "gate.",
-   "s": 138.97,
-   "e": 139.175
+   "s": 136.787,
+   "e": 137.0
   },
   {
    "w": "My",
-   "s": 139.572,
-   "e": 139.656
+   "s": 137.398,
+   "e": 137.483
   },
   {
    "w": "cat",
-   "s": 139.656,
-   "e": 139.834
+   "s": 137.483,
+   "e": 137.675
   },
   {
    "w": "turned",
-   "s": 139.834,
-   "e": 140.003
+   "s": 137.675,
+   "e": 137.846
   },
   {
    "w": "toward",
-   "s": 140.003,
-   "e": 140.152
+   "s": 137.846,
+   "e": 138.009
   },
   {
    "w": "the",
-   "s": 140.152,
-   "e": 140.202
+   "s": 138.009,
+   "e": 138.059
   },
   {
    "w": "sound.",
-   "s": 140.202,
-   "e": 140.506
+   "s": 138.059,
+   "e": 138.372
   },
   {
    "w": "Before",
-   "s": 140.889,
-   "e": 141.094
+   "s": 138.769,
+   "e": 138.975
   },
   {
    "w": "I",
-   "s": 141.094,
-   "e": 141.129
+   "s": 138.975,
+   "e": 139.018
   },
   {
    "w": "could",
-   "s": 141.129,
-   "e": 141.221
+   "s": 139.018,
+   "e": 139.11
   },
   {
    "w": "stop",
-   "s": 141.221,
-   "e": 141.413
+   "s": 139.11,
+   "e": 139.309
   },
   {
    "w": "her,",
-   "s": 141.413,
-   "e": 141.583
+   "s": 139.309,
+   "e": 139.451
   },
   {
    "w": "she",
-   "s": 141.639,
-   "e": 141.731
+   "s": 139.551,
+   "e": 139.643
   },
   {
    "w": "ran",
-   "s": 141.731,
-   "e": 141.887
+   "s": 139.643,
+   "e": 139.807
   },
   {
    "w": "toward",
-   "s": 141.887,
-   "e": 142.043
+   "s": 139.807,
+   "e": 139.97
   },
   {
    "w": "the",
-   "s": 142.043,
-   "e": 142.093
+   "s": 139.97,
+   "e": 140.02
   },
   {
    "w": "gate.",
-   "s": 142.093,
-   "e": 142.312
+   "s": 140.02,
+   "e": 140.254
   },
   {
    "w": "I",
-   "s": 142.709,
-   "e": 142.786
+   "s": 140.652,
+   "e": 140.73
   },
   {
    "w": "chased",
-   "s": 142.786,
-   "e": 143.034
+   "s": 140.73,
+   "e": 140.986
   },
   {
    "w": "after",
-   "s": 143.034,
-   "e": 143.247
+   "s": 140.986,
+   "e": 141.199
   },
   {
    "w": "her.",
-   "s": 143.247,
-   "e": 143.431
+   "s": 141.199,
+   "e": 141.405
   },
   {
    "w": "And",
-   "s": 143.806,
-   "e": 143.905
+   "s": 141.732,
+   "e": 141.874
   },
   {
    "w": "standing",
-   "s": 143.905,
-   "e": 144.196
+   "s": 141.874,
+   "e": 142.18
   },
   {
    "w": "above",
-   "s": 144.196,
-   "e": 144.38
+   "s": 142.18,
+   "e": 142.378
   },
   {
    "w": "the",
-   "s": 144.38,
-   "e": 144.444
+   "s": 142.378,
+   "e": 142.442
   },
   {
    "w": "gate",
-   "s": 144.444,
-   "e": 144.606
+   "s": 142.442,
+   "e": 142.62
   },
   {
    "w": "was",
-   "s": 144.606,
-   "e": 144.734
+   "s": 142.62,
+   "e": 142.748
   },
   {
    "w": "a",
-   "s": 144.734,
-   "e": 144.783
+   "s": 142.748,
+   "e": 142.791
   },
   {
    "w": "HUGE",
-   "s": 144.783,
-   "e": 145.003
+   "s": 142.791,
+   "e": 143.025
   },
   {
    "w": "player!",
-   "s": 145.003,
-   "e": 145.293
+   "s": 143.025,
+   "e": 143.309
   },
   {
    "w": "The",
-   "s": 145.654,
-   "e": 145.754
+   "s": 143.693,
+   "e": 143.785
   },
   {
    "w": "other",
-   "s": 145.754,
-   "e": 145.888
+   "s": 143.785,
+   "e": 143.941
   },
   {
    "w": "creepers",
-   "s": 145.888,
-   "e": 146.179
+   "s": 143.941,
+   "e": 144.275
   },
   {
-   "w": "followed",
-   "s": 146.179,
-   "e": 146.377
-  },
-  {
-   "w": "to",
-   "s": 146.377,
-   "e": 146.433
-  },
-  {
-   "w": "see",
-   "s": 146.433,
-   "e": 146.575
-  },
-  {
-   "w": "what",
-   "s": 146.575,
-   "e": 146.681
-  },
-  {
-   "w": "was",
-   "s": 146.681,
-   "e": 146.802
-  },
-  {
-   "w": "happening.",
-   "s": 146.802,
-   "e": 147.127
+   "w": "followed.",
+   "s": 144.275,
+   "e": 144.588
   },
   {
    "w": "Then",
-   "s": 147.538,
-   "e": 147.701
+   "s": 144.979,
+   "e": 145.149
   },
   {
    "w": "they",
-   "s": 147.701,
-   "e": 147.779
+   "s": 145.149,
+   "e": 145.227
   },
   {
    "w": "saw",
-   "s": 147.779,
-   "e": 147.97
+   "s": 145.227,
+   "e": 145.426
   },
   {
    "w": "him.",
-   "s": 147.97,
-   "e": 148.105
+   "s": 145.426,
+   "e": 145.568
   },
   {
    "w": "One",
-   "s": 148.522,
-   "e": 148.692
+   "s": 145.988,
+   "e": 146.165
   },
   {
    "w": "player.",
-   "s": 148.692,
-   "e": 149.032
+   "s": 146.165,
+   "e": 146.513
   },
   {
    "w": "One",
-   "s": 149.408,
-   "e": 149.585
+   "s": 146.89,
+   "e": 147.075
   },
   {
    "w": "cat.",
-   "s": 149.585,
-   "e": 149.875
+   "s": 147.075,
+   "e": 147.373
   },
   {
    "w": "Just",
-   "s": 150.265,
-   "e": 150.434
+   "s": 147.764,
+   "e": 147.934
   },
   {
    "w": "like",
-   "s": 150.434,
-   "e": 150.555
+   "s": 147.934,
+   "e": 148.069
   },
   {
    "w": "the",
-   "s": 150.555,
-   "e": 150.612
+   "s": 148.069,
+   "e": 148.126
   },
   {
    "w": "First",
-   "s": 150.612,
-   "e": 150.831
+   "s": 148.126,
+   "e": 148.353
   },
   {
    "w": "Fall.",
-   "s": 150.831,
-   "e": 151.1
+   "s": 148.353,
+   "e": 148.638
   },
   {
    "w": "Everyone",
-   "s": 151.497,
-   "e": 151.808
+   "s": 149.021,
+   "e": 149.355
   },
   {
    "w": "froze.",
-   "s": 151.808,
-   "e": 152.155
+   "s": 149.355,
+   "e": 149.725
   },
   {
    "w": "Some",
-   "s": 152.552,
-   "e": 152.715
+   "s": 150.115,
+   "e": 150.286
   },
   {
    "w": "started",
-   "s": 152.715,
-   "e": 152.991
+   "s": 150.286,
+   "e": 150.57
   },
   {
    "w": "backing",
-   "s": 152.991,
-   "e": 153.203
+   "s": 150.57,
+   "e": 150.797
   },
   {
    "w": "away.",
-   "s": 153.203,
-   "e": 153.487
+   "s": 150.797,
+   "e": 151.089
   },
   {
    "w": "I",
-   "s": 153.89,
-   "e": 153.961
+   "s": 151.486,
+   "e": 151.558
   },
   {
    "w": "couldn't",
-   "s": 153.961,
-   "e": 154.188
+   "s": 151.558,
+   "e": 151.764
   },
   {
    "w": "move",
-   "s": 154.188,
-   "e": 154.336
+   "s": 151.764,
+   "e": 151.948
   },
   {
    "w": "either.",
-   "s": 154.336,
-   "e": 154.577
+   "s": 151.948,
+   "e": 152.183
   },
   {
    "w": "The",
-   "s": 154.952,
-   "e": 155.023
+   "s": 152.573,
+   "e": 152.645
   },
   {
    "w": "player",
-   "s": 155.023,
-   "e": 155.243
+   "s": 152.645,
+   "e": 152.879
   },
   {
    "w": "looked",
-   "s": 155.243,
-   "e": 155.434
+   "s": 152.879,
+   "e": 153.078
   },
   {
    "w": "at",
-   "s": 155.434,
-   "e": 155.498
+   "s": 153.078,
+   "e": 153.142
   },
   {
    "w": "all",
-   "s": 155.498,
-   "e": 155.646
+   "s": 153.142,
+   "e": 153.298
   },
   {
    "w": "of",
-   "s": 155.646,
-   "e": 155.703
+   "s": 153.298,
+   "e": 153.355
   },
   {
    "w": "us.",
-   "s": 155.703,
-   "e": 155.901
+   "s": 153.355,
+   "e": 153.568
   },
   {
    "w": "Then",
-   "s": 156.305,
-   "e": 156.411
+   "s": 153.966,
+   "e": 154.08
   },
   {
    "w": "he",
-   "s": 156.411,
-   "e": 156.503
+   "s": 154.08,
+   "e": 154.172
   },
   {
    "w": "looked",
-   "s": 156.503,
-   "e": 156.652
+   "s": 154.172,
+   "e": 154.328
   },
   {
    "w": "down",
-   "s": 156.652,
-   "e": 156.822
+   "s": 154.328,
+   "e": 154.506
   },
   {
    "w": "at",
-   "s": 156.822,
-   "e": 156.886
+   "s": 154.506,
+   "e": 154.57
   },
   {
    "w": "the",
-   "s": 156.886,
-   "e": 156.942
+   "s": 154.57,
+   "e": 154.627
   },
   {
    "w": "cat.",
-   "s": 156.942,
-   "e": 157.197
+   "s": 154.627,
+   "e": 154.897
   },
   {
    "w": "He",
-   "s": 157.573,
-   "e": 157.665
+   "s": 155.28,
+   "e": 155.387
   },
   {
    "w": "carefully",
-   "s": 157.665,
-   "e": 157.99
+   "s": 155.387,
+   "e": 155.721
   },
   {
    "w": "picked",
-   "s": 157.99,
-   "e": 158.132
+   "s": 155.721,
+   "e": 155.87
   },
   {
    "w": "her",
-   "s": 158.132,
-   "e": 158.245
+   "s": 155.87,
+   "e": 155.984
   },
   {
    "w": "up.",
-   "s": 158.245,
-   "e": 158.366
+   "s": 155.984,
+   "e": 156.119
   },
   {
    "w": "She",
-   "s": 158.784,
-   "e": 158.911
+   "s": 156.524,
+   "e": 156.673
   },
   {
    "w": "didn't",
-   "s": 158.911,
-   "e": 159.095
+   "s": 156.673,
+   "e": 156.857
   },
   {
    "w": "struggle.",
-   "s": 159.095,
-   "e": 159.435
+   "s": 156.857,
+   "e": 157.213
   },
   {
    "w": "She",
-   "s": 159.817,
-   "e": 159.931
+   "s": 157.611,
+   "e": 157.717
   },
   {
    "w": "just",
-   "s": 159.931,
-   "e": 160.072
+   "s": 157.717,
+   "e": 157.859
   },
   {
    "w": "stayed",
-   "s": 160.072,
-   "e": 160.242
+   "s": 157.859,
+   "e": 158.044
   },
   {
    "w": "with",
-   "s": 160.242,
-   "e": 160.37
+   "s": 158.044,
+   "e": 158.172
   },
   {
    "w": "him.",
-   "s": 160.37,
-   "e": 160.511
+   "s": 158.172,
+   "e": 158.321
   },
   {
    "w": "He",
-   "s": 160.908,
-   "e": 160.986
+   "s": 158.726,
+   "e": 158.804
   },
   {
    "w": "turned",
-   "s": 160.986,
-   "e": 161.198
+   "s": 158.804,
+   "e": 159.017
   },
   {
    "w": "and",
-   "s": 161.198,
-   "e": 161.276
+   "s": 159.017,
+   "e": 159.095
   },
   {
    "w": "walked",
-   "s": 161.276,
-   "e": 161.446
+   "s": 159.095,
+   "e": 159.28
   },
   {
    "w": "away,",
-   "s": 161.446,
-   "e": 161.652
+   "s": 159.28,
+   "e": 159.5
   },
   {
    "w": "carrying",
-   "s": 161.652,
-   "e": 162.02
+   "s": 159.5,
+   "e": 159.891
   },
   {
    "w": "her.",
-   "s": 162.02,
-   "e": 162.168
+   "s": 159.891,
+   "e": 160.033
   },
   {
    "w": "We",
-   "s": 162.558,
-   "e": 162.636
+   "s": 160.431,
+   "e": 160.509
   },
   {
    "w": "watched",
-   "s": 162.636,
-   "e": 162.898
+   "s": 160.509,
+   "e": 160.772
   },
   {
-   "w": "until",
-   "s": 162.898,
-   "e": 163.061
+   "w": "him",
+   "s": 160.772,
+   "e": 160.864
   },
   {
-   "w": "he",
-   "s": 163.061,
-   "e": 163.146
-  },
-  {
-   "w": "disappeared",
-   "s": 163.146,
-   "e": 163.493
+   "w": "disappear",
+   "s": 160.864,
+   "e": 161.213
   },
   {
    "w": "above",
-   "s": 163.493,
-   "e": 163.684
+   "s": 161.213,
+   "e": 161.419
   },
   {
    "w": "the",
-   "s": 163.684,
-   "e": 163.748
+   "s": 161.419,
+   "e": 161.475
   },
   {
    "w": "mountain.",
-   "s": 163.748,
-   "e": 164.052
+   "s": 161.475,
+   "e": 161.795
   },
   {
    "w": "Then",
-   "s": 164.449,
-   "e": 164.548
+   "s": 162.207,
+   "e": 162.314
   },
   {
-   "w": "the",
-   "s": 164.548,
-   "e": 164.612
+   "w": "everyone",
+   "s": 162.314,
+   "e": 162.612
   },
   {
-   "w": "whole",
-   "s": 164.612,
-   "e": 164.774
+   "w": "sighed",
+   "s": 162.612,
+   "e": 162.825
   },
   {
-   "w": "village",
-   "s": 164.774,
-   "e": 164.973
-  },
-  {
-   "w": "let",
-   "s": 164.973,
-   "e": 165.1
-  },
-  {
-   "w": "out",
-   "s": 165.1,
-   "e": 165.199
-  },
-  {
-   "w": "a",
-   "s": 165.199,
-   "e": 165.235
-  },
-  {
-   "w": "huge",
-   "s": 165.235,
-   "e": 165.447
-  },
-  {
-   "w": "sigh",
-   "s": 165.447,
-   "e": 165.603
-  },
-  {
-   "w": "of",
-   "s": 165.603,
-   "e": 165.674
+   "w": "with",
+   "s": 162.825,
+   "e": 162.953
   },
   {
    "w": "relief.",
-   "s": 165.674,
-   "e": 165.915
+   "s": 162.953,
+   "e": 163.244
   },
   {
-   "w": "And",
-   "s": 166.046,
-   "e": 166.146
-  },
-  {
-   "w": "for",
-   "s": 166.146,
-   "e": 166.217
+   "w": "For",
+   "s": 163.338,
+   "e": 163.409
   },
   {
    "w": "the",
-   "s": 166.217,
-   "e": 166.266
+   "s": 163.409,
+   "e": 163.459
   },
   {
    "w": "first",
-   "s": 166.266,
-   "e": 166.458
+   "s": 163.459,
+   "e": 163.651
   },
   {
    "w": "time,",
-   "s": 166.458,
-   "e": 166.756
+   "s": 163.651,
+   "e": 163.942
   },
   {
    "w": "I",
-   "s": 166.756,
-   "e": 166.812
+   "s": 163.942,
+   "e": 164.013
   },
   {
    "w": "conquered",
-   "s": 166.812,
-   "e": 167.082
+   "s": 164.013,
+   "e": 164.291
   },
   {
    "w": "my",
-   "s": 167.082,
-   "e": 167.167
+   "s": 164.291,
+   "e": 164.383
   },
   {
    "w": "fear.",
-   "s": 167.167,
-   "e": 167.436
+   "s": 164.383,
+   "e": 164.646
   },
   {
    "w": "I",
-   "s": 167.826,
-   "e": 167.897
+   "s": 165.066,
+   "e": 165.158
   },
   {
    "w": "was",
-   "s": 167.897,
-   "e": 168.025
+   "s": 165.158,
+   "e": 165.307
   },
   {
-   "w": "proud",
-   "s": 168.025,
-   "e": 168.181
-  },
-  {
-   "w": "of",
-   "s": 168.181,
-   "e": 168.244
-  },
-  {
-   "w": "myself.",
-   "s": 168.244,
-   "e": 168.599
+   "w": "proud.",
+   "s": 165.307,
+   "e": 165.627
   },
   {
    "w": "I",
-   "s": 169.003,
-   "e": 169.046
+   "s": 166.039,
+   "e": 166.082
   },
   {
    "w": "wonder",
-   "s": 169.046,
-   "e": 169.237
+   "s": 166.082,
+   "e": 166.281
   },
   {
    "w": "if",
-   "s": 169.237,
-   "e": 169.315
+   "s": 166.281,
+   "e": 166.359
   },
   {
    "w": "everything",
-   "s": 169.315,
-   "e": 169.563
+   "s": 166.359,
+   "e": 166.622
   },
   {
    "w": "we",
-   "s": 169.563,
-   "e": 169.627
+   "s": 166.622,
+   "e": 166.693
   },
   {
    "w": "were",
-   "s": 169.627,
-   "e": 169.712
+   "s": 166.693,
+   "e": 166.786
   },
   {
    "w": "taught",
-   "s": 169.712,
-   "e": 169.861
+   "s": 166.786,
+   "e": 166.942
   },
   {
    "w": "about",
-   "s": 169.861,
-   "e": 170.017
+   "s": 166.942,
+   "e": 167.099
   },
   {
    "w": "cats",
-   "s": 170.017,
-   "e": 170.23
+   "s": 167.099,
+   "e": 167.326
   },
   {
    "w": "and",
-   "s": 170.23,
-   "e": 170.308
+   "s": 167.326,
+   "e": 167.411
   },
   {
    "w": "players",
-   "s": 170.308,
-   "e": 170.549
+   "s": 167.411,
+   "e": 167.653
   },
   {
    "w": "was",
-   "s": 170.549,
-   "e": 170.634
+   "s": 167.653,
+   "e": 167.753
   },
   {
    "w": "wrong.",
-   "s": 170.634,
-   "e": 170.896
+   "s": 167.753,
+   "e": 168.023
   },
   {
    "w": "Now,",
-   "s": 171.308,
-   "e": 171.471
+   "s": 168.442,
+   "e": 168.613
   },
   {
    "w": "every",
-   "s": 171.549,
-   "e": 171.683
+   "s": 168.698,
+   "e": 168.84
   },
   {
    "w": "morning,",
-   "s": 171.683,
-   "e": 171.946
+   "s": 168.84,
+   "e": 169.21
   },
   {
    "w": "I",
-   "s": 172.038,
-   "e": 172.102
+   "s": 169.21,
+   "e": 169.274
   },
   {
    "w": "still",
-   "s": 172.102,
-   "e": 172.272
+   "s": 169.274,
+   "e": 169.459
   },
   {
    "w": "leave",
-   "s": 172.272,
-   "e": 172.378
+   "s": 169.459,
+   "e": 169.565
   },
   {
    "w": "a",
-   "s": 172.378,
-   "e": 172.421
+   "s": 169.565,
+   "e": 169.608
   },
   {
    "w": "fish",
-   "s": 172.421,
-   "e": 172.598
+   "s": 169.608,
+   "e": 169.786
   },
   {
    "w": "by",
-   "s": 172.598,
-   "e": 172.683
+   "s": 169.786,
+   "e": 169.878
   },
   {
    "w": "the",
-   "s": 172.683,
-   "e": 172.747
+   "s": 169.878,
+   "e": 169.949
   },
   {
    "w": "gate.",
-   "s": 172.747,
-   "e": 172.953
+   "s": 169.949,
+   "e": 170.162
   },
   {
    "w": "Just",
-   "s": 173.35,
-   "e": 173.527
+   "s": 170.568,
+   "e": 170.745
   },
   {
    "w": "in",
-   "s": 173.527,
-   "e": 173.605
+   "s": 170.745,
+   "e": 170.838
   },
   {
    "w": "case",
-   "s": 173.605,
-   "e": 173.796
+   "s": 170.838,
+   "e": 171.001
   },
   {
    "w": "she",
-   "s": 173.796,
-   "e": 173.874
+   "s": 171.001,
+   "e": 171.115
   },
   {
    "w": "comes",
-   "s": 173.874,
-   "e": 174.066
+   "s": 171.115,
+   "e": 171.307
   },
   {
    "w": "back.",
-   "s": 174.066,
-   "e": 174.286
+   "s": 171.307,
+   "e": 171.534
   }
  ]
 }
