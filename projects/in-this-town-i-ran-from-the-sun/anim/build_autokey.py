@@ -294,6 +294,7 @@ def build_autokey(proj_dir: Path) -> None:
             "pip": {"walk": {"via": [[-12.2, 0.0, 2.9], [-10.6, 0.0, 2.7]], "frames": [4, 30]}, "facing": -90, "look": "kid"},
         },
         acts={"kid": [{"kind": "point", "f": "@favorite", "target": [-11.0, 0.8, 1.5], "len": 26}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         props=[BUCKET],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -301,7 +302,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("22", set_name=S, subject="kid", shot="three_quarter", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=spot 2: big tree shade | Size=wide | Continuity=kid+pip under the lane tree",
         figs={
-            "kid": {"walk": {"via": [[-5.4, 0.0, 2.2], [-3.2, 0.0, 2.3]], "frames": [0, 40]}, "facing": -140, "look": [-5.0, 2.5, 0.5]},
+            "kid": {"at": [-5.4, 0.0, 2.2], "facing": 170, "look": [-5.0, 2.5, 0.5]},
             "pip": {"walk": {"via": [[-4.2, 0.0, 2.4], [-2.0, 0.0, 2.5]], "frames": [4, 44]}, "facing": -90, "look": "kid"},
         },
         acts={"kid": [{"kind": "point", "f": "@coolest", "target": [-5.0, 2.5, 0.5], "len": 26}, {"kind": "expr", "f": "@tree", "expr": "happy"}]},
