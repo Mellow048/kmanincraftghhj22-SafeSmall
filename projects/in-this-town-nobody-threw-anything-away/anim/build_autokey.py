@@ -253,7 +253,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": [{"kind": "expr", "f": "@broke", "expr": "worried"}],
         },
         props=[STRING],
-        cam_overrides={"shots": [{"shot": "three_quarter", "move": "hold", "subject": {"at": [15.8, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 13.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "three_quarter", "move": "cut", "subject": {"at": [15.8, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 13.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 18 Our school sat across the gorge.
@@ -318,7 +318,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=string shot across to both cliffs | Size=wide | Continuity=string arc west rim to teacher east, kid+rue west",
         figs={
             "kid": {"at": [13.8, 0.0, 4.5], "facing": -85, "look": "cam"},
-            "rue": {"at": [14.3, 0.0, 4.9], "facing": -85, "look": "kid"},
+            "rue": {"at": [14.3, 0.0, 4.15], "facing": -85, "look": "kid"},
             "teacher": {"at": [19.8, 0.0, 4.5], "facing": 90, "look": "kid"},
         },
         acts={

@@ -48,8 +48,8 @@ def _build_town(sets_dir: Path, set_id: str, sky: str, seed: int) -> dict:
     st.fill(15, 0, 2, 18, 0, 7, "air")
     st.fill(13, -1, 4, 14, -1, 5, "oak_planks")   # west bridge stub (flush with ground)
     st.fill(19, -1, 4, 20, -1, 5, "oak_planks")   # east bridge stub (flush with ground)
-    st.fill(15, 0, 4, 15, 0, 4, "oak_log")      # broken post west rim
-    st.fill(18, 0, 5, 18, 0, 5, "oak_log")      # broken post east rim
+    st.fill(15, 0, 3, 15, 0, 3, "oak_log")      # broken post west rim (off the crossing path)
+    st.fill(18, 0, 6, 18, 0, 6, "oak_log")      # broken post east rim (off the crossing path)
     # School house east of the gorge.
     hs = st.add_house(23, z0=-4, w=7, d=5, wall="bricks", roof="spruce_planks", door="open")
     for lx in (-8, 4, 9, 12, 21):

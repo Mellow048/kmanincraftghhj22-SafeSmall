@@ -522,7 +522,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=bucket water keeps the kid safe crossing | Size=medium tracking | Continuity=pair walking east under bucket",
         figs={
             "kid": {"walk": {"via": [[-2.0, 0.0, 4.4], [1.5, 0.0, 4.35]], "frames": [0, 44]}, "facing": -90, "look": "cam"},
-            "pip": {"walk": {"via": [[-2.6, 0.0, 4.15], [0.9, 0.0, 4.1]], "frames": [0, 44]}, "facing": -90, "look": "kid"},
+            "pip": {"walk": {"via": [[-2.9, 0.0, 3.9], [0.6, 0.0, 3.85]], "frames": [0, 44]}, "facing": -90, "look": "kid"},
         },
         acts={"kid": [{"kind": "expr", "f": "@dripped", "expr": "happy"}]},
         props=[BUCKET, HAT],
