@@ -133,7 +133,7 @@ def build_autokey(proj_dir: Path) -> None:
     # 08 One hat blew off the roof.
     sb.add_shot("08", set_name=S, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=second hat blows off the stall roof | Size=medium | Continuity=kid reaching up as hat falls",
-        figs={"kid": {"at": [-11.8, 0.0, 3.4], "facing": -100, "look": "cam"}},
+        figs={"kid": {"at": [-11.8, 0.0, 3.4], "facing": 165, "look": [-12.0, 2.6, 0.5]}},
         acts={"kid": [{"kind": "reach", "f": "@blew", "target": [-12.0, 2.6, 0.5], "len": 28}, {"kind": "expr", "f": "@blew", "expr": "shock"}]},
         props=[{"id": "hat2", "block": "oak_leaves", "at": [-12.0, 3.1, 0.5], "facing": 0, "scale": 1.1}],
         raw={"items": [{"item": "oak_leaves", "from": [-12.0, 3.1, 0.5], "land": [-11.9, 0.1, 2.6], "f": "@blew", "dur": 10}]},
@@ -282,7 +282,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("21", set_name=S, subject="kid", shot="wide", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=spot 1: bakery wall shade | Size=wide | Continuity=kid+pip at stall south shade, baker behind",
         figs={
-            "kid": {"at": [-11.5, 0.0, 2.6], "facing": -60, "look": "pip"},
+            "kid": {"at": [-11.5, 0.0, 2.6], "facing": 180, "look": [-11.5, 1.0, 1.0]},
             "pip": {"at": [-10.2, 0.0, 2.8], "facing": 80, "look": "kid"},
             "baker": {"at": [-11.5, 0.0, 1.6], "facing": 0, "look": "cam"},
         },
@@ -294,7 +294,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("22", set_name=S, subject="kid", shot="wide", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=spot 2: big tree shade | Size=wide | Continuity=kid+pip under the lane tree",
         figs={
-            "kid": {"at": [-5.4, 0.0, 2.2], "facing": -70, "look": "pip"},
+            "kid": {"at": [-5.4, 0.0, 2.2], "facing": 170, "look": [-5.0, 2.0, 0.0]},
             "pip": {"at": [-4.2, 0.0, 2.4], "facing": 85, "look": "kid"},
         },
         acts={"kid": [{"kind": "point", "f": "@coolest", "target": [-5.0, 2.0, 0.0], "len": 26}, {"kind": "expr", "f": "@tree", "expr": "happy"}]},
@@ -305,7 +305,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("23", set_name=S, subject="kid", shot="wide", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=spot 3: well shade | Size=wide | Continuity=kid+pip at well south side",
         figs={
-            "kid": {"at": [0.6, 0.0, 2.4], "facing": -70, "look": "pip"},
+            "kid": {"at": [0.6, 0.0, 2.4], "facing": 175, "look": [1.0, 1.2, 0.0]},
             "pip": {"at": [1.8, 0.0, 2.6], "facing": 85, "look": "kid"},
         },
         acts={"kid": [{"kind": "point", "f": "@well", "target": [1.0, 1.2, 0.0], "len": 26}]},

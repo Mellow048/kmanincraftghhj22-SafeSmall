@@ -65,7 +65,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("03", set_name=T, subject="mum", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=nail junk at every doorway | Size=medium | Continuity=mum pointing at doorstep pile",
         figs={
-            "mum": {"at": [-13.0, 0.0, 3.4], "facing": -30, "look": "cam"},
+            "mum": {"at": [-13.0, 0.0, 3.4], "facing": 165, "look": [-13.2, 0.5, 2.6]},
             "kid": {"at": [-11.8, 0.0, 4.2], "facing": 70, "look": "mum"},
         },
         acts={"mum": [{"kind": "point", "f": "@doorway", "target": [-13.2, 0.3, 2.6], "len": 26}]},
@@ -87,7 +87,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=mum's jar collection at the door | Size=medium | Continuity=jar row by mum, kid counting",
         figs={
             "mum": {"at": [-13.0, 0.0, 3.4], "facing": -20, "look": "cam"},
-            "kid": {"at": [-11.8, 0.0, 4.2], "facing": 70, "look": "mum"},
+            "kid": {"at": [-11.8, 0.0, 4.2], "facing": 140, "look": [-12.4, 0.6, 3.0]},
         },
         acts={
             "mum": [{"kind": "present", "f": "@jar", "len": 28}],
@@ -102,7 +102,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("06", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=kid hiding the broken boat at mum's porch | Size=medium | Continuity=kid placing boat planks by home door",
         figs={
-            "kid": {"at": [-12.2, 0.0, 3.8], "facing": -60, "look": "cam"},
+            "kid": {"at": [-12.2, 0.0, 3.8], "facing": 135, "look": [-13.2, 0.4, 2.8]},
             "mum": {"at": [-13.6, 0.0, 3.2], "facing": -40, "look": "kid"},
         },
         acts={"kid": [{"kind": "place", "f": "@porch", "target": [-13.2, 0.4, 2.8], "len": 26}]},
@@ -197,7 +197,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("14", set_name=T, subject="kid", shot="wide", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=town labels Rue | Size=wide | Continuity=kid+vkids whispering lane-side, rue at porch",
         figs={
-            "kid": {"at": [-6.5, 0.0, 4.4], "facing": -80, "look": "rue"},
+            "kid": {"at": [-6.5, 0.0, 4.4], "facing": 115, "look": "rue"},
             "vkid1": {"at": [-5.2, 0.0, 4.6], "facing": 90, "look": "rue"},
             "rue": {"at": [-9.0, 0.0, 3.2], "facing": -60, "look": "kid"},
         },
@@ -298,7 +298,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=Rue directs the tying | Size=two-shot | Continuity=pair at west cliff post, gorge east",
         figs={
             "kid": {"at": [13.8, 0.0, 4.5], "facing": -80, "look": "rue"},
-            "rue": {"at": [14.4, 0.0, 4.9], "facing": 80, "look": "kid"},
+            "rue": {"at": [14.4, 0.0, 4.9], "facing": -145, "look": "cam"},
         },
         acts={
             "rue": [{"kind": "point", "f": "@tight", "target": [15.0, 1.0, 4.0], "len": 26}, {"kind": "expr", "f": "@said", "expr": "happy"}],
@@ -560,7 +560,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("44", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=kid labelling the shelf jars | Size=medium | Continuity=kid pointing along labelled row",
         figs={
-            "kid": {"at": [-9.6, 0.0, 3.8], "facing": -50, "look": "cam"},
+            "kid": {"at": [-9.6, 0.0, 3.8], "facing": 175, "look": [-9.4, 1.1, 2.2]},
             "rue": {"at": [-8.6, 0.0, 3.6], "facing": 70, "look": "kid"},
         },
         acts={"kid": [{"kind": "point", "f": "@label", "target": [-9.4, 1.1, 2.2], "len": 28}]},
@@ -581,7 +581,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("46", set_name=T, subject="two:kid,rue", shot="two_shot", azimuth=-14, azimuth_to=-8,
         card="Purpose=next job promised | Size=two-shot | Continuity=pair looking west toward stall roof, pointing",
         figs={
-            "kid": {"at": [-6.0, 0.0, 4.2], "facing": 90, "look": "cam"},
+            "kid": {"at": [-6.0, 0.0, 4.2], "facing": -130, "look": [-1.5, 3.0, 0.5]},
             "rue": {"at": [-7.2, 0.0, 4.0], "facing": -60, "look": "kid"},
         },
         acts={"kid": [{"kind": "point", "f": "@roof", "target": [-1.5, 3.0, 0.5], "len": 26}]},
