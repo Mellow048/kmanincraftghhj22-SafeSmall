@@ -621,7 +621,7 @@ def build_autokey(proj_dir: Path) -> None:
         props=[{"id": "plate", "item": "bowl", "scale": 2.0, "at": [3.3, 0.0, 3.0], "facing": 0},
                {"id": "fish1", "item": "cod", "at": [2.7, 0.0, 2.0], "facing": 0},
                {"id": "fish2", "item": "cod", "at": [3.2, 0.0, 2.1], "facing": 0}],
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": "mum", "start": 0, "end": "end", "size": 0.6, "azimuth": -38, "azimuthTo": -30, "fov": 48, "fovTo": 44}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [4.2, 0.7, 2.4], "facing": 0, "h": 1.9, "min_d": 8.0}, "azimuth": -4, "azimuthTo": 2, "fov": 54, "fovTo": 50}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 32 Another fish gone (next morning).
@@ -652,7 +652,7 @@ def build_autokey(proj_dir: Path) -> None:
             "mum": [{"kind": "point", "f": "@suspicious", "target": [2.0, 1.0, 3.4], "len": 26}],
             "kid": [{"kind": "headDrop", "f": "@suspicious", "len": 26}],
         },
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [2.6, 0.7, 2.9], "facing": 0, "h": 2.0, "min_d": 9.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [2.6, 0.7, 2.9], "facing": 0, "h": 2.0, "min_d": 7.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 58, "fovTo": 54, "headroom": 0.34}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}, {"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 35 Mum sets a trap beside the fish barrel.
@@ -962,7 +962,7 @@ def build_autokey(proj_dir: Path) -> None:
             "adult2": [{"kind": "headDrop", "f": 14, "len": 24}],
         },
         raw={"fxProps": CAT(10, 4.2, 0)},
-        cam_overrides={"shots": [{"shot": "high_angle", "move": "hold", "subject": {"at": [7.2, 0.7, 3.5], "facing": 0, "h": 2.0, "min_d": 17.0}, "start": 0, "end": "end", "size": "wide", "elevation": 24, "elevationTo": 20, "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "high_angle", "move": "hold", "subject": {"at": [7.2, 0.7, 3.5], "facing": 0, "h": 2.0, "min_d": 12.5}, "start": 0, "end": "end", "size": "wide", "elevation": 15, "elevationTo": 12, "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 60 Scared too, but I knew she wouldn't hurt anyone.
@@ -1045,7 +1045,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": 10, "expr": "happy"}]},
         raw={"fxProps": CAT(11.5, 4.6, 0)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.0, 0.7, 3.4], "facing": 0, "h": 2.0, "min_d": 13.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.8, 0.7, 3.6], "facing": 0, "h": 2.0, "min_d": 12.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 68 Some even stepped out of their houses.
@@ -1062,7 +1062,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": [{"kind": "expr", "f": "@stepped", "expr": "happy"}],
         },
         raw={"fxProps": CAT(11.5, 4.6, 0)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.0, 0.7, 3.4], "facing": 0, "h": 2.0, "min_d": 13.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.8, 0.7, 3.6], "facing": 0, "h": 2.0, "min_d": 12.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 69 Elder wasn't convinced.
@@ -1092,7 +1092,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"elder": [{"kind": "present", "f": "@gathered", "len": 26}], "mum": [{"kind": "headDrop", "f": 12, "len": 24}]},
         raw={"fxProps": CAT(10.5, 4.2, 0)},
-        cam_overrides={"shots": [{"shot": "high_angle", "move": "hold", "subject": {"at": [5.6, 0.7, 4.05], "facing": 0, "h": 2.0, "min_d": 14.5}, "start": 0, "end": "end", "size": "wide", "elevation": 20, "elevationTo": 16, "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 60, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "high_angle", "move": "hold", "subject": {"at": [6.8, 0.7, 4.05], "facing": 0, "h": 2.0, "min_d": 13.0}, "start": 0, "end": "end", "size": "wide", "elevation": 13, "elevationTo": 10, "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 60, "headroom": 0.34}]},
         compose={"see": [{"id": "elder", "f": [6, "end"]}], "open": False})
 
     # 72 He told us about the First Fall.
