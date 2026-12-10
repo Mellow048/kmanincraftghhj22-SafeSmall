@@ -70,7 +70,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"mum": [{"kind": "point", "f": "@doorway", "target": [-12.2, 0.3, 3.0], "len": 26}]},
         props=[{"id": "nails", "block": "oak_planks", "at": [-12.2, 0.0, 3.0], "facing": 10, "scale": 1.2}],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.8, 0.7, 3.4], "facing": 0, "h": 1.6, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.2, 0.7, 3.6], "facing": 0, "h": 1.6, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 2, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 04 Old socks hung on every fence.
@@ -109,7 +109,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "place", "f": "@porch", "target": [-16.0, 0.5, 2.0], "len": 26}]},
         props=[],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.8, 0.7, 3.4], "facing": 0, "h": 1.6, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.2, 0.7, 3.6], "facing": 0, "h": 1.6, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 2, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 07 Everyone cheered. "Good kid," Mum said.
@@ -528,7 +528,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "present", "f": "@boat", "len": 28}]},
         props=[],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.4, 0.7, 3.4], "facing": 0, "h": 1.6, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.0, 0.7, 3.6], "facing": 0, "h": 1.6, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 2, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 41 "Good thing junk kids keep everything."
