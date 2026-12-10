@@ -46,13 +46,13 @@ def _build_town(sets_dir: Path, set_id: str, sky: str, seed: int) -> dict:
     # Gorge trench across the path (stone-bottom pit, broken bridge stubs both sides).
     st.fill(15, -2, 2, 18, -1, 7, "stone_bricks")
     st.fill(15, 0, 2, 18, 0, 7, "air")
-    st.fill(13, 0, 4, 14, 0, 5, "oak_planks")   # west bridge stub
-    st.fill(19, 0, 4, 20, 0, 5, "oak_planks")   # east bridge stub
-    st.fill(15, 1, 4, 15, 1, 4, "oak_log")      # broken post west rim
-    st.fill(18, 1, 5, 18, 1, 5, "oak_log")      # broken post east rim
+    st.fill(13, -1, 4, 14, -1, 5, "oak_planks")   # west bridge stub (flush with ground)
+    st.fill(19, -1, 4, 20, -1, 5, "oak_planks")   # east bridge stub (flush with ground)
+    st.fill(15, 0, 4, 15, 0, 4, "oak_log")      # broken post west rim
+    st.fill(18, 0, 5, 18, 0, 5, "oak_log")      # broken post east rim
     # School house east of the gorge.
     hs = st.add_house(23, z0=-4, w=7, d=5, wall="bricks", roof="spruce_planks", door="open")
-    for lx in (-14, -8, -2, 4, 9, 12, 21):
+    for lx in (-8, 4, 9, 12, 21):
         st.add_lamp(lx, 2, lit=True)
     Stage.write_variant(sets_dir, set_id, st.build_voxel(set_id), backdrop_seed=seed)
     return {"bell_at": ct["bell_at"], "home_door": h1["door_at"], "rue_door": h2["door_at"],

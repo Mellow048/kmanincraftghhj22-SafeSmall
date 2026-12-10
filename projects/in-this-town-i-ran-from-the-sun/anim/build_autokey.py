@@ -344,7 +344,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"at": [-9.5, 0.0, 3.4], "facing": 90, "look": "mum"},
         },
         acts={"mum": [{"kind": "wave", "f": "@called", "side": "r", "len": 26}]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.2, 0.7, 3.5], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32, "blend": 0.0}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": {"at": [-12.2, 0.7, 3.5], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32, "blend": 0.0}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 26 Her shiny gold lunch sat in the sun.
@@ -410,7 +410,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"pip": [{"kind": "expr", "f": "@watched", "expr": "worried"}]},
         props=[BUCKET],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-7.1, 0.7, 3.0], "facing": 0, "h": 1.8, "min_d": 14.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 58, "fovTo": 54, "headroom": 0.32, "blend": 0.0}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "cut", "subject": {"at": [-7.1, 0.7, 3.0], "facing": 0, "h": 1.8, "min_d": 14.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 58, "fovTo": 54, "headroom": 0.32, "blend": 0.0}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 32 Then Pip picked up the gold lunch.
@@ -522,7 +522,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=bucket water keeps the kid safe crossing | Size=medium tracking | Continuity=pair walking east under bucket",
         figs={
             "kid": {"walk": {"via": [[-2.0, 0.0, 4.4], [1.5, 0.0, 4.35]], "frames": [0, 44]}, "facing": -90, "look": "cam"},
-            "pip": {"walk": {"via": [[-3.2, 0.0, 4.2], [0.3, 0.0, 4.15]], "frames": [0, 44]}, "facing": -90, "look": "kid"},
+            "pip": {"walk": {"via": [[-2.6, 0.0, 4.15], [0.9, 0.0, 4.1]], "frames": [0, 44]}, "facing": -90, "look": "kid"},
         },
         acts={"kid": [{"kind": "expr", "f": "@dripped", "expr": "happy"}]},
         props=[BUCKET, HAT],
