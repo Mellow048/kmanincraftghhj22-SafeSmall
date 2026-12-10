@@ -114,7 +114,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=mum hands over the water bucket | Size=medium | Continuity=mum at home door, kid taking bucket",
         figs={
             "mum": {"at": [-13.0, 0.0, 3.2], "facing": -30, "look": "kid"},
-            "kid": {"at": [-11.8, 0.0, 4.2], "facing": 60, "look": "mum"},
+            "kid": {"at": [-11.8, 0.0, 4.2], "facing": -20, "look": "mum"},
         },
         acts={
             "mum": [{"kind": "present", "f": "@bucket", "len": 30}],
@@ -129,13 +129,13 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=kid wearing the bucket as a hat | Size=medium | Continuity=kid looking down at the bucket on the path",
         figs={"kid": {"at": [-11.8, 0.0, 4.2], "facing": 10, "look": "cam"}},
         acts={"kid": [{"kind": "headDrop", "f": "@morning", "len": 28}, {"kind": "expr", "f": "@bucket", "expr": "worried"}]},
-        props=[{"id": "bucketground", "item": "water_bucket", "at": [-11.8, 0.0, 4.9], "facing": 0}],
+        props=[BUCKETKID],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 08 The bucket rolled off the roof.
     sb.add_shot("08", set_name=S, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=bucket rolls off the stall roof | Size=medium | Continuity=kid reaching up as bucket falls",
-        figs={"kid": {"at": [-11.8, 0.0, 3.4], "facing": 165, "look": [-12.0, 3.8, 1.8]}},
+        figs={"kid": {"at": [-10.6, 0.0, 3.4], "facing": 165, "look": [-12.0, 3.8, 1.8]}},
         acts={"kid": [{"kind": "reach", "f": "@rolled", "target": [-12.0, 3.8, 1.8], "len": 28}, {"kind": "expr", "f": "@rolled", "expr": "shock"}]},
         props=[{"id": "bucketroof", "item": "water_bucket", "at": [-12.0, 4.6, 1.8], "facing": 0}],
         raw={"items": [{"item": "water_bucket", "from": [-12.0, 4.6, 1.8], "land": [-11.9, 0.1, 2.6], "f": "@rolled", "dur": 10}]},
@@ -158,7 +158,7 @@ def build_autokey(proj_dir: Path) -> None:
             "vkid1": {"at": [2.0, 0.0, 4.6], "facing": -80, "look": "kid"},
         },
         acts={"kid": [{"kind": "expr", "f": "@morning", "expr": "happy"}]},
-        props=[],
+        props=[BUCKETKID],
         cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -221,10 +221,11 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("15", set_name=S, subject="pip", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=plant: Pip's bucket | Size=medium | Continuity=pip solo presenting bucket, kid at edge",
         figs={
-            "pip": {"at": [-9.0, 0.0, 4.1], "facing": 15, "look": "cam"},
-            "kid": {"at": [-10.5, 0.0, 4.2], "facing": -70, "look": "pip"},
+            "pip": {"at": [1.2, 0.0, 2.4], "facing": 180, "look": [1.0, 0.5, 0.0]},
+            "kid": {"at": [-1.0, 0.0, 3.0], "facing": -80, "look": "pip"},
         },
-        acts={"pip": [{"kind": "present", "f": "@bucket", "len": 28}]},
+        acts={"pip": [{"kind": "reach", "f": "@bucket", "target": [1.0, 0.5, 0.0], "len": 28}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [0.8, 0.6, 2.4], "facing": 0, "h": 1.3, "min_d": 6.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -10, "azimuthTo": -2, "fov": 52, "fovTo": 48}]},
         props=[BUCKET],
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
@@ -289,11 +290,10 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("21", set_name=S, subject="kid", shot="wide", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=spot 1: bakery wall shade | Size=wide | Continuity=kid+pip at stall south shade, baker behind",
         figs={
-            "kid": {"at": [-11.5, 0.0, 2.6], "facing": 180, "look": [-11.5, 1.0, 1.0]},
-            "pip": {"at": [-10.2, 0.0, 2.8], "facing": 80, "look": "kid"},
-            "baker": {"at": [-11.5, 0.0, 2.4], "facing": 0, "look": "cam"},
+            "kid": {"walk": {"via": [[-13.5, 0.0, 2.7], [-11.8, 0.0, 2.5]], "frames": [0, 26]}, "facing": -90, "look": "pip"},
+            "pip": {"walk": {"via": [[-12.2, 0.0, 2.9], [-10.6, 0.0, 2.7]], "frames": [4, 30]}, "facing": -90, "look": "kid"},
         },
-        acts={"kid": [{"kind": "point", "f": "@favorite", "target": [-11.5, 1.0, 1.0], "len": 26}]},
+        acts={"kid": [{"kind": "point", "f": "@favorite", "target": [-11.0, 0.8, 1.5], "len": 26}]},
         props=[BUCKET],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -301,10 +301,10 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("22", set_name=S, subject="kid", shot="three_quarter", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=spot 2: big tree shade | Size=wide | Continuity=kid+pip under the lane tree",
         figs={
-            "kid": {"at": [-5.4, 0.0, 2.2], "facing": 170, "look": [-5.0, 2.0, 0.0]},
-            "pip": {"at": [-4.2, 0.0, 2.4], "facing": 85, "look": "kid"},
+            "kid": {"walk": {"via": [[-5.4, 0.0, 2.2], [-3.2, 0.0, 2.3]], "frames": [0, 40]}, "facing": -140, "look": [-5.0, 2.5, 0.5]},
+            "pip": {"walk": {"via": [[-4.2, 0.0, 2.4], [-2.0, 0.0, 2.5]], "frames": [4, 44]}, "facing": -90, "look": "kid"},
         },
-        acts={"kid": [{"kind": "point", "f": "@coolest", "target": [-5.0, 2.0, 0.0], "len": 26}, {"kind": "expr", "f": "@tree", "expr": "happy"}]},
+        acts={"kid": [{"kind": "point", "f": "@coolest", "target": [-5.0, 2.5, 0.5], "len": 26}, {"kind": "expr", "f": "@tree", "expr": "happy"}]},
         props=[BUCKET],
         cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-4.8, 0.7, 2.3], "facing": 0, "h": 1.8, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
@@ -313,8 +313,8 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("23", set_name=S, subject="kid", shot="wide", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=spot 3: well shade | Size=wide | Continuity=kid+pip at well south side",
         figs={
-            "kid": {"at": [0.6, 0.0, 2.4], "facing": 175, "look": [1.0, 1.2, 0.0]},
-            "pip": {"at": [1.8, 0.0, 2.6], "facing": 85, "look": "kid"},
+            "kid": {"walk": {"via": [[-1.5, 0.0, 2.4], [0.6, 0.0, 2.4]], "frames": [0, 30]}, "facing": -90, "look": "pip"},
+            "pip": {"walk": {"via": [[-0.2, 0.0, 2.6], [1.8, 0.0, 2.6]], "frames": [4, 34]}, "facing": -90, "look": "cam"},
         },
         acts={"kid": [{"kind": "point", "f": "@well", "target": [1.0, 1.2, 0.0], "len": 26}]},
         props=[BUCKET],
@@ -396,8 +396,9 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={
             "kid": [{"kind": "headShake", "f": "@smoked", "len": 22}, {"kind": "bounce", "f": "@smoked", "n": 3, "every": 7, "hop": 0.14}, {"kind": "expr", "f": "@smoked", "expr": "shock"}],
-            "mum": [{"kind": "expr", "f": "@back", "expr": "shock"}],
+            "mum": [{"kind": "expr", "f": "@back", "expr": "shock"}, {"kind": "reach", "f": "@back", "target": [-3.0, 0.8, 3.4], "len": 24}],
         },
+        props=[{"id": "bucketmum", "item": "water_bucket", "heldBy": "mum"}],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 31 Pip watched from the bakery wall.
@@ -477,7 +478,7 @@ def build_autokey(proj_dir: Path) -> None:
             "vkid1": [{"kind": "expr", "f": "@stared", "expr": "shock"}],
         },
         props=[BUCKET],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-5.0, 0.7, 3.8], "facing": 0, "h": 2.0, "min_d": 13.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-3.0, 0.7, 4.0], "facing": 0, "h": 2.0, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 37 Then Pip lifted his bucket high.

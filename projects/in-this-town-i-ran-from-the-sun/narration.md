@@ -8,7 +8,7 @@
 [04] The kids danced in the sun at noon.
 [05] But I dashed from shade to shade.
 [06] Mum gave me a water bucket.
-[07] I wore the bucket all morning.
+[07] I carried the bucket all morning.
 [08] The bucket rolled off the roof.
 [09] Soon the bucket leaked everywhere.
 [10] In the morning, I crossed the square.

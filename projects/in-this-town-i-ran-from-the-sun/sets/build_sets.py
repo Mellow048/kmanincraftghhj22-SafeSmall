@@ -23,6 +23,12 @@ from safecraft import Stage  # noqa: E402
 def _build_town(sets_dir: Path, set_id: str, sky: str, seed: int) -> dict:
     st = Stage(sky=sky, fog_near=24 if sky == "night" else 28, fog_far=72 if sky == "night" else 96)
     st.set_ground(x0=-20, x1=24, z0=-12, z1=14, top="grass_block", path_z=(3, 6), path_block="stone_bricks")
+    # Sun/shade geography at ground level: bright sand square where the sun hits,
+    # dark deepslate shade bands along the building fronts, tree and well.
+    st.fill(-1, -1, 3, 7, -1, 6, "sand")
+    st.fill(-18, -1, 1, -2, -1, 2, "deepslate_bricks")
+    st.fill(-7, -1, -1, -3, -1, 2, "deepslate_bricks")
+    st.fill(-1, -1, -1, 3, -1, 0, "deepslate_bricks")
     st.add_trees([-17, -12, 12, 16, 20], z=-9, h=5)
     st.add_trees([14, 18], z=-6, h=5)
     # Big shade tree at the lane edge (the kid's coolest shade spot), built by hand.
@@ -56,7 +62,7 @@ def _build_town(sets_dir: Path, set_id: str, sky: str, seed: int) -> dict:
 def main() -> None:
     sets_dir = PROJ / "sets"
     sets_dir.mkdir(parents=True, exist_ok=True)
-    meta_d = _build_town(sets_dir, "town-sun", sky="sunset", seed=71)
+    meta_d = _build_town(sets_dir, "town-sun", sky="day", seed=71)
     _build_town(sets_dir, "town-dusk", sky="night", seed=72)
     shot_sets = {
         **{f"{i:02d}": "town-sun" for i in range(1, 55)},
