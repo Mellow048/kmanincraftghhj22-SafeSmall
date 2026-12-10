@@ -30,7 +30,7 @@
 [22] "Tie it tight," Rue said.
 [23] We tied the string to both cliffs.
 [24] The string sagged in the middle.
-[25] Too stretchy for walking shoes.
+[25] Too loose for walking shoes.
 [26] Rue opened an unlabeled bottle.
 [27] Sticky glue coated the whole string.
 [28] Gray wool pads went under our shoes.

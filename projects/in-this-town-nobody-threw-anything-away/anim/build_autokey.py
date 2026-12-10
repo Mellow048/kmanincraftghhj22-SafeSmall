@@ -342,7 +342,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("25", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=kid tests the saggy string with one foot | Size=medium | Continuity=kid toe-testing rope at rim",
         figs={"kid": {"at": [14.2, 0.0, 4.5], "facing": -90, "look": "cam"}},
-        acts={"kid": [{"kind": "bounce", "f": "@stretchy", "n": 2, "every": 12, "hop": 0.12}, {"kind": "expr", "f": "@stretchy", "expr": "worried"}]},
+        acts={"kid": [{"kind": "bounce", "f": "@loose", "n": 2, "every": 12, "hop": 0.12}, {"kind": "expr", "f": "@loose", "expr": "worried"}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 26 Rue opened an unlabeled bottle.
