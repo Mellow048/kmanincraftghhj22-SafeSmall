@@ -135,8 +135,8 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=second hat blows off the stall roof | Size=medium | Continuity=kid reaching up as hat falls",
         figs={"kid": {"at": [-11.8, 0.0, 3.4], "facing": 165, "look": [-12.0, 3.8, 0.5]}},
         acts={"kid": [{"kind": "reach", "f": "@blew", "target": [-12.0, 3.8, 0.5], "len": 28}, {"kind": "expr", "f": "@blew", "expr": "shock"}]},
-        props=[{"id": "hat2", "block": "oak_leaves", "at": [-12.0, 4.1, 0.5], "facing": 0, "scale": 1.1}],
-        raw={"items": [{"item": "oak_leaves", "from": [-12.0, 4.1, 0.5], "land": [-11.9, 0.1, 2.6], "f": "@blew", "dur": 10}]},
+        props=[{"id": "hat2", "block": "oak_leaves", "at": [-12.0, 4.6, 0.5], "facing": 0, "scale": 1.1}],
+        raw={"items": [{"item": "oak_leaves", "from": [-12.0, 4.6, 0.5], "land": [-11.9, 0.1, 2.6], "f": "@blew", "dur": 10}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 09 The last hat had a hole.
