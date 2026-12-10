@@ -44,7 +44,6 @@ MOB_TEXTURE_ALIASES = {
     "glow_squid": ["squid/glow_squid"], "trader_llama": ["llama/"],
     "elder_guardian": ["guardian/guardian_elder"], "guardian": ["guardian/guardian"],
     "evoker": ["illager/evoker"], "illusioner": ["illager/illusioner"], "pillager": ["illager/pillager"],
-    "witch": ["illager/witch", "witch/"],
     "vindicator": ["illager/vindicator"], "ravager": ["illager/ravager"], "vex": ["illager/vex"],
     "polar_bear": ["bear/polarbear"], "ocelot": ["cat/ocelot"], "cat": ["cat/"], "magma_cube": ["slime/magmacube"],
     "cod": ["fish/cod"], "salmon": ["fish/salmon"], "pufferfish": ["fish/pufferfish"], "tropical_fish": ["fish/tropical_"],
