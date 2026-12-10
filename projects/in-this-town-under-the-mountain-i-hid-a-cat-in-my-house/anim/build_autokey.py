@@ -312,7 +312,7 @@ def build_autokey(proj_dir: Path) -> None:
         raw={**RAIN, "fxProps": CAT(-7, -5.5, -60)},
         cam_overrides={"shots": [
             {"shot": "medium", "move": "hold", "subject": {"at": [3.1, 0.5, -1.8], "facing": 0, "h": 1.3, "min_d": 6.0}, "start": 0, "end": "@rain", "size": "medium", "azimuth": -10, "azimuthTo": -4, "fov": 52, "fovTo": 48},
-            {"shot": "wide", "move": "cut", "subject": {"at": [-6.5, 0.5, -4.5], "facing": 0, "h": 1.6, "min_d": 9.0}, "start": "@rain", "size": "wide", "azimuth": -8, "azimuthTo": 0, "fov": 58, "fovTo": 54, "headroom": 0.3}]},
+            {"shot": "wide", "move": "cut", "subject": {"at": [-6.5, 0.5, -4.5], "facing": 0, "h": 1.4, "min_d": 7.0}, "start": "@rain", "size": "wide", "azimuth": -8, "azimuthTo": 0, "fov": 58, "fovTo": 54, "headroom": 0.3}]},
         compose={"see": [{"id": "kid", "f": [4, "@rain"]}, {"id": "cat", "f": ["@rain", "end"], "min": 0.05}], "open": False})
 
     # 08 Shivering, fur all wet: CUT to the cat close under the tree, rain dripping off the canopy.
@@ -441,7 +441,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "box", "block": "barrel", "at": [-5.8, 0.0, -3.2], "facing": 90}],
         raw={**RAIN},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.6, 0.5, -1.8], "facing": 0, "h": 1.4, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -4, "azimuthTo": 0, "fov": 60, "fovTo": 56, "shake": [{"f": "@love", "amp": 0.35, "len": 8}]}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.9, 0.5, -2.2], "facing": 0, "h": 1.3, "min_d": 5.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 2, "fov": 54, "fovTo": 50, "shake": [{"f": "@love", "amp": 0.35, "len": 8}]}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, 34], "min": 0.04}], "open": False})
 
     # 19 Kid nudges the lid shut from the east side; the box never moves, cat hidden inside.
@@ -698,7 +698,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"walk": {"via": [[-12.5, 0.0, 3.2], [-6.0, 0.0, 3.6]], "frames": [0, 44]}, "facing": -90, "look": "mum", "gait": "run"},
         },
         acts={"mum": [{"kind": "expr", "f": 8, "expr": "worried"}]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [3.0, 0.7, 3.3], "facing": 0, "h": 2.4, "min_d": 20.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 2, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [5.0, 0.7, 3.0], "facing": 0, "h": 2.2, "min_d": 13.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 2, "fov": 62, "fovTo": 58, "headroom": 0.34}]},
         props=[{"id": "fish", "item": "cod", "at": [6.8, 0.0, 1.2], "facing": 0}],
         raw={"fxProps": CAT(6.8, 1.2), "tags": ["ignore:mum@0-2"]},
         compose={"see": [{"id": "mum", "f": [6, "end"]}], "open": False})
@@ -754,7 +754,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@shot", "expr": "shock"}]},
         raw={},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [4.0, 0.7, 3.4], "facing": 0, "h": 2.0, "min_d": 13.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 60, "fovTo": 56, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [5.5, 0.7, 3.6], "facing": 0, "h": 2.0, "min_d": 15.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 60, "fovTo": 56, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 45 Chased after her through the tunnels.
@@ -766,7 +766,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "reach", "f": "@chased", "target": [14.0, 0.8, 4.2], "len": 24}]},
         raw={},
-        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [9.0, 0.7, 4.0], "facing": 0, "h": 2.0, "min_d": 12.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 62, "fovTo": 58, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 46 She ran straight into the village square.
@@ -943,7 +943,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@sat", "expr": "happy"}]},
         raw={"fxProps": CAT(10, 4.2, 0), "tags": ["ignore:kid@0-4"]},
-        cam_overrides={"shots": [{"shot": "medium", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": "medium", "azimuth": -16, "azimuthTo": -10, "fov": 52, "fovTo": 48}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 59 Every creeper watching from their windows.
@@ -1045,7 +1045,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": 10, "expr": "happy"}]},
         raw={"fxProps": CAT(11.5, 4.6, 0)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.8, 0.7, 3.6], "facing": 0, "h": 2.0, "min_d": 12.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [8.2, 0.7, 3.7], "facing": 0, "h": 2.0, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 58, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 68 Some even stepped out of their houses.
@@ -1062,7 +1062,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": [{"kind": "expr", "f": "@stepped", "expr": "happy"}],
         },
         raw={"fxProps": CAT(11.5, 4.6, 0)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.8, 0.7, 3.6], "facing": 0, "h": 2.0, "min_d": 12.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [8.2, 0.7, 3.7], "facing": 0, "h": 2.0, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 58, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 69 Elder wasn't convinced.
@@ -1316,7 +1316,8 @@ def build_autokey(proj_dir: Path) -> None:
         figs={"elder": {"at": [4.6, 0.0, 1.6], "facing": -90, "look": [6.8, 1.2, 1.4]}},
         acts={"elder": [{"kind": "expr", "f": "@fall", "expr": "worried"}, {"kind": "headDrop", "f": "@fall", "len": 26}]},
         raw={},
-                compose={"see": [{"id": "elder", "f": [4, "end"]}], "open": False})
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [4.6, 0.9, 1.6], "facing": 0, "h": 2.2, "min_d": 7.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -16, "azimuthTo": -12, "fov": 52, "fovTo": 48, "headroom": 0.3}]},
+        compose={"see": [{"id": "elder", "f": [4, "end"]}], "open": False})
 
     # 88 Everyone froze. Some started backing away.
     sb.add_shot("88", set_name=M, subject="kid", shot="wide",
