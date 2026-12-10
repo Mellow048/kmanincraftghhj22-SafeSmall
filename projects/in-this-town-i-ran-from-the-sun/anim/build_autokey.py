@@ -52,13 +52,14 @@ def build_autokey(proj_dir: Path) -> None:
             "vkid2": [{"kind": "bounce", "f": 16, "n": 3, "every": 13, "hop": 0.22}],
         },
         props=[HAT],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 60, "fovTo": 56, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 02 Everyone else loved the sunshine.
     sb.add_shot("02", set_name=S, subject="vkid1", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=villager kids loving the sun | Size=medium | Continuity=vkids south lane, arms spread to sky",
         figs={
-            "vkid1": {"at": [1.0, 0.0, 4.5], "facing": -20, "look": "cam"},
+            "vkid1": {"at": [1.0, 0.0, 4.5], "facing": 0, "look": "cam"},
             "vkid2": {"at": [3.0, 0.0, 4.4], "facing": 20, "look": "cam"},
         },
         acts={
@@ -120,6 +121,7 @@ def build_autokey(proj_dir: Path) -> None:
         props=[{"id": "hat1", "block": "oak_leaves", "at": [-12.4, 0.0, 3.6], "facing": 0, "scale": 1.1},
                {"id": "hat2", "block": "oak_leaves", "at": [-12.0, 0.0, 4.0], "facing": 0, "scale": 1.1},
                {"id": "hat3", "block": "oak_leaves", "at": [-11.6, 0.0, 4.4], "facing": 0, "scale": 1.1}],
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.4, 0.7, 3.8], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}, {"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 07 One hat fell in the mud.
@@ -137,6 +139,7 @@ def build_autokey(proj_dir: Path) -> None:
         acts={"kid": [{"kind": "reach", "f": "@blew", "target": [-12.0, 3.8, 1.8], "len": 28}, {"kind": "expr", "f": "@blew", "expr": "shock"}]},
         props=[{"id": "hat2", "block": "oak_leaves", "at": [-12.0, 4.6, 1.8], "facing": 0, "scale": 1.1}],
         raw={"items": [{"item": "oak_leaves", "from": [-12.0, 4.6, 1.8], "land": [-11.9, 0.1, 2.6], "f": "@blew", "dur": 10}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-11.8, 0.6, 3.4], "facing": 0, "h": 1.4, "min_d": 6.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -10, "azimuthTo": 2, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 09 The last hat had a hole.
@@ -156,6 +159,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@morning", "expr": "happy"}]},
         props=[HAT],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 11 At dusk, I crossed it too.
@@ -167,6 +171,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@dusk", "expr": "happy"}]},
         props=[HAT],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": 78, "azimuthTo": 70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 12 But at noon, the sun won.
@@ -195,6 +200,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": [{"kind": "expr", "f": "@moved", "expr": "worried"}],
         },
         props=[BUCKET],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": 78, "azimuthTo": 70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 14 Pip was a new villager kid.
@@ -284,7 +290,7 @@ def build_autokey(proj_dir: Path) -> None:
         figs={
             "kid": {"at": [-11.5, 0.0, 2.6], "facing": 180, "look": [-11.5, 1.0, 1.0]},
             "pip": {"at": [-10.2, 0.0, 2.8], "facing": 80, "look": "kid"},
-            "baker": {"at": [-11.5, 0.0, 1.6], "facing": 0, "look": "cam"},
+            "baker": {"at": [-11.5, 0.0, 2.4], "facing": 0, "look": "cam"},
         },
         acts={"kid": [{"kind": "point", "f": "@favorite", "target": [-11.5, 1.0, 1.0], "len": 26}]},
         props=[BUCKET],
@@ -299,6 +305,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "point", "f": "@coolest", "target": [-5.0, 2.0, 0.0], "len": 26}, {"kind": "expr", "f": "@tree", "expr": "happy"}]},
         props=[BUCKET],
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-4.8, 0.7, 2.3], "facing": 0, "h": 1.8, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 23 The old well had shade all day.
@@ -310,6 +317,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "point", "f": "@well", "target": [1.0, 1.2, 0.0], "len": 26}]},
         props=[BUCKET],
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [1.2, 0.7, 2.5], "facing": 0, "h": 1.8, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 24 Pip nodded at every spot.
@@ -334,6 +342,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"at": [-9.5, 0.0, 3.4], "facing": 90, "look": "mum"},
         },
         acts={"mum": [{"kind": "wave", "f": "@called", "side": "r", "len": 26}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.2, 0.7, 3.5], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 26 Her shiny gold lunch sat in the sun.
@@ -349,6 +358,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{**GOLD, "at": [2.0, 0.0, 4.5]}, {"id": "goldlunch2", "block": "gold_block", "at": [2.0, 1.0, 4.5], "scale": 0.9}],
         raw={"glints": [{"actor": "kid", "f": "@lunch", "kind": "joy"}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-0.5, 0.7, 3.8], "facing": 0, "h": 2.0, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 60, "fovTo": 56, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 27 "Carry it straight across," Mum said.
@@ -364,9 +374,9 @@ def build_autokey(proj_dir: Path) -> None:
     # 28 "Before the noon bell rings."
     sb.add_shot("28", set_name=S, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=deadline: the noon bell | Size=medium low | Continuity=kid looking up at clock tower bell",
-        figs={"kid": {"at": [-8.0, 0.0, 4.0], "facing": -60, "look": "cam"}},
+        figs={"kid": {"at": [3.0, 0.0, 4.3], "facing": -60, "look": "cam"}},
         acts={"kid": [{"kind": "expr", "f": "@bell", "expr": "worried"}, {"kind": "headDrop", "f": "@rings", "len": 22}]},
-        cam_overrides={"shots": [{"shot": "low_angle", "move": "hold", "subject": {"at": [6.0, 2.0, -3.0], "facing": 0, "h": 8.0, "min_d": 12.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -14, "azimuthTo": -6, "elevation": -10, "elevationTo": -8, "fov": 56, "fovTo": 52, "headroom": 0.24}]},
+        cam_overrides={"shots": [{"shot": "low_angle", "move": "hold", "subject": {"at": [4.2, 1.2, 2.5], "facing": 0, "h": 4.0, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -14, "azimuthTo": -6, "elevation": -8, "elevationTo": -6, "fov": 58, "fovTo": 54, "headroom": 0.28}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 29 I took one step into the sun.
@@ -398,7 +408,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"pip": [{"kind": "expr", "f": "@watched", "expr": "worried"}]},
         props=[BUCKET],
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-7.0, 0.7, 3.2], "facing": 0, "h": 1.6, "min_d": 10.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 56, "fovTo": 52}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-7.0, 0.7, 3.2], "facing": 0, "h": 1.8, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 32 Then Pip picked up the gold lunch.
@@ -410,6 +420,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"pip": [{"kind": "reach", "f": "@picked", "target": [2.0, 0.6, 4.5], "len": 24}]},
         props=[{**GOLD, "at": [2.0, 0.0, 4.5]}],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 33 Pip crossed the whole sunny square.
@@ -421,6 +432,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"pip": [{"kind": "expr", "f": "@crossed", "expr": "happy"}]},
         props=[{"id": "goldlunch", "block": "gold_block", "heldBy": "pip", "scale": 0.9}],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 60, "fovTo": 56, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 34 He did not run. He did not hide.
@@ -446,6 +458,7 @@ def build_autokey(proj_dir: Path) -> None:
             "mum": [{"kind": "expr", "f": "@Mum", "expr": "happy"}],
         },
         props=[{"id": "goldlunch", "block": "gold_block", "heldBy": "pip", "scale": 0.9}],
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-9.8, 0.7, 3.4], "facing": 0, "h": 1.9, "min_d": 9.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}, {"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 36 Everyone in the square stared.
@@ -511,6 +524,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@dripped", "expr": "happy"}]},
         props=[BUCKET, HAT],
+        cam_overrides={"shots": [{"shot": "medium", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": "medium", "azimuth": -78, "azimuthTo": -70, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 41 I crossed the square with Pip.
@@ -523,6 +537,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@crossed", "expr": "happy"}]},
         props=[BUCKET, HAT],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 60, "fovTo": 56, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 42 Mum clapped by the bakery door.
@@ -631,6 +646,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"pip": [{"kind": "expr", "f": "@sunny", "expr": "happy"}]},
         props=[BUCKET],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 52 I still dash from shade to shade.
@@ -681,6 +697,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "hatpip", "block": "oak_leaves", "heldBy": "pip", "scale": 1.25}, BUCKET, BELL],
         raw={"fadeBlack": [[0, 0.0], ["end-20", 0.0], ["end", 1.0]]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": 78, "azimuthTo": 70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     sb.write(proj_dir)

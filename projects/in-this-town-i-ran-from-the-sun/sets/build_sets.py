@@ -46,7 +46,7 @@ def _build_town(sets_dir: Path, set_id: str, sky: str, seed: int) -> dict:
     st.set(0, 1, -1, "oak_log"); st.set(2, 1, -1, "oak_log")
     st.set(0, 1, 1, "oak_log"); st.set(2, 1, 1, "oak_log")
     st.fill(-1, 2, -2, 3, 2, 2, "spruce_planks")
-    for lx in (-14, -8, -2, 4, 9, 14):
+    for lx in (4, 9, 14):
         st.add_lamp(lx, 2, lit=True)
     Stage.write_variant(sets_dir, set_id, st.build_voxel(set_id), backdrop_seed=seed)
     return {"bell_at": ct["bell_at"], "home_door": h1["door_at"], "pip_door": h2["door_at"],
