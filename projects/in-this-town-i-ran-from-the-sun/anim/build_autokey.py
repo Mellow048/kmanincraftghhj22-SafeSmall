@@ -221,11 +221,11 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("15", set_name=S, subject="pip", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=plant: Pip's bucket | Size=medium | Continuity=pip solo presenting bucket, kid at edge",
         figs={
-            "pip": {"at": [1.2, 0.0, 2.4], "facing": 180, "look": [1.0, 0.5, 0.0]},
+            "pip": {"at": [2.6, 0.0, 1.2], "facing": 120, "look": [1.0, 0.5, 0.0]},
             "kid": {"at": [-1.0, 0.0, 3.0], "facing": -80, "look": "pip"},
         },
         acts={"pip": [{"kind": "reach", "f": "@bucket", "target": [1.0, 0.5, 0.0], "len": 28}]},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [0.8, 0.6, 2.4], "facing": 0, "h": 1.3, "min_d": 6.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -10, "azimuthTo": -2, "fov": 52, "fovTo": 48}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [1.6, 0.6, 1.6], "facing": 0, "h": 1.3, "min_d": 6.0}, "start": 0, "end": "end", "size": "medium", "azimuth": -10, "azimuthTo": -2, "fov": 52, "fovTo": 48}]},
         props=[BUCKET],
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
