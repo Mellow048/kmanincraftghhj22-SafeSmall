@@ -107,7 +107,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 06 My mum made me three hats.
-    sb.add_shot("06", set_name=S, subject="mum", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("06", set_name=S, subject="mum", shot="three_quarter", azimuth=-14, azimuth_to=-8,
         card="Purpose=mum presents three leaf hats | Size=medium | Continuity=mum at home door, kid front, hats on ground",
         figs={
             "mum": {"at": [-13.0, 0.0, 3.2], "facing": -30, "look": "kid"},
@@ -243,7 +243,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 18 Pip snorted when he laughed. (PLANT 4)
-    sb.add_shot("18", set_name=S, subject="pip", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("18", set_name=S, subject="pip", shot="three_quarter", azimuth=-14, azimuth_to=-8,
         card="Purpose=plant: Pip's piglin-like snort laugh | Size=medium | Continuity=pip bouncing with laughter, kid smiling",
         figs={
             "pip": {"at": [-6.0, 0.0, 3.4], "facing": 15, "look": "cam"},
@@ -291,7 +291,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 22 The big tree kept the coolest shade.
-    sb.add_shot("22", set_name=S, subject="kid", shot="wide", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
+    sb.add_shot("22", set_name=S, subject="kid", shot="three_quarter", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=spot 2: big tree shade | Size=wide | Continuity=kid+pip under the lane tree",
         figs={
             "kid": {"at": [-5.4, 0.0, 2.2], "facing": 170, "look": [-5.0, 2.0, 0.0]},
@@ -370,7 +370,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 29 I took one step into the sun.
-    sb.add_shot("29", set_name=S, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("29", set_name=S, subject="kid", shot="three_quarter", azimuth=-14, azimuth_to=-8,
         card="Purpose=first brave step into noon sun | Size=medium tracking | Continuity=kid steps east from shade strip",
         figs={"kid": {"walk": {"via": [[-1.5, 0.0, 3.2], [0.5, 0.0, 4.4]], "frames": [0, 24]}, "facing": -80, "look": "cam"}},
         acts={"kid": [{"kind": "expr", "f": "@step", "expr": "worried"}]},
@@ -600,7 +600,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 48 "The bucket. The shady side. The bell. The snort." LIST PAYOFF
-    sb.add_shot("48", set_name=S, subject="pip", shot="medium", azimuth=-12, azimuth_to=-6,
+    sb.add_shot("48", set_name=S, subject="pip", shot="three_quarter", azimuth=-12, azimuth_to=-6,
         card="Purpose=plant list re-read | Size=medium push | Continuity=pip with bucket+bell in frame, snort bounce lands last word",
         figs={"pip": {"at": [-5.8, 0.0, 3.7], "facing": 0, "look": "cam"}},
         acts={"pip": [{"kind": "present", "f": "@bucket", "len": 40}, {"kind": "bounce", "f": "@snort", "n": 1, "every": 1, "hop": 0.18}]},
@@ -643,7 +643,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 53 But now my best friend dashes too.
-    sb.add_shot("53", set_name=S, subject="pip", shot="medium", azimuth=-18, azimuth_to=-10,
+    sb.add_shot("53", set_name=S, subject="pip", shot="three_quarter", azimuth=-18, azimuth_to=-10,
         card="Purpose=Pip dashes beside him | Size=medium tracking | Continuity=pip north strip run matching kid",
         figs={
             "pip": {"walk": {"via": [[-6.0, 0.0, 2.3], [-2.0, 0.0, 2.3]], "frames": [0, 34]}, "facing": -90, "look": "kid", "gait": "run"},
@@ -651,7 +651,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"pip": [{"kind": "bounce", "f": "@friend", "n": 2, "every": 14, "hop": 0.2}]},
         props=[BUCKET],
-        cam_overrides={"shots": [{"shot": "medium", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": "medium", "azimuth": -78, "azimuthTo": -70, "fov": 52, "fovTo": 48}]},
+        cam_overrides={"shots": [{"shot": "three_quarter", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": "medium", "azimuth": -78, "azimuthTo": -70, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 54 At dusk, I gave Pip my best hat. (CUT to town-dusk)

@@ -157,7 +157,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 11 Rue picked gray wool off the fences. (PLANT 2)
-    sb.add_shot("11", set_name=T, subject="rue", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("11", set_name=T, subject="rue", shot="three_quarter", azimuth=-14, azimuth_to=-8,
         card="Purpose=plant: gray wool collected | Size=medium | Continuity=rue at fence holding wool ball",
         figs={
             "rue": {"at": [-2.0, 0.0, 3.2], "facing": -60, "look": "cam"},
@@ -238,7 +238,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 17 Then the school bridge broke.
-    sb.add_shot("17", set_name=T, subject="kid", shot="wide", azimuth=-16, azimuth_to=-8, fov=60, fov_to=56,
+    sb.add_shot("17", set_name=T, subject="kid", shot="three_quarter", azimuth=-16, azimuth_to=-8, fov=60, fov_to=56,
         card="Purpose=broken bridge over the gorge | Size=wide | Continuity=kid+rue at west rim staring at gap, stubs both sides",
         figs={
             "kid": {"at": [12.8, 0.0, 4.5], "facing": -90, "look": "cam"},
@@ -249,7 +249,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": [{"kind": "expr", "f": "@broke", "expr": "worried"}],
         },
         props=[STRING],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [16.5, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "three_quarter", "move": "hold", "subject": {"at": [16.5, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 18 Our school sat across the gorge.
@@ -308,7 +308,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 23 We tied the string to both cliffs.
-    sb.add_shot("23", set_name=T, subject="kid", shot="wide", azimuth=-14, azimuth_to=-6, fov=60, fov_to=56,
+    sb.add_shot("23", set_name=T, subject="kid", shot="three_quarter", azimuth=-14, azimuth_to=-6, fov=60, fov_to=56,
         card="Purpose=string shot across to both cliffs | Size=wide | Continuity=string arc west rim to teacher east, kid+rue west",
         figs={
             "kid": {"at": [13.8, 0.0, 4.5], "facing": -85, "look": "cam"},
@@ -321,7 +321,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "stringball", "item": "string", "heldBy": "kid", "scale": 2.2}],
         raw={"items": [{"item": "string", "from": [14.2, 1.2, 4.5], "land": [19.5, 1.0, 4.5], "f": "@cliffs", "dur": 12}]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [16.5, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "three_quarter", "move": "hold", "subject": {"at": [16.5, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 24 The string sagged in the middle.
@@ -339,7 +339,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 25 Too stretchy for walking shoes.
-    sb.add_shot("25", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("25", set_name=T, subject="kid", shot="three_quarter", azimuth=-14, azimuth_to=-8,
         card="Purpose=kid tests the saggy string with one foot | Size=medium | Continuity=kid toe-testing rope at rim",
         figs={"kid": {"at": [14.2, 0.0, 4.5], "facing": -90, "look": "cam"}},
         acts={"kid": [{"kind": "bounce", "f": "@loose", "n": 2, "every": 12, "hop": 0.12}, {"kind": "expr", "f": "@loose", "expr": "worried"}]},
@@ -368,7 +368,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 28 Gray wool pads went under our shoes.
-    sb.add_shot("28", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("28", set_name=T, subject="kid", shot="three_quarter", azimuth=-14, azimuth_to=-8,
         card="Purpose=plant 2 pays off: wool pads on feet | Size=medium | Continuity=kid presenting wool pad, rue holding ball",
         figs={
             "kid": {"at": [14.2, 0.0, 4.5], "facing": -40, "look": "cam"},
@@ -415,7 +415,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 32 Rue carried her last jar behind me.
-    sb.add_shot("32", set_name=T, subject="rue", shot="wide", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
+    sb.add_shot("32", set_name=T, subject="rue", shot="three_quarter", azimuth=-16, azimuth_to=-8, fov=58, fov_to=54,
         card="Purpose=Rue crosses carrying the last jar | Size=wide tracking | Continuity=rue east across gorge, jar held high",
         figs={
             "rue": {"walk": {"via": [[14.2, 0.0, 4.7], [19.5, 0.0, 4.6]], "frames": [0, 52]}, "facing": -90, "look": "cam"},
@@ -423,7 +423,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"rue": [{"kind": "expr", "f": "@jar", "expr": "happy"}]},
         props=[{"id": "lastjar", "item": "glass_bottle", "heldBy": "rue", "scale": 1.8}],
-        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "rue", "start": 0, "end": "end", "size": "wide", "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "three_quarter", "move": "track", "subject": "rue", "start": 0, "end": "end", "size": "wide", "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 33 Then the little kids crossed behind us.
@@ -477,7 +477,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 37 "The string. The wool. The bottles. The sneezes." LIST PAYOFF
-    sb.add_shot("37", set_name=T, subject="rue", shot="medium", azimuth=-12, azimuth_to=-6,
+    sb.add_shot("37", set_name=T, subject="rue", shot="three_quarter", azimuth=-12, azimuth_to=-6,
         card="Purpose=plant list re-read | Size=medium push | Continuity=rue with string+wool+bottle in frame, sneeze lands last",
         figs={"rue": {"at": [-9.0, 0.0, 3.4], "facing": 0, "look": "cam"}},
         acts={"rue": [{"kind": "present", "f": "@string", "len": 44}, {"kind": "bounce", "f": "@sneezes", "n": 1, "every": 1, "hop": 0.16}]},
@@ -496,7 +496,7 @@ def build_autokey(proj_dir: Path) -> None:
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 39 Rue shrugged. "Somebody had to."
-    sb.add_shot("39", set_name=T, subject="rue", shot="medium", azimuth=-14, azimuth_to=-8,
+    sb.add_shot("39", set_name=T, subject="rue", shot="three_quarter", azimuth=-14, azimuth_to=-8,
         card="Purpose=Rue's shrug answer | Size=medium | Continuity=rue presenting palms-up to mum",
         figs={
             "rue": {"at": [-9.0, 0.0, 3.6], "facing": -10, "look": "cam"},
