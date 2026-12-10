@@ -133,10 +133,10 @@ def build_autokey(proj_dir: Path) -> None:
     # 08 One hat blew off the roof.
     sb.add_shot("08", set_name=S, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=second hat blows off the stall roof | Size=medium | Continuity=kid reaching up as hat falls",
-        figs={"kid": {"at": [-11.8, 0.0, 3.4], "facing": 165, "look": [-12.0, 2.6, 0.5]}},
-        acts={"kid": [{"kind": "reach", "f": "@blew", "target": [-12.0, 2.6, 0.5], "len": 28}, {"kind": "expr", "f": "@blew", "expr": "shock"}]},
-        props=[{"id": "hat2", "block": "oak_leaves", "at": [-12.0, 3.1, 0.5], "facing": 0, "scale": 1.1}],
-        raw={"items": [{"item": "oak_leaves", "from": [-12.0, 3.1, 0.5], "land": [-11.9, 0.1, 2.6], "f": "@blew", "dur": 10}]},
+        figs={"kid": {"at": [-11.8, 0.0, 3.4], "facing": 165, "look": [-12.0, 3.8, 0.5]}},
+        acts={"kid": [{"kind": "reach", "f": "@blew", "target": [-12.0, 3.8, 0.5], "len": 28}, {"kind": "expr", "f": "@blew", "expr": "shock"}]},
+        props=[{"id": "hat2", "block": "oak_leaves", "at": [-12.0, 4.1, 0.5], "facing": 0, "scale": 1.1}],
+        raw={"items": [{"item": "oak_leaves", "from": [-12.0, 4.1, 0.5], "land": [-11.9, 0.1, 2.6], "f": "@blew", "dur": 10}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 09 The last hat had a hole.
@@ -672,8 +672,8 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("55", set_name=D, subject="pip", shot="wide", azimuth=16, azimuth_to=8, fov=58, fov_to=54,
         card="Purpose=final image: pair walks home at dusk, hat+bell+bucket | Size=wide tracking | Continuity=both westward along lane into lantern light",
         figs={
-            "pip": {"walk": {"via": [[-3.0, 0.0, 4.2], [-8.0, 0.0, 4.3]], "frames": [0, 50]}, "facing": 90, "look": "cam"},
-            "kid": {"walk": {"via": [[-2.2, 0.0, 4.5], [-7.2, 0.0, 4.5]], "frames": [0, 50]}, "facing": 90, "look": "cam"},
+            "pip": {"walk": {"via": [[-4.8, 0.0, 4.0], [-9.0, 0.0, 4.2]], "frames": [0, 50]}, "facing": 90, "look": "cam"},
+            "kid": {"walk": {"via": [[-6.0, 0.0, 4.2], [-10.0, 0.0, 4.3]], "frames": [0, 50]}, "facing": 90, "look": "cam"},
         },
         acts={
             "pip": [{"kind": "expr", "f": "@evening", "expr": "happy"}],

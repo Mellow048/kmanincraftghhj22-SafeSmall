@@ -65,11 +65,11 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("03", set_name=T, subject="mum", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=nail junk at every doorway | Size=medium | Continuity=mum pointing at doorstep pile",
         figs={
-            "mum": {"at": [-13.0, 0.0, 3.4], "facing": 165, "look": [-13.2, 0.5, 2.6]},
+            "mum": {"at": [-13.0, 0.0, 3.4], "facing": 165, "look": [-12.6, 0.5, 2.8]},
             "kid": {"at": [-11.8, 0.0, 4.2], "facing": 70, "look": "mum"},
         },
-        acts={"mum": [{"kind": "point", "f": "@doorway", "target": [-13.2, 0.3, 2.6], "len": 26}]},
-        props=[{"id": "nails", "block": "oak_planks", "at": [-13.2, 0.0, 2.6], "facing": 10, "scale": 1.2}],
+        acts={"mum": [{"kind": "point", "f": "@doorway", "target": [-12.6, 0.3, 2.8], "len": 26}]},
+        props=[{"id": "nails", "block": "oak_planks", "at": [-12.6, 0.0, 2.8], "facing": 10, "scale": 1.2}],
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 04 Old socks hung on every fence.
@@ -102,11 +102,11 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("06", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=kid hiding the broken boat at mum's porch | Size=medium | Continuity=kid placing boat planks by home door",
         figs={
-            "kid": {"at": [-12.2, 0.0, 3.8], "facing": 135, "look": [-13.2, 0.4, 2.8]},
+            "kid": {"at": [-12.2, 0.0, 3.8], "facing": 135, "look": [-12.0, 0.4, 3.4]},
             "mum": {"at": [-13.6, 0.0, 3.2], "facing": -40, "look": "kid"},
         },
-        acts={"kid": [{"kind": "place", "f": "@porch", "target": [-13.2, 0.4, 2.8], "len": 26}]},
-        props=[BOAT(-13.2, 0.0, 2.8)],
+        acts={"kid": [{"kind": "place", "f": "@porch", "target": [-12.0, 0.4, 3.4], "len": 26}]},
+        props=[BOAT(-12.0, 0.0, 3.4)],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 07 Everyone cheered. "Good kid," Mum said.
@@ -120,7 +120,7 @@ def build_autokey(proj_dir: Path) -> None:
             "mum": [{"kind": "armsUp", "f": "@cheered", "len": 26}, {"kind": "expr", "f": "@kid", "expr": "happy"}],
             "kid": [{"kind": "bounce", "f": "@cheered", "n": 2, "every": 12, "hop": 0.2}, {"kind": "expr", "f": "@cheered", "expr": "happy"}],
         },
-        props=[BOAT(-13.2, 0.0, 2.8)],
+        props=[BOAT(-12.0, 0.0, 3.4)],
         compose={"see": [{"id": "mum", "f": [4, "end"]}, {"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 08 Then Rue moved in that week.
@@ -189,7 +189,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": [{"kind": "bounce", "f": "@sneezed", "n": 2, "every": 10, "hop": 0.16}, {"kind": "headShake", "f": "@sneezed", "len": 18}],
             "kid": [{"kind": "expr", "f": "@flower", "expr": "happy"}],
         },
-        props=[{"id": "flowers", "block": "poppy", "at": [-8.4, 0.0, 2.4], "facing": 0, "scale": 1.4},
+        props=[{"id": "flowers", "block": "poppy", "at": [-9.0, 0.0, 2.6], "facing": 0, "scale": 1.4},
                BOTTLE],
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
@@ -218,7 +218,7 @@ def build_autokey(proj_dir: Path) -> None:
         props=[{"id": "pile1", "item": "string", "at": [-9.8, 0.0, 2.2], "facing": 0},
                {"id": "pile2", "item": "gray_wool", "at": [-9.3, 0.0, 2.2], "facing": 0},
                {"id": "pile3", "item": "glass_bottle", "at": [-8.8, 0.0, 2.2], "facing": 0},
-               {"id": "pile4", "block": "barrel", "at": [-8.2, 0.0, 2.2], "facing": 0}],
+               {"id": "pile4", "block": "barrel", "at": [-8.8, 0.0, 2.2], "facing": 0}],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 16 Rue's porch grew taller every day.
@@ -232,9 +232,9 @@ def build_autokey(proj_dir: Path) -> None:
         props=[{"id": "pile1", "item": "string", "at": [-9.8, 0.0, 2.2], "facing": 0},
                {"id": "pile2", "item": "gray_wool", "at": [-9.3, 0.0, 2.2], "facing": 0},
                {"id": "pile3", "item": "glass_bottle", "at": [-8.8, 0.0, 2.2], "facing": 0},
-               {"id": "pile4", "block": "barrel", "at": [-8.2, 0.0, 2.2], "facing": 0},
-               {"id": "pile5", "block": "oak_planks", "at": [-8.6, 1.0, 2.2], "facing": 0, "scale": 1.3},
-               {"id": "pile6", "block": "hay_block", "at": [-9.3, 1.0, 2.2], "facing": 0}],
+               {"id": "pile4", "block": "barrel", "at": [-8.8, 0.0, 2.2], "facing": 0},
+               {"id": "pile5", "block": "oak_planks", "at": [-8.6, 1.0, 1.6], "facing": 0, "scale": 1.3},
+               {"id": "pile6", "block": "hay_block", "at": [-9.3, 1.0, 1.6], "facing": 0}],
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 17 Then the school bridge broke.
@@ -514,7 +514,7 @@ def build_autokey(proj_dir: Path) -> None:
             "mum": {"at": [-12.6, 0.0, 3.6], "facing": -50, "look": "kid"},
         },
         acts={"kid": [{"kind": "present", "f": "@boat", "len": 28}]},
-        props=[BOAT(-12.2, 0.0, 3.0)],
+        props=[BOAT(-11.8, 0.0, 3.2)],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 41 "Good thing junk kids keep everything."
@@ -550,23 +550,23 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"at": [-10.6, 0.0, 4.0], "facing": -70, "look": "rue"},
         },
         acts={"rue": [{"kind": "present", "f": "@shelf", "len": 28}]},
-        props=[{"id": "shelfjar1", "item": "glass_bottle", "at": [-10.2, 1.0, 2.2], "facing": 0},
-               {"id": "shelfjar2", "item": "glass_bottle", "at": [-9.6, 1.0, 2.2], "facing": 0},
-               {"id": "shelfstring", "item": "string", "at": [-9.0, 1.0, 2.2], "facing": 0},
-               {"id": "shelfwool", "item": "gray_wool", "at": [-8.4, 1.0, 2.2], "facing": 0}],
+        props=[{"id": "shelfjar1", "item": "glass_bottle", "at": [-10.2, 1.0, 1.6], "facing": 0},
+               {"id": "shelfjar2", "item": "glass_bottle", "at": [-9.6, 1.0, 1.6], "facing": 0},
+               {"id": "shelfstring", "item": "string", "at": [-9.0, 1.0, 1.6], "facing": 0},
+               {"id": "shelfwool", "item": "gray_wool", "at": [-8.4, 1.0, 1.6], "facing": 0}],
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 44 Every saved thing gets a label.
     sb.add_shot("44", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=kid labelling the shelf jars | Size=medium | Continuity=kid pointing along labelled row",
         figs={
-            "kid": {"at": [-9.6, 0.0, 3.8], "facing": 175, "look": [-9.4, 1.1, 2.2]},
+            "kid": {"at": [-9.6, 0.0, 3.8], "facing": 175, "look": [-9.4, 1.1, 1.6]},
             "rue": {"at": [-8.6, 0.0, 3.6], "facing": 70, "look": "kid"},
         },
-        acts={"kid": [{"kind": "point", "f": "@label", "target": [-9.4, 1.1, 2.2], "len": 28}]},
-        props=[{"id": "shelfjar1", "item": "glass_bottle", "at": [-10.2, 1.0, 2.2], "facing": 0},
-               {"id": "shelfjar2", "item": "glass_bottle", "at": [-9.6, 1.0, 2.2], "facing": 0},
-               {"id": "shelfstring", "item": "string", "at": [-9.0, 1.0, 2.2], "facing": 0}],
+        acts={"kid": [{"kind": "point", "f": "@label", "target": [-9.4, 1.1, 1.6], "len": 28}]},
+        props=[{"id": "shelfjar1", "item": "glass_bottle", "at": [-10.2, 1.0, 1.6], "facing": 0},
+               {"id": "shelfjar2", "item": "glass_bottle", "at": [-9.6, 1.0, 1.6], "facing": 0},
+               {"id": "shelfstring", "item": "string", "at": [-9.0, 1.0, 1.6], "facing": 0}],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 45 Even my boat. Especially my boat.
