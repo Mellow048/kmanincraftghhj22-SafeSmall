@@ -780,7 +780,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@square", "expr": "shock"}], "cat": [{"kind": "sit", "f": 32}]},
         raw={},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [6.3, 0.7, 4.0], "facing": 0, "h": 2.0, "min_d": 12.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 62, "fovTo": 58, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [10.4, 0.7, 4.1], "facing": 0, "h": 2.0, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 62, "fovTo": 58, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 47 One creeper spotted her.
