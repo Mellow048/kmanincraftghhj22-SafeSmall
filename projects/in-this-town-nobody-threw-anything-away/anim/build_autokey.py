@@ -104,11 +104,11 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("06", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=kid hiding the broken boat at mum's porch | Size=medium | Continuity=kid placing boat planks by home door",
         figs={
-            "kid": {"at": [-12.2, 0.0, 3.8], "facing": 135, "look": [-12.0, 0.4, 3.4]},
+            "kid": {"at": [-12.2, 0.0, 3.8], "facing": 135, "look": [-13.0, 0.5, 2.0]},
             "mum": {"at": [-13.6, 0.0, 3.2], "facing": -40, "look": "kid"},
         },
-        acts={"kid": [{"kind": "place", "f": "@porch", "target": [-12.0, 0.4, 3.4], "len": 26}]},
-        props=[BOAT(-12.0, 0.0, 3.4)],
+        acts={"kid": [{"kind": "place", "f": "@porch", "target": [-13.0, 0.5, 2.0], "len": 26}]},
+        props=[],
         cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.6, 0.7, 3.6], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -123,7 +123,7 @@ def build_autokey(proj_dir: Path) -> None:
             "mum": [{"kind": "armsUp", "f": "@cheered", "len": 26}, {"kind": "expr", "f": "@kid", "expr": "happy"}],
             "kid": [{"kind": "bounce", "f": "@cheered", "n": 2, "every": 12, "hop": 0.2}, {"kind": "expr", "f": "@cheered", "expr": "happy"}],
         },
-        props=[BOAT(-12.0, 0.0, 3.4)],
+        props=[],
         compose={"see": [{"id": "mum", "f": [4, "end"]}, {"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 08 Then Rue moved in that week.
@@ -206,6 +206,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": {"at": [-9.0, 0.0, 3.9], "facing": -60, "look": "kid"},
         },
         acts={"kid": [{"kind": "point", "f": "@everything", "target": [-9.0, 0.8, 3.2], "len": 26}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-7.5, 0.7, 3.8], "facing": 0, "h": 1.9, "min_d": 10.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         props=[STRING, {"id": "pile1", "item": "string", "at": [-9.8, 0.0, 3.2], "facing": 0},
                {"id": "pile2", "item": "gray_wool", "at": [-9.3, 0.0, 3.2], "facing": 0},
                {"id": "pile3", "item": "glass_bottle", "at": [-8.8, 0.0, 3.2], "facing": 0}],
@@ -372,8 +373,10 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": {"at": [14.2, 0.0, 4.8], "facing": -85, "look": "cam"},
             "kid": {"at": [13.6, 0.0, 4.4], "facing": -85, "look": "rue"},
         },
-        acts={"rue": [{"kind": "reach", "f": "@glue", "target": [19.0, 1.0, 4.5], "len": 30}]},
-        props=[BOTTLE],
+        acts={"rue": [{"kind": "reach", "f": "@wool", "target": [19.0, 1.0, 4.5], "len": 30}]},
+        props=[WOOL, {"id": "ropewool1", "item": "gray_wool", "at": [15.5, 1.0, 4.5], "facing": 0, "scale": 1.6},
+               {"id": "ropewool2", "item": "gray_wool", "at": [16.5, 1.0, 4.3], "facing": 0, "scale": 1.6},
+               {"id": "ropewool3", "item": "gray_wool", "at": [17.5, 1.0, 4.5], "facing": 0, "scale": 1.6}],
         cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [14.0, 0.7, 4.6], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
@@ -526,7 +529,7 @@ def build_autokey(proj_dir: Path) -> None:
             "mum": {"at": [-12.6, 0.0, 3.6], "facing": -50, "look": "kid"},
         },
         acts={"kid": [{"kind": "present", "f": "@boat", "len": 28}]},
-        props=[BOAT(-11.8, 0.0, 3.2)],
+        props=[],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 41 "Good thing junk kids keep everything."
@@ -537,7 +540,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": {"at": [-8.9, 0.0, 3.7], "facing": 70, "look": "kid"},
         },
         acts={"kid": [{"kind": "present", "f": "@everything", "len": 28}, {"kind": "expr", "f": "@everything", "expr": "happy"}]},
-        props=[BOAT(-9.6, 0.0, 3.0), STRING],
+        props=[STRING],
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 42 Mum hugged us both tight.
@@ -586,9 +589,9 @@ def build_autokey(proj_dir: Path) -> None:
     # 45 Even my boat. Especially my boat.
     sb.add_shot("45", set_name=T, subject="kid", shot="face_closeup",
         card="Purpose=tender boat rhyme | Size=face close-up | Continuity=kid solo with boat at his feet, smiling",
-        figs={"kid": {"at": [-9.6, 0.0, 3.8], "facing": 0, "look": "cam"}},
+        figs={"kid": {"at": [-12.4, 0.0, 3.6], "facing": 0, "look": "cam"}},
         acts={"kid": [{"kind": "expr", "f": "@boat", "expr": "happy_tears"}, {"kind": "nod", "f": "@Especially", "len": 16}]},
-        props=[BOAT(-9.6, 0.0, 4.4)],
+        props=[],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 46 Tomorrow we fix the bakery roof.

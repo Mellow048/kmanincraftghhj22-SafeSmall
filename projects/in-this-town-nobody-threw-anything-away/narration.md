@@ -32,7 +32,7 @@
 [24] The string sagged in the middle.
 [25] Too loose for walking shoes.
 [26] Rue opened an unlabeled bottle.
-[27] Sticky glue coated the whole string.
+[27] Rue tied gray wool along the string.
 [28] Gray wool pads went under our shoes.
 [29] Teacher bounced on the rope bridge.
 [30] The bridge held!

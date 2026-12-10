@@ -21,7 +21,7 @@
     {"cue": "09", "word": "hole.", "sfx": "bonk", "trim": -3},
     {"cue": "13", "word": "Pip", "sfx": "chime", "trim": -4},
     {"cue": "15", "word": "bucket", "sfx": "plink", "trim": -3},
-    {"cue": "17", "word": "bell.", "sfx": "sparkle", "trim": -3},
+    {"cue": "17", "word": "charm.", "sfx": "sparkle", "trim": -3},
     {"cue": "18", "word": "snorted", "sfx": "pop", "trim": -3},
     {"cue": "26", "word": "lunch", "sfx": "ding", "trim": -3},
     {"cue": "28", "word": "bell", "sfx": "bell", "trim": -6},
