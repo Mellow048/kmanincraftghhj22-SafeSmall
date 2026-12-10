@@ -1092,7 +1092,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"elder": [{"kind": "present", "f": "@gathered", "len": 26}], "mum": [{"kind": "headDrop", "f": 12, "len": 24}]},
         raw={"fxProps": CAT(10.5, 4.2, 0)},
-        cam_overrides={"shots": [{"shot": "high_angle", "move": "hold", "subject": {"at": [6.8, 0.7, 4.05], "facing": 0, "h": 2.0, "min_d": 13.0}, "start": 0, "end": "end", "size": "wide", "elevation": 13, "elevationTo": 10, "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 60, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "high_angle", "move": "hold", "subject": {"at": [6.2, 0.7, 4.05], "facing": 0, "h": 2.0, "min_d": 16.0}, "start": 0, "end": "end", "size": "wide", "elevation": 13, "elevationTo": 10, "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 60, "headroom": 0.34}]},
         compose={"see": [{"id": "elder", "f": [6, "end"]}], "open": False})
 
     # 72 He told us about the First Fall.
