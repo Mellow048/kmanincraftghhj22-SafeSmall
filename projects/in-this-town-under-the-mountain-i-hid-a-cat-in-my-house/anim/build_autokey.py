@@ -220,7 +220,7 @@ def build_autokey(proj_dir: Path) -> None:
             "adult2": {"at": [1.2, 0.0, 3.0], "facing": 100, "look": "kid"},
         },
         acts={
-            "kid": [{"kind": "wave", "f": 12, "side": "r", "len": 24}, {"kind": "expr", "f": 4, "expr": "happy"}],
+            "kid": [{"kind": "wave", "f": 12, "side": "r", "len": 24}, {"kind": "bounce", "f": 4, "n": 1, "every": 1, "hop": 0.12}, {"kind": "expr", "f": 4, "expr": "happy"}],
             "mum": [{"kind": "wave", "f": 20, "side": "r", "len": 26}],
             "elder": [{"kind": "nod", "f": 26, "len": 20}],
         },
@@ -240,7 +240,7 @@ def build_autokey(proj_dir: Path) -> None:
             "elder": {"at": [-2.0, 0.0, 3.2], "facing": -80, "look": "kid"},
             "adult2": {"walk": {"via": [[1.2, 0.0, 3.0], [6.5, 0.0, 2.9]], "frames": [6, 41]}, "facing": -90, "look": "kid"},
         },
-        acts={"kid": [{"kind": "bounce", "f": 14, "n": 2, "every": 13, "hop": 0.15}]},
+        acts={"kid": [{"kind": "bounce", "f": 14, "n": 2, "every": 13, "hop": 0.15}], "adult1": [{"kind": "wave", "f": 20, "side": "l", "len": 22}]},
         props=[{"id": "powder", "block": "barrel", "heldBy": "kid"}],
         cam_overrides={"subject": {"at": [-0.5, 1.2, 2.4], "facing": 0, "h": 3.4, "min_d": 15.0}, "elevation": 10, "elevationTo": 8, "fov": 62, "fovTo": 58},
         compose={"see": [{"id": "kid", "f": [6, "end"]}, {"id": "mum", "f": [6, "end"]}], "open": False})
@@ -254,7 +254,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={
             "kid": [{"kind": "reach", "f": 44, "target": [8.6, 0.8, 2.9], "len": 22}, {"kind": "expr", "f": 30, "expr": "worried"}],
-            "adult2": [{"kind": "reach", "f": 50, "target": [7.5, 0.8, 4.3], "len": 20}],
+            "adult2": [{"kind": "reach", "f": 50, "target": [7.5, 0.8, 4.3], "len": 20}, {"kind": "nod", "f": 18, "len": 18}],
         },
         props=[{"id": "powder", "block": "barrel", "heldBy": "kid"},
                {"id": "pkg1", "block": "barrel", "at": [7.6, 0.0, 2.2], "facing": 0},
@@ -266,7 +266,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("04", set_name=C, subject="kid", shot="medium",
         card="Purpose=meow heard from the gate, freeze and look up east | Size=medium profile | Continuity=kid stops east-street, package in mouth, arch ahead",
         figs={"kid": {"at": [7.5, 0.0, 4.35], "facing": -90, "look": [20.0, 2.6, -3.0]}},
-        acts={"kid": [{"kind": "expr", "f": "@meow", "expr": "shock"}, {"kind": "headShake", "f": "@outside", "len": 20}]},
+        acts={"kid": [{"kind": "expr", "f": "@meow", "expr": "shock"}, {"kind": "armsUp", "f": "@meow", "len": 20}, {"kind": "headShake", "f": "@outside", "len": 20}]},
         props=[{"id": "powder", "block": "barrel", "heldBy": "kid"}],
         cam_overrides={"subject": "kid", "azimuth": -78, "azimuthTo": -70, "fov": 46, "fovTo": 42},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
@@ -621,7 +621,7 @@ def build_autokey(proj_dir: Path) -> None:
         props=[{"id": "plate", "item": "bowl", "scale": 2.0, "at": [3.3, 0.0, 3.0], "facing": 0},
                {"id": "fish1", "item": "cod", "at": [2.7, 0.0, 2.0], "facing": 0},
                {"id": "fish2", "item": "cod", "at": [3.2, 0.0, 2.1], "facing": 0}],
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [4.2, 0.7, 2.4], "facing": 0, "h": 1.9, "min_d": 8.0}, "azimuth": -4, "azimuthTo": 2, "fov": 54, "fovTo": 50}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": "mum", "start": 0, "end": "end", "size": 0.6, "azimuth": -38, "azimuthTo": -30, "fov": 48, "fovTo": 44}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 32 Another fish gone (next morning).
@@ -645,7 +645,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("34", set_name=C, subject="two:mum,kid", shot="two_shot",
         card="Purpose=mum suspicious, confronts kid | Size=held wide two-shot | Continuity=mum east pointing west at kid",
         figs={
-            "mum": {"at": [3.4, 0.0, 2.4], "facing": 54, "look": "kid"},
+            "mum": {"walk": {"via": [[3.4, 0.0, 2.4], [2.9, 0.0, 2.6]], "frames": [8, 30]}, "facing": 54, "look": "kid"},
             "kid": {"at": [2.0, 0.0, 3.4], "facing": 80, "look": "mum"},
         },
         acts={
@@ -686,7 +686,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("38", set_name=C, subject="kid", shot="medium", azimuth=-14, azimuth_to=-10,
         card="Purpose=noise wakes the kid | Size=medium | Continuity=kid bolts upright at his doorway",
         figs={"kid": {"at": [-12.5, 0.0, 3.0], "facing": -60, "look": "cam"}},
-        acts={"kid": [{"kind": "expr", "f": "@noise", "expr": "shock"}, {"kind": "armsUp", "f": "@woke", "len": 24}]},
+        acts={"kid": [{"kind": "expr", "f": "@noise", "expr": "shock"}, {"kind": "armsUp", "f": "@woke", "len": 24}, {"kind": "bounce", "f": "@woke", "n": 1, "every": 1, "hop": 0.1}]},
         raw={"tags": ["ignore:kid@0-2"]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -773,7 +773,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("46", set_name=C, subject="kid", shot="wide",
         card="Purpose=into the square, cat centre stage | Size=held wide | Continuity=cat skids to a stop centre, kid entering west",
         figs={
-            "kid": {"walk": {"via": [[2.0, 0.0, 4.0], [3.8, 0.0, 4.2]], "frames": [0, 42]}, "facing": -90, "look": "cam", "gait": "run"},
+            "kid": {"walk": {"via": [[12.0, 0.0, 4.3], [10.6, 0.0, 4.2]], "frames": [0, 42]}, "facing": 90, "look": "cat"},
             "mum": {"at": [5.0, 0.0, 2.6], "facing": -100, "look": "cam"},
             "adult1": {"at": [6.8, 0.0, 3.4], "facing": -90, "look": "cat"},
             "cat": {"walk": {"via": [[13.4, 0.0, 4.2], [10.0, 0.0, 4.2]], "frames": [0, 30]}, "facing": 90, "look": "cam", "gait": "run"},
@@ -788,7 +788,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=first creeper spots the cat | Size=medium | Continuity=adult1 west pointing east at cat",
         figs={
             "adult1": {"at": [6.8, 0.0, 3.4], "facing": -90, "look": "cat"},
-            "kid": {"walk": {"via": [[3.8, 0.0, 4.2], [2.4, 0.0, 3.0]], "frames": [0, 30]}, "facing": 125, "look": "adult1"},
+            "kid": {"walk": {"via": [[10.6, 0.0, 4.2], [7.0, 0.0, 3.9]], "frames": [0, 30]}, "facing": 90, "look": "adult1"},
         },
         acts={"adult1": [{"kind": "point", "f": "@spotted", "target": [10.0, 0.5, 4.2], "len": 28}, {"kind": "expr", "f": "@spotted", "expr": "shock"}]},
         raw={"fxProps": CAT(10, 4.2, 90)},
@@ -800,7 +800,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=second creeper spots her | Size=medium | Continuity=adult2 east pointing west at cat",
         figs={
             "adult2": {"at": [12.0, 0.0, 3.0], "facing": 95, "look": "cam"},
-            "kid": {"at": [3.8, 0.0, 4.2], "facing": -70, "look": "adult2"},
+            "kid": {"walk": {"via": [[7.0, 0.0, 3.9], [3.8, 0.0, 4.2]], "frames": [0, 36]}, "facing": 90, "look": "cam"},
         },
         acts={"adult2": [{"kind": "point", "f": "@another", "target": [10.0, 0.5, 4.2], "len": 26}, {"kind": "expr", "f": "@another", "expr": "shock"}]},
         raw={"fxProps": CAT(10, 4.2, -90), "tags": ["ignore:adult2@0-2"]},
@@ -850,7 +850,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("51", set_name=C, subject="adult3", shot="medium", azimuth=-14, azimuth_to=-10,
         card="Purpose=biggest creeper hiding behind barrels | Size=medium | Continuity=adult3 peeking west at cat",
         figs={
-            "adult3": {"at": [13.8, 0.0, 2.45], "facing": 95, "look": [10.0, 0.5, 4.2]},
+            "adult3": {"walk": {"via": [[13.8, 0.0, 2.45], [13.4, 0.0, 2.3]], "frames": [0, 24]}, "facing": 95, "look": [10.0, 0.5, 4.2]},
             "kid": {"at": [3.8, 0.0, 4.2], "facing": -80, "look": "adult3"},
         },
         acts={
@@ -959,9 +959,10 @@ def build_autokey(proj_dir: Path) -> None:
         acts={
             "adult1": [{"kind": "headDrop", "f": 10, "len": 24}],
             "mum": [{"kind": "expr", "f": 8, "expr": "worried"}],
+            "adult2": [{"kind": "headDrop", "f": 14, "len": 24}],
         },
         raw={"fxProps": CAT(10, 4.2, 0)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.2, 0.7, 3.5], "facing": 0, "h": 2.0, "min_d": 17.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "high_angle", "move": "hold", "subject": {"at": [7.2, 0.7, 3.5], "facing": 0, "h": 2.0, "min_d": 17.0}, "start": 0, "end": "end", "size": "wide", "elevation": 24, "elevationTo": 20, "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 60 Scared too, but I knew she wouldn't hurt anyone.
@@ -1044,7 +1045,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": 10, "expr": "happy"}]},
         raw={"fxProps": CAT(11.5, 4.6, 0)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.5, 0.7, 3.5], "facing": 0, "h": 2.0, "min_d": 16.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.0, 0.7, 3.4], "facing": 0, "h": 2.0, "min_d": 13.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 68 Some even stepped out of their houses.
@@ -1061,13 +1062,13 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": [{"kind": "expr", "f": "@stepped", "expr": "happy"}],
         },
         raw={"fxProps": CAT(11.5, 4.6, 0)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.5, 0.7, 3.5], "facing": 0, "h": 2.0, "min_d": 16.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.0, 0.7, 3.4], "facing": 0, "h": 2.0, "min_d": 13.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 64, "fovTo": 62, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 69 Elder wasn't convinced.
     sb.add_shot("69", set_name=C, subject="elder", shot="medium", azimuth=-14, azimuth_to=-10,
         card="Purpose=elder unconvinced | Size=medium | Continuity=elder at bell front, arms crossed energy",
-        figs={"elder": {"at": [0.0, 0.0, 3.4], "facing": -80, "look": [10.5, 0.5, 4.2]}},
+        figs={"elder": {"walk": {"via": [[0.0, 0.0, 3.4], [0.8, 0.0, 3.6]], "frames": [10, 40]}, "facing": -80, "look": [10.5, 0.5, 4.2]}},
         acts={"elder": [{"kind": "headShake", "f": "@convinced", "len": 28}, {"kind": "expr", "f": "@convinced", "expr": "worried"}]},
         cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [1.6, 0.7, 3.6], "facing": 0, "h": 2.2, "min_d": 9.0}, "azimuth": -6, "azimuthTo": 2, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "elder", "f": [4, "end"]}], "open": False})
@@ -1085,13 +1086,13 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=gathered at a distance from the cat | Size=held wide | Continuity=arc of creepers west, cat east",
         figs={
             "elder": {"at": [2.0, 0.0, 3.6], "facing": -40, "look": "cam"},
-            "adult1": {"at": [-3.0, 0.0, 3.6], "facing": -70, "look": "cam"},
-            "mum": {"at": [5.0, 0.0, 3.2], "facing": -90, "look": "cam"},
+            "adult1": {"walk": {"via": [[-3.0, 0.0, 3.6], [-2.2, 0.0, 3.8]], "frames": [10, 44]}, "facing": -70, "look": "cam"},
+            "mum": {"walk": {"via": [[5.0, 0.0, 3.2], [5.6, 0.0, 3.4]], "frames": [6, 40]}, "facing": -90, "look": "cam"},
             "kid": {"at": [9.0, 0.0, 4.3], "facing": -80, "look": "elder"},
         },
-        acts={"elder": [{"kind": "present", "f": "@gathered", "len": 26}]},
+        acts={"elder": [{"kind": "present", "f": "@gathered", "len": 26}], "mum": [{"kind": "headDrop", "f": 12, "len": 24}]},
         raw={"fxProps": CAT(10.5, 4.2, 0)},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [5.6, 0.7, 4.05], "facing": 0, "h": 2.0, "min_d": 14.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 60, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "high_angle", "move": "hold", "subject": {"at": [5.6, 0.7, 4.05], "facing": 0, "h": 2.0, "min_d": 14.5}, "start": 0, "end": "end", "size": "wide", "elevation": 20, "elevationTo": 16, "azimuth": -6, "azimuthTo": 0, "fov": 62, "fovTo": 60, "headroom": 0.34}]},
         compose={"see": [{"id": "elder", "f": [6, "end"]}], "open": False})
 
     # 72 He told us about the First Fall.
@@ -1186,6 +1187,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": [{"kind": "headDrop", "f": "@quiet", "len": 36}],
             "elder": [{"kind": "headDrop", "f": "@quiet", "len": 30}],
             "mum": [{"kind": "expr", "f": "@quiet", "expr": "sad"}],
+            "adult1": [{"kind": "headDrop", "f": "@quiet", "len": 28}],
         },
         raw={"fxProps": CAT(10.5, 4.2, 0)},
         cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [6.2, 0.7, 4.1], "facing": 0, "h": 2.0, "min_d": 13.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -8, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.34}]},
@@ -1250,7 +1252,7 @@ def build_autokey(proj_dir: Path) -> None:
             "cat": {"at": [8.4, 0.0, -2.6], "facing": 180, "look": [7.5, 7.8, -5.0]},
         },
         acts={
-            "playerkid": [{"kind": "expr", "f": 8, "expr": "neutral"}],
+            "playerkid": [{"kind": "expr", "f": 8, "expr": "neutral"}, {"kind": "headDrop", "f": 16, "len": 30}],
             "kid": [{"kind": "expr", "f": "@above", "expr": "shock"}],
             "cat": [{"kind": "sit", "f": 0}],
         },
@@ -1303,7 +1305,7 @@ def build_autokey(proj_dir: Path) -> None:
             "playerkid": {"at": [6.8, 0.0, 1.4], "facing": -115, "look": "cat"},
             "cat": {"at": [8.3, 0.0, 0.6], "facing": 0, "look": "playerkid"},
         },
-        acts={"playerkid": [{"kind": "expr", "f": 6, "expr": "neutral"}], "cat": [{"kind": "sit", "f": 0}]},
+        acts={"playerkid": [{"kind": "expr", "f": 6, "expr": "neutral"}, {"kind": "nod", "f": 18, "len": 14}], "cat": [{"kind": "sit", "f": 0}]},
         raw={},
         cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [7.6, 0.7, 1.2], "facing": 0, "h": 2.4, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 56, "fovTo": 52, "headroom": 0.3}]},
         compose={"see": [{"id": "playerkid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.05}], "open": False})
@@ -1392,7 +1394,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"at": [6.2, 0.0, 3.8], "facing": 168, "look": "playerkid"},
             "cat": {"at": [6.8, 0.85, 2.0], "facing": 0, "look": "kid"},
         },
-        acts={"playerkid": [{"kind": "expr", "f": "@struggle", "expr": "happy"}], "cat": [{"kind": "sit", "f": 0}]},
+        acts={"playerkid": [{"kind": "expr", "f": "@struggle", "expr": "happy"}], "kid": [{"kind": "bounce", "f": "@struggle", "n": 1, "every": 1, "hop": 0.08}], "cat": [{"kind": "sit", "f": 0}]},
         raw={"tags": ["airborne:cat@0-end"]},
         cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [6.6, 0.7, 2.4], "facing": 0, "h": 2.3, "min_d": 9.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 55, "fovTo": 51, "headroom": 0.3}]},
         compose={"see": [{"id": "playerkid", "f": [4, "end"]}, {"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, "end"], "min": 0.04}], "open": False})

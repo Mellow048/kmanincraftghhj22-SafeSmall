@@ -31,17 +31,11 @@
         "gain": -2
       },
       {
-        "from": "93",
+        "from": "83",
         "mood": "sad",
         "track": "assets/music/in_this_town_sad.m4a",
         "loop": false,
         "gain": 0
-      },
-      {
-        "from": "96",
-        "mood": "town",
-        "track": "assets/music/InThisTownMusic.aac",
-        "gain": 1
       }
     ]
   },
