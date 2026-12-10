@@ -105,7 +105,7 @@ def build_autokey(proj_dir: Path) -> None:
         card="Purpose=kid hiding the broken boat at mum's porch | Size=medium | Continuity=kid placing boat planks by home door",
         figs={
             "kid": {"at": [-12.2, 0.0, 3.8], "facing": 135, "look": [-13.0, 0.5, 2.0]},
-            "mum": {"at": [-13.6, 0.0, 3.2], "facing": -40, "look": "kid"},
+            "mum": {"at": [-12.8, 0.0, 3.9], "facing": -40, "look": "kid"},
         },
         acts={"kid": [{"kind": "place", "f": "@porch", "target": [-13.0, 0.5, 2.0], "len": 26}]},
         props=[],
