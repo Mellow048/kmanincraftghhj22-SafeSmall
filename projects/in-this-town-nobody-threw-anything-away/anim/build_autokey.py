@@ -375,7 +375,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": {"at": [13.6, 0.0, 4.9], "facing": 80, "look": "kid"},
         },
         acts={"kid": [{"kind": "present", "f": "@pads", "len": 26}]},
-        props=[WOOL, {"id": "woolpad", "item": "gray_wool", "at": [14.2, 0.0, 5.1], "facing": 0, "scale": 1.6}],
+        props=[WOOL, {"id": "woolpad", "item": "gray_wool", "at": [13.6, 0.0, 3.4], "facing": 0, "scale": 1.6}],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 29 Teacher bounced on the rope bridge.

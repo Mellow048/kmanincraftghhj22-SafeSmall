@@ -66,6 +66,7 @@ def build_autokey(proj_dir: Path) -> None:
             "vkid1": [{"kind": "armsUp", "f": "@sunshine", "len": 28}, {"kind": "expr", "f": "@sunshine", "expr": "happy"}],
             "vkid2": [{"kind": "bounce", "f": "@sunshine", "n": 3, "every": 12, "hop": 0.24}],
         },
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [2.0, 0.6, 4.5], "facing": 0, "h": 1.2, "min_d": 6.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -12, "azimuthTo": -4, "fov": 50, "fovTo": 46, "blend": 0.0}]},
         compose={"see": [{"id": "vkid1", "f": [4, "end"]}], "open": False})
 
     # 03 The baker baked bread in the sun.
@@ -237,6 +238,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@shady", "expr": "worried"}]},
         props=[BUCKET],
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 17 Pip wore a shiny gold bell. (PLANT 3)
@@ -342,7 +344,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"at": [-9.5, 0.0, 3.4], "facing": 90, "look": "mum"},
         },
         acts={"mum": [{"kind": "wave", "f": "@called", "side": "r", "len": 26}]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.2, 0.7, 3.5], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.2, 0.7, 3.5], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32, "blend": 0.0}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 26 Her shiny gold lunch sat in the sun.
@@ -408,7 +410,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"pip": [{"kind": "expr", "f": "@watched", "expr": "worried"}]},
         props=[BUCKET],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-7.0, 0.7, 3.2], "facing": 0, "h": 1.8, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-7.1, 0.7, 3.0], "facing": 0, "h": 1.8, "min_d": 14.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -10, "azimuthTo": 4, "fov": 58, "fovTo": 54, "headroom": 0.32, "blend": 0.0}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 32 Then Pip picked up the gold lunch.
@@ -467,7 +469,7 @@ def build_autokey(proj_dir: Path) -> None:
         figs={
             "kid": {"at": [-3.0, 0.0, 3.0], "facing": -80, "look": "pip"},
             "pip": {"at": [-9.5, 0.0, 3.4], "facing": 80, "look": "cam"},
-            "baker": {"at": [-11.5, 0.0, 2.2], "facing": -30, "look": "pip"},
+            "baker": {"at": [-11.5, 0.0, 2.8], "facing": -30, "look": "pip"},
             "vkid1": {"at": [0.0, 0.0, 4.6], "facing": 90, "look": "pip"},
             "vkid2": {"at": [2.5, 0.0, 4.5], "facing": 100, "look": "pip"},
         },
@@ -524,7 +526,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@dripped", "expr": "happy"}]},
         props=[BUCKET, HAT],
-        cam_overrides={"shots": [{"shot": "medium", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": "medium", "azimuth": -78, "azimuthTo": -70, "fov": 52, "fovTo": 48}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": -78, "azimuthTo": -70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "pip", "f": [4, "end"]}], "open": False})
 
     # 41 I crossed the square with Pip.
