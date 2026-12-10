@@ -25,8 +25,10 @@ def _build_town(sets_dir: Path, set_id: str, sky: str, seed: int) -> dict:
     st.set_ground(x0=-20, x1=24, z0=-12, z1=14, top="grass_block", path_z=(3, 6), path_block="stone_bricks")
     st.add_trees([-17, -12, 12, 16, 20], z=-9, h=5)
     st.add_trees([14, 18], z=-6, h=5)
-    # Big shade tree at the lane edge (the kid's coolest shade spot).
-    st.add_trees([-5], z=0, h=6)
+    # Big shade tree at the lane edge (the kid's coolest shade spot), built by hand.
+    st.fill(-5, 0, 0, -5, 3, 0, "oak_log")
+    st.fill(-6, 4, -1, -4, 5, 1, "oak_leaves")
+    st.set(-5, 6, 0, "oak_leaves")
     # Kid home (west) and Pip home next door.
     h1 = st.add_house(-16, z0=-4, w=6, d=5, wall="oak_planks", roof="spruce_planks", door="open")
     h2 = st.add_house(-9, z0=-4, w=6, d=5, wall="white_concrete", roof="oak_planks", door="open")

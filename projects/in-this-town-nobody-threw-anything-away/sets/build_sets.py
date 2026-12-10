@@ -33,11 +33,11 @@ def _build_town(sets_dir: Path, set_id: str, sky: str, seed: int) -> dict:
     st.set(-7, 1, 1, "oak_log"); st.set(-7, 2, 1, "oak_log")
     st.fill(-12, 3, 1, -6, 3, 2, "spruce_planks")
     ct = st.add_clock_tower(6, z0=-4, h=10)
-    # Sock fence: posts with white wool draped along the lane's north edge.
+    # Sock fence: posts with pale cloth draped along the lane's north edge.
     for fx in (-4, -1, 2, 5, 8, 11):
         st.set(fx, 0, 2, "oak_log")
-        st.set(fx, 1, 2, "white_wool")
-    st.fill(-4, 1, 2, 11, 1, 2, "white_wool")
+        st.set(fx, 1, 2, "quartz_block")
+    st.fill(-4, 1, 2, 11, 1, 2, "quartz_block")
     # Market stall centre-west.
     st.fill(-3, 0, 1, 0, 0, 1, "oak_planks")
     st.set(-3, 1, 1, "hay_block")
