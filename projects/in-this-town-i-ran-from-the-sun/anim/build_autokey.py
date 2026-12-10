@@ -699,7 +699,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[BELL],
         raw={"fadeBlack": [[0, 0.0], ["end-20", 0.0], ["end", 1.0]]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "kid", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": 78, "azimuthTo": 70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": 0.26, "sizeTo": 0.24, "azimuth": 78, "azimuthTo": 70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
     sb.write(proj_dir)

@@ -441,7 +441,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "box", "block": "barrel", "at": [-5.8, 0.0, -3.2], "facing": 90}],
         raw={**RAIN},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.9, 0.5, -2.2], "facing": 0, "h": 1.3, "min_d": 5.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 2, "fov": 54, "fovTo": 50, "shake": [{"f": "@love", "amp": 0.35, "len": 8}]}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.2, 0.5, -1.6], "facing": 0, "h": 1.4, "min_d": 6.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 2, "fov": 54, "fovTo": 50, "shake": [{"f": "@love", "amp": 0.35, "len": 8}]}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, 34], "min": 0.04}], "open": False})
 
     # 19 Kid nudges the lid shut from the east side; the box never moves, cat hidden inside.
@@ -754,7 +754,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "expr", "f": "@shot", "expr": "shock"}]},
         raw={},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [5.5, 0.7, 3.6], "facing": 0, "h": 2.0, "min_d": 15.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 60, "fovTo": 56, "headroom": 0.34}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [4.5, 0.7, 3.5], "facing": 0, "h": 2.0, "min_d": 14.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 8, "fov": 60, "fovTo": 56, "headroom": 0.34}]},
         compose={"see": [{"id": "kid", "f": [6, "end"]}], "open": False})
 
     # 45 Chased after her through the tunnels.
