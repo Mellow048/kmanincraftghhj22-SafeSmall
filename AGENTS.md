@@ -1,7 +1,7 @@
 # Agent Guide — Kmanincraft SafeSmall
 
 **Universal Reading Order (NEVER brute-force read `STORYTELLING.md` or `CAMERA-TECHNIQUES.md` in full):**
-Open ONLY: `AGENTS.md` -> ONE `topics/<topic>.md` -> [director/UNIVERSAL_STORY_DIRECTOR_MAP.md](director/UNIVERSAL_STORY_DIRECTOR_MAP.md) -> [HOW-TO-WRITE-A-SCRIPT.md](HOW-TO-WRITE-A-SCRIPT.md) -> [STORYTELLING-MAP.md](STORYTELLING-MAP.md) -> [CAMERA-MAP.md](CAMERA-MAP.md) -> [CHEATSHEET.md](CHEATSHEET.md) -> use line links or the **[Router in README.md](README.md)** when needed!
+Open ONLY: `AGENTS.md` -> [topics/how-to-make-a-perfect-short-by-the-owner.md](topics/how-to-make-a-perfect-short-by-the-owner.md) (for `in-this-town`) -> ONE `topics/<topic>.md` -> [director/UNIVERSAL_STORY_DIRECTOR_MAP.md](director/UNIVERSAL_STORY_DIRECTOR_MAP.md) -> [HOW-TO-WRITE-A-SCRIPT.md](HOW-TO-WRITE-A-SCRIPT.md) -> [STORYTELLING-MAP.md](STORYTELLING-MAP.md) -> [CAMERA-MAP.md](CAMERA-MAP.md) -> [CHEATSHEET.md](CHEATSHEET.md) -> use line links or the **[Router in README.md](README.md)** when needed!
 **NEVER write raw `.voxel.json` or `autokey.json` by hand.** Always edit `sets/build_sets.py` (`Stage`) and `anim/build_autokey.py` (`ShotBuilder`).
 
 ## 8-Step Workflow
