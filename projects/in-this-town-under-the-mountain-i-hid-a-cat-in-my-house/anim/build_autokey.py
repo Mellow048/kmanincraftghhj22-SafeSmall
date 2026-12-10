@@ -441,7 +441,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "box", "block": "barrel", "at": [-5.8, 0.0, -3.2], "facing": 90}],
         raw={**RAIN},
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.2, 0.5, -1.6], "facing": 0, "h": 1.4, "min_d": 6.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 2, "fov": 54, "fovTo": 50, "shake": [{"f": "@love", "amp": 0.35, "len": 8}]}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-4.8, 0.5, -2.0], "facing": 0, "h": 1.4, "min_d": 7.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -6, "azimuthTo": 2, "fov": 54, "fovTo": 50, "shake": [{"f": "@love", "amp": 0.35, "len": 8}]}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "cat", "f": [4, 34], "min": 0.04}], "open": False})
 
     # 19 Kid nudges the lid shut from the east side; the box never moves, cat hidden inside.
