@@ -30,6 +30,6 @@
     {"cue": "44", "word": "echoed!", "sfx": "cheer", "trim": -5},
     {"cue": "48", "word": "bucket.", "sfx": "chime", "trim": -4},
     {"cue": "53", "word": "friend", "sfx": "cheer", "trim": -5},
-    {"cue": "54", "word": "hat.", "sfx": "plink", "trim": -4}
+    {"cue": "54", "word": "tree.", "sfx": "plink", "trim": -4}
   ]
 }

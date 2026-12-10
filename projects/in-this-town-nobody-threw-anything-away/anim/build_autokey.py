@@ -205,7 +205,7 @@ def build_autokey(proj_dir: Path) -> None:
             "vkid1": {"at": [-5.2, 0.0, 4.6], "facing": 90, "look": "rue"},
             "rue": {"at": [-9.0, 0.0, 3.9], "facing": -60, "look": "kid"},
         },
-        acts={"kid": [{"kind": "point", "f": "@junk", "target": [-9.0, 0.8, 3.2], "len": 26}]},
+        acts={"kid": [{"kind": "point", "f": "@everything", "target": [-9.0, 0.8, 3.2], "len": 26}]},
         props=[STRING, {"id": "pile1", "item": "string", "at": [-9.8, 0.0, 3.2], "facing": 0},
                {"id": "pile2", "item": "gray_wool", "at": [-9.3, 0.0, 3.2], "facing": 0},
                {"id": "pile3", "item": "glass_bottle", "at": [-8.8, 0.0, 3.2], "facing": 0}],

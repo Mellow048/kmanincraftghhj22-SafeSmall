@@ -17,7 +17,7 @@
 [11] Rue picked gray wool off the fences.
 [12] Rue kept unlabeled bottles in her bag.
 [13] Rue sneezed at every flower.
-[14] Everyone called Rue the junk kid.
+[14] Her porch had everything. Even bent nails.
 [15] I thought her porch was just messy.
 [16] Rue's porch grew taller every day.
 
@@ -50,7 +50,7 @@
 [38] "You planned this," Mum whispered.
 [39] Rue shrugged. "Somebody had to."
 [40] I showed Mum my broken boat.
-[41] "Good thing junk kids keep everything."
+[41] "Good thing you kept everything, Rue."
 [42] Mum hugged us both tight.
 
 # clip 06-ending

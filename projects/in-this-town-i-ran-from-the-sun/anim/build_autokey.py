@@ -271,7 +271,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"at": [-7.0, 0.0, 2.6], "facing": -50, "look": "pip"},
             "pip": {"at": [-5.6, 0.0, 2.4], "facing": 70, "look": "kid"},
         },
-        acts={"kid": [{"kind": "expr", "f": "@scared", "expr": "worried"}, {"kind": "headShake", "f": "@sun", "len": 20}]},
+        acts={"kid": [{"kind": "expr", "f": "@copying", "expr": "worried"}, {"kind": "headShake", "f": "@sun", "len": 20}]},
         props=[BUCKET],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -601,7 +601,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"at": [-7.0, 0.0, 3.9], "facing": -65, "look": "pip"},
             "pip": {"at": [-5.8, 0.0, 3.7], "facing": 70, "look": "kid"},
         },
-        acts={"kid": [{"kind": "present", "f": "@practice", "len": 28}]},
+        acts={"kid": [{"kind": "present", "f": "@carry", "len": 28}]},
         props=[BUCKET, BELL],
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "pip", "f": [4, "end"]}], "open": False})
 
@@ -628,7 +628,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("49", set_name=S, subject="pip", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=the truth | Size=medium | Continuity=pip earnest to lens",
         figs={"pip": {"at": [-5.8, 0.0, 3.7], "facing": 0, "look": "cam"}},
-        acts={"pip": [{"kind": "expr", "f": "@piglin", "expr": "happy"}, {"kind": "nod", "f": "@practiced", "len": 20}]},
+        acts={"pip": [{"kind": "expr", "f": "@job", "expr": "happy"}, {"kind": "nod", "f": "@trained", "len": 20}]},
         props=[BUCKET, BELL],
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
@@ -636,7 +636,7 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("50", set_name=S, subject="kid", shot="face_closeup",
         card="Purpose=kid receiving the reason | Size=face close-up | Continuity=solo kid, tears to smile",
         figs={"kid": {"at": [-6.6, 0.0, 3.9], "facing": 0, "look": "cam"}},
-        acts={"kid": [{"kind": "expr", "f": "@alone", "expr": "happy_tears"}, {"kind": "nod", "f": "@feel", "len": 18}]},
+        acts={"kid": [{"kind": "expr", "f": "@faint", "expr": "happy_tears"}, {"kind": "nod", "f": "@carry", "len": 18}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 51 Now Pip walks on the sunny side.
@@ -672,32 +672,32 @@ def build_autokey(proj_dir: Path) -> None:
         cam_overrides={"shots": [{"shot": "three_quarter", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": "medium", "azimuth": -78, "azimuthTo": -70, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})
 
-    # 54 At dusk, I gave Pip my best hat. (CUT to town-dusk)
+    # 54 At dusk, we hung the bucket by the tree. (CUT to town-dusk)
     sb.add_shot("54", set_name=D, cut=True, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
-        card="Purpose=hat gift at dusk | Size=medium | Continuity=kid presenting hat to pip at lane centre",
+        card="Purpose=bucket hung by the shade tree for tomorrow | Size=medium | Continuity=kid reaching to tree branch, pip holding bucket up",
         figs={
-            "kid": {"at": [-6.0, 0.0, 4.2], "facing": -60, "look": "pip"},
-            "pip": {"at": [-4.8, 0.0, 4.0], "facing": 70, "look": "kid"},
+            "kid": {"at": [-6.0, 0.0, 2.6], "facing": 170, "look": [-5.0, 2.0, 0.5]},
+            "pip": {"at": [-4.8, 0.0, 2.5], "facing": 70, "look": "kid"},
         },
         acts={
-            "kid": [{"kind": "present", "f": "@hat", "len": 28}, {"kind": "expr", "f": "@dusk", "expr": "happy"}],
-            "pip": [{"kind": "expr", "f": "@gave", "expr": "happy"}],
+            "kid": [{"kind": "reach", "f": "@tree", "target": [-5.0, 2.0, 0.5], "len": 28}, {"kind": "expr", "f": "@dusk", "expr": "happy"}],
+            "pip": [{"kind": "expr", "f": "@bucket", "expr": "happy"}],
         },
-        props=[HAT],
+        props=[BUCKET],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
-    # 55 He wears it home every evening.
+    # 55 Pip's bell rang all the way home.
     sb.add_shot("55", set_name=D, subject="pip", shot="wide", azimuth=16, azimuth_to=8, fov=58, fov_to=54,
-        card="Purpose=final image: pair walks home at dusk, hat+bell+bucket | Size=wide tracking | Continuity=both westward along lane into lantern light",
+        card="Purpose=final image: pair walks home at dusk, bell ringing | Size=wide tracking | Continuity=both westward along lane into lantern light",
         figs={
-            "pip": {"walk": {"via": [[-4.8, 0.0, 4.0], [-9.0, 0.0, 4.2]], "frames": [0, 50]}, "facing": 90, "look": "cam"},
-            "kid": {"walk": {"via": [[-6.0, 0.0, 4.2], [-10.0, 0.0, 4.3]], "frames": [0, 50]}, "facing": 90, "look": "cam"},
+            "pip": {"walk": {"via": [[-4.8, 0.0, 2.5], [-9.0, 0.0, 2.8]], "frames": [0, 50]}, "facing": 90, "look": "cam"},
+            "kid": {"walk": {"via": [[-6.0, 0.0, 2.6], [-10.0, 0.0, 2.9]], "frames": [0, 50]}, "facing": 90, "look": "cam"},
         },
         acts={
-            "pip": [{"kind": "expr", "f": "@evening", "expr": "happy"}],
+            "pip": [{"kind": "expr", "f": "@bell", "expr": "happy"}],
             "kid": [{"kind": "expr", "f": "@home", "expr": "happy"}],
         },
-        props=[{"id": "hatpip", "block": "oak_leaves", "heldBy": "pip", "scale": 1.25}, BUCKET, BELL],
+        props=[BELL],
         raw={"fadeBlack": [[0, 0.0], ["end-20", 0.0], ["end", 1.0]]},
         cam_overrides={"shots": [{"shot": "wide", "move": "track", "subject": "pip", "start": 0, "end": "end", "size": 0.34, "sizeTo": 0.3, "azimuth": 78, "azimuthTo": 70, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "pip", "f": [4, "end"]}], "open": False})

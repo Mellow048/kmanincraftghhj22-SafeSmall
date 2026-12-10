@@ -22,7 +22,7 @@
 [16] Pip always walked on the shady side.
 [17] Pip wore a shiny gold bell.
 [18] Pip snorted when he laughed.
-[19] I thought Pip was scared of the sun.
+[19] I thought Pip was just copying me.
 [20] So I showed him my shade spots.
 [21] The bakery wall was my favorite.
 [22] The big tree kept the coolest shade.
@@ -55,16 +55,16 @@
 
 # clip 05-reveal wait 1.3
 [45] Then I asked Pip one question.
-[46] "Why did you practice hiding from the sun?"
+[46] "Why do you carry all that stuff?"
 [47] Pip pointed at his bucket and bell.
 [48] "The bucket. The shady side. The bell. The snort."
-[49] "I practiced being a piglin kid," Pip said.
-[50] "So you would not feel alone."
+[49] "I trained for the noon market job," Pip said.
+[50] "Piglin kids faint in the sun. I carry water."
 
 # clip 06-ending
 [51] Now Pip walks on the sunny side.
 [52] I still dash from shade to shade.
 [53] But now my best friend dashes too.
-[54] At dusk, I gave Pip my best hat.
-[55] He wears it home every evening.
+[54] At dusk, we hung the bucket by the tree.
+[55] Pip's bell rang all the way home.
 ```
