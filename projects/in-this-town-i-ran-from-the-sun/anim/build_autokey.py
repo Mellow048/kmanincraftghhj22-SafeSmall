@@ -271,7 +271,7 @@ def build_autokey(proj_dir: Path) -> None:
             "kid": {"at": [-7.0, 0.0, 2.6], "facing": -50, "look": "pip"},
             "pip": {"at": [-5.6, 0.0, 2.4], "facing": 70, "look": "kid"},
         },
-        acts={"kid": [{"kind": "expr", "f": "@copying", "expr": "worried"}, {"kind": "headShake", "f": "@sun", "len": 20}]},
+        acts={"kid": [{"kind": "expr", "f": "@copying", "expr": "worried"}, {"kind": "headShake", "f": "@copying", "len": 20}]},
         props=[BUCKET],
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
