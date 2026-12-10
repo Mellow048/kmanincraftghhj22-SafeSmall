@@ -253,7 +253,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": [{"kind": "expr", "f": "@broke", "expr": "worried"}],
         },
         props=[STRING],
-        cam_overrides={"shots": [{"shot": "three_quarter", "move": "cut", "subject": {"at": [15.8, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 13.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "three_quarter", "move": "cut", "subject": {"at": [15.2, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 10.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 18 Our school sat across the gorge.
@@ -327,7 +327,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[{"id": "stringball", "item": "string", "heldBy": "kid", "scale": 2.2}],
         raw={"items": [{"item": "string", "from": [14.2, 1.2, 4.5], "land": [19.5, 1.0, 4.5], "f": "@cliffs", "dur": 12}]},
-        cam_overrides={"shots": [{"shot": "three_quarter", "move": "hold", "subject": {"at": [15.8, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 13.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "three_quarter", "move": "hold", "subject": {"at": [16.2, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 11.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 24 The string sagged in the middle.
@@ -385,7 +385,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": {"at": [13.6, 0.0, 4.9], "facing": 80, "look": "kid"},
         },
         acts={"kid": [{"kind": "present", "f": "@pads", "len": 26}]},
-        props=[WOOL, {"id": "woolpad", "item": "gray_wool", "at": [13.6, 0.0, 3.4], "facing": 0, "scale": 1.6}],
+        props=[WOOL],
         cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [13.9, 0.7, 4.6], "facing": 0, "h": 1.9, "min_d": 8.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
@@ -422,7 +422,7 @@ def build_autokey(proj_dir: Path) -> None:
             "rue": {"at": [13.6, 0.0, 4.9], "facing": -90, "look": "kid"},
         },
         acts={"kid": [{"kind": "expr", "f": "@slow", "expr": "worried"}]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [16.5, 0.7, 4.6], "facing": 0, "h": 2.0, "min_d": 15.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [16.5, 0.7, 4.6], "facing": 0, "h": 2.0, "min_d": 10.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 32 Rue carried her last jar behind me.
@@ -434,7 +434,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"rue": [{"kind": "expr", "f": "@jar", "expr": "happy"}]},
         props=[{"id": "lastjar", "item": "glass_bottle", "heldBy": "rue", "scale": 1.8}],
-        cam_overrides={"shots": [{"shot": "three_quarter", "move": "hold", "subject": {"at": [16.5, 0.7, 4.6], "facing": 0, "h": 2.0, "min_d": 15.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "three_quarter", "move": "hold", "subject": {"at": [16.5, 0.7, 4.6], "facing": 0, "h": 2.0, "min_d": 10.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "rue", "f": [4, "end"]}], "open": False})
 
     # 33 Then the little kids crossed behind us.
@@ -446,7 +446,7 @@ def build_autokey(proj_dir: Path) -> None:
             "teacher": {"at": [20.5, 0.0, 4.6], "facing": 90, "look": "vkid1"},
         },
         acts={"vkid1": [{"kind": "expr", "f": "@behind", "expr": "happy"}]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [16.8, 0.7, 4.6], "facing": 0, "h": 2.0, "min_d": 14.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [16.8, 0.7, 4.6], "facing": 0, "h": 2.0, "min_d": 11.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 62, "fovTo": 58, "headroom": 0.32}]},
         compose={"see": [{"id": "vkid1", "f": [4, "end"]}], "open": False})
 
     # 34 The teacher rang the school bell.
@@ -552,6 +552,7 @@ def build_autokey(proj_dir: Path) -> None:
             "mum": [{"kind": "armsUp", "f": "@hugged", "len": 30}, {"kind": "expr", "f": "@hugged", "expr": "happy_tears"}],
             "kid": [{"kind": "bounce", "f": "@hugged", "n": 1, "every": 1, "hop": 0.14}],
         },
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-10.0, 0.7, 4.0], "facing": 0, "h": 1.9, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 43 Now Rue's porch is our bridge shelf.
@@ -622,7 +623,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         props=[STRING],
         raw={"fadeBlack": [[0, 0.0], ["end-20", 0.0], ["end", 1.0]]},
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [15.5, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 13.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 60, "fovTo": 56, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [15.5, 0.7, 4.5], "facing": 0, "h": 2.0, "min_d": 10.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 60, "fovTo": 56, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}, {"id": "rue", "f": [4, "end"]}], "open": False})
 
     sb.write(proj_dir)
