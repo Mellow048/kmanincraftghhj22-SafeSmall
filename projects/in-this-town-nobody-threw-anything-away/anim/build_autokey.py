@@ -70,7 +70,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"mum": [{"kind": "point", "f": "@doorway", "target": [-12.2, 0.3, 3.0], "len": 26}]},
         props=[{"id": "nails", "block": "oak_planks", "at": [-12.2, 0.0, 3.0], "facing": 10, "scale": 1.2}],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.8, 0.7, 4.2], "facing": 0, "h": 1.6, "min_d": 7.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.8, 0.7, 3.4], "facing": 0, "h": 1.6, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "mum", "f": [4, "end"]}], "open": False})
 
     # 04 Old socks hung on every fence.
@@ -104,12 +104,12 @@ def build_autokey(proj_dir: Path) -> None:
     sb.add_shot("06", set_name=T, subject="kid", shot="medium", azimuth=-14, azimuth_to=-8,
         card="Purpose=kid hiding the broken boat at mum's porch | Size=medium | Continuity=kid placing boat planks by home door",
         figs={
-            "kid": {"at": [-11.6, 0.0, 4.4], "facing": -40, "look": [-13.0, 0.5, 6.0]},
+            "kid": {"at": [-11.6, 0.0, 4.4], "facing": 120, "look": [-16.0, 0.5, 2.0]},
             "mum": {"at": [-12.8, 0.0, 3.9], "facing": -40, "look": "kid"},
         },
-        acts={"kid": [{"kind": "place", "f": "@porch", "target": [-13.0, 0.5, 6.0], "len": 26}]},
+        acts={"kid": [{"kind": "place", "f": "@porch", "target": [-16.0, 0.5, 2.0], "len": 26}]},
         props=[],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.8, 0.7, 4.2], "facing": 0, "h": 1.6, "min_d": 7.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.8, 0.7, 3.4], "facing": 0, "h": 1.6, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 07 Everyone cheered. "Good kid," Mum said.
@@ -528,7 +528,7 @@ def build_autokey(proj_dir: Path) -> None:
         },
         acts={"kid": [{"kind": "present", "f": "@boat", "len": 28}]},
         props=[],
-        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-12.2, 0.7, 4.6], "facing": 0, "h": 1.6, "min_d": 7.5}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
+        cam_overrides={"shots": [{"shot": "wide", "move": "hold", "subject": {"at": [-13.4, 0.7, 3.4], "facing": 0, "h": 1.6, "min_d": 8.0}, "start": 0, "end": "end", "size": "wide", "azimuth": -12, "azimuthTo": 6, "fov": 58, "fovTo": 54, "headroom": 0.32}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 41 "Good thing junk kids keep everything."
@@ -591,7 +591,7 @@ def build_autokey(proj_dir: Path) -> None:
         figs={"kid": {"at": [-12.4, 0.0, 3.6], "facing": 0, "look": "cam"}},
         acts={"kid": [{"kind": "expr", "f": "@boat", "expr": "happy_tears"}, {"kind": "nod", "f": "@Especially", "len": 16}]},
         props=[],
-        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-12.8, 0.7, 4.4], "facing": 0, "h": 1.4, "min_d": 7.0}, "start": 0, "end": "end", "size": "medium", "azimuth": -12, "azimuthTo": -4, "fov": 52, "fovTo": 48}]},
+        cam_overrides={"shots": [{"shot": "medium", "move": "hold", "subject": {"at": [-13.6, 0.7, 3.2], "facing": 0, "h": 1.4, "min_d": 7.5}, "start": 0, "end": "end", "size": "medium", "azimuth": -12, "azimuthTo": -4, "fov": 52, "fovTo": 48}]},
         compose={"see": [{"id": "kid", "f": [4, "end"]}], "open": False})
 
     # 46 Tomorrow we fix the bakery roof.

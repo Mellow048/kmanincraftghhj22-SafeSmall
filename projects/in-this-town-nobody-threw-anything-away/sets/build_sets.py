@@ -29,11 +29,11 @@ def _build_town(sets_dir: Path, set_id: str, sky: str, seed: int) -> dict:
     h1 = st.add_house(-16, z0=-4, w=6, d=5, wall="oak_planks", roof="spruce_planks", door="open")
     h2 = st.add_house(-9, z0=-4, w=6, d=5, wall="spruce_planks", roof="oak_planks", door="open")
     st.fill(-11, 0, 1, -7, 0, 2, "oak_planks")  # Rue's porch deck
-    # The kid's broken boat, built as a voxel model at the lane's south edge (hull, raised ends, snapped mast).
-    st.fill(-14, 0, 6, -12, 0, 6, "spruce_planks")
-    st.set(-14, 1, 6, "oak_planks"); st.set(-12, 1, 6, "oak_planks")
-    st.set(-13, 1, 6, "oak_log"); st.set(-13, 2, 6, "oak_log")
-    st.set(-12, 2, 6, "white_concrete")
+    # The kid's broken boat, built as a voxel model west of the kid home (hull, raised ends, snapped mast).
+    st.fill(-17, 0, 2, -15, 0, 2, "spruce_planks")
+    st.set(-17, 1, 2, "oak_planks"); st.set(-15, 1, 2, "oak_planks")
+    st.set(-16, 1, 2, "oak_log"); st.set(-16, 2, 2, "oak_log")
+    st.set(-15, 2, 2, "white_concrete")
     st.set(-11, 1, 1, "oak_log"); st.set(-11, 2, 1, "oak_log")
     st.set(-7, 1, 1, "oak_log"); st.set(-7, 2, 1, "oak_log")
     st.fill(-12, 3, 1, -6, 3, 2, "spruce_planks")
