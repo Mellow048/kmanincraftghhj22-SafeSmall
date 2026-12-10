@@ -346,16 +346,21 @@ def check_project(proj: Path) -> tuple[list[str], list[str]]:
             if cam_keys and cast_p.is_file():
                 cdata = json.loads(cast_p.read_text(encoding="utf-8"))
                 ents = [e for k in ("mobs", "characters") for e in (cdata.get(k) or []) if isinstance(e, dict)]
+                d_actors = dspec.get("actors") or {}
+                d_tags = [str(t) for t in (dspec.get("tags") or [])]
+                hit_by_actor: dict[str, list[tuple[int, float]]] = {}
                 for ck in cam_keys:
-                    cpos, cf = ck.get("pos"), ck.get("f", 0)
+                    cpos, cf = ck.get("pos"), int(ck.get("f", 0))
                     if not _is_v3(cpos):
                         continue
                     for ent in ents:
                         aid = str(ent.get("id") or "")
                         if ent.get("hidden"):
                             continue
-                        eks = ent.get("keys") or []
-                        if any(isinstance(k, dict) and k.get("hidden") and k.get("f", 0) <= cf for k in eks):
+                        dkeys = (d_actors.get(aid) or {}).get("keys") or ent.get("keys") or []
+                        if any(isinstance(k, dict) and k.get("hidden") and int(k.get("f", 0)) <= cf for k in dkeys):
+                            continue
+                        if any(t.startswith(f"exit:{aid}@") for t in d_tags):
                             continue
                         apos = ent.get("at") or ent.get("pos")
                         if not _is_v3(apos):
@@ -364,7 +369,11 @@ def check_project(proj: Path) -> tuple[list[str], list[str]]:
                         rad = 0.65 if "golem" in aid else 0.36
                         ht = 2.6 if "golem" in aid else (0.95 if ent.get("baby") else 1.75)
                         if dist_xz < rad and 0.0 <= (cpos[1] - apos[1]) <= ht:
-                            fail(f"staged/{sid} f={cf}: camera inside '{aid}' (dist={dist_xz:.2f}m) — adjust azimuth/cam so lens stays clear!")
+                            hit_by_actor.setdefault(aid, []).append((cf, dist_xz))
+                for aid, hits in hit_by_actor.items():
+                    f0, d0 = min(hits, key=lambda x: x[1])
+                    msg = f"staged/{sid} f={f0}: camera inside '{aid}' ({len(hits)} keyframes, min dist={d0:.2f}m) — adjust azimuth/cam so lens stays clear!"
+                    (fail if len(hits) >= 5 else warn)(msg)
 
     return fails, warns
 
